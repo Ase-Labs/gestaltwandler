@@ -1,0 +1,16 @@
+{
+  "capability_id": "genesis.terrain_classification.5b19b2b1722e",
+  "capability_version": "0.9.1",
+  "code_sha256": "590f980adb68357b6026c49864b83817a6b1bd44d1b33719d410af24450a3ae5",
+  "fingerprint": "d35472108c0aa4c7449698e3bdd838b4ca26fe50455343a55b9db91a89b8cae6",
+  "meta_sha256": "f1c4efaed9169b51c2f21a8763d36b5cc1d6563c59c4ec9b52b3de965369c316",
+  "original_gap_closed": true,
+  "post_analysis_gap_reason": "constraints_unverified",
+  "post_analysis_status": "gap",
+  "qualification_fingerprint": "fe45aca66de3e1c4d9dd4eab14460fa81f46493dbeb9c35aca953e2c36f65039",
+  "registry_after_sha256": "f59475447088332426895e9be1b59ad0981058a42081d1acb7f121416e2c13d6",
+  "registry_before_sha256": "22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78",
+  "schema": "gestaltwandler.assimilation_receipt.v1",
+  "source_gap_fingerprint": "5b19b2b1722e79f7033806d72e2ede660d42be3f17c410bf55fb406663fa772a",
+  "specification_fingerprint": "083a03c228474137d588ccbc671f371f8ef2ba57d99eb6e2e04e38804bc52733"
+}

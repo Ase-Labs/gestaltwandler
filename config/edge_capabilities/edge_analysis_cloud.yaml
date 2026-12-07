@@ -1,0 +1,19 @@
+capability:
+  id: edge.analysis.cloud
+  version: 0.14.1
+  kind: transform
+  purpose: Network-dependent reference candidate used to prove the GW-014 offline hard gate
+  provides: [edge_analysis]
+  requires: [edge_payload]
+  input_ports:
+    - {name: payload, type: edge.payload.bytes.v1, runtime: bytes}
+  output_ports:
+    - {name: analysis, type: edge.analysis.result.v1, runtime: mapping}
+  implementation: gestaltwandler.edge_implementations:edge_analysis_cloud
+  code_sha256: ba1577eb083d891751d2e6d16fa642f512654b858ffa2981f5836c8992e90961
+  resources: {cpu_cost: 0.05, storage_factor: 0.03}
+  owner: edge-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-014
+  current_work: GW-014 Edge Demonstrator
+  invariants: [typed_edge_analysis, payload_identity_preserved]

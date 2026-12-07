@@ -1,0 +1,18 @@
+{
+  "artifact_byte_identical": true,
+  "lossless": true,
+  "materialized_after_execution": 3,
+  "materialized_after_resolution": 0,
+  "materialized_ids_after_execution": [
+    "compress.strong",
+    "data.source",
+    "store.data"
+  ],
+  "output_bytes": 3374,
+  "schema": "gestaltwandler.compact_dna.wheel_reproduction.v2",
+  "selected": "compress.strong",
+  "source_artifact_sha256": "f0ec5a4a22143e6c9edcecb6b1c1142b55e94ce2e93ae51aad77f89761eb3904",
+  "source_compact_fingerprint": "055c4dc634d9b4a024765bd03130be6b8d7dfc0c05dca4a4d350f1d69545731d",
+  "wheel_artifact_sha256": "f0ec5a4a22143e6c9edcecb6b1c1142b55e94ce2e93ae51aad77f89761eb3904",
+  "wheel_compact_fingerprint": "055c4dc634d9b4a024765bd03130be6b8d7dfc0c05dca4a4d350f1d69545731d"
+}

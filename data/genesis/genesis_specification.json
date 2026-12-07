@@ -1,0 +1,36 @@
+{
+  "candidate_capability_id": "genesis.terrain_classification.5b19b2b1722e",
+  "constraints": {
+    "cpu_only": true,
+    "offline": true,
+    "quality_min": 0.8
+  },
+  "fingerprint": "083a03c228474137d588ccbc671f371f8ef2ba57d99eb6e2e04e38804bc52733",
+  "goal_outcome": "terrain_assessed",
+  "goal_sha256": "af83b6cf55c114575da6d8f3cf55d481a77e673f19464f3ed3ff9d41719e4949",
+  "input_ports": [
+    {
+      "name": "image",
+      "required": true,
+      "runtime": "bytes",
+      "type": "data.image.rgb.v1"
+    }
+  ],
+  "output_ports": [
+    {
+      "name": "terrain",
+      "required": true,
+      "runtime": "mapping",
+      "type": "data.terrain.classification.v1"
+    }
+  ],
+  "provides": [
+    "terrain_classification"
+  ],
+  "requirement_catalog_sha256": "6a8784a27d59a9a2443b4a4d18727af20a53bd6d5025b06f4e9eb545049e2c30",
+  "requirement_id": "terrain_classification",
+  "requires": [],
+  "schema": "gestaltwandler.genesis_specification.v1",
+  "source_gap_fingerprint": "5b19b2b1722e79f7033806d72e2ede660d42be3f17c410bf55fb406663fa772a",
+  "source_registry_sha256": "22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78"
+}

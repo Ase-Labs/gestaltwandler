@@ -1,0 +1,42 @@
+capability:
+  id: compress.minimal
+  version: 0.6.1
+  kind: transform
+  purpose: Minimal lossless compression service tier
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs: []
+  degradation:
+    level: minimal
+    next_capability: compress.safe_state
+    when:
+    - resource_limit
+    - hardware_loss
+    - quality_below
+    - environment_change
+    - dependency_failure
+    resource_relief:
+    - cpu
+  implementation: gestaltwandler.degradation_implementations:compress_minimal
+  resources:
+    cpu_cost: 0.3
+    storage_factor: 0.7
+  invariants:
+  - lossless_compression
+  - typed_contract_preserved
+  - degradation_policy_bound_to_meta
+  code_sha256: 84133834b95aec5d2c29df34a373e868985d049a6f94e143fcf702df7da4468f
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-006
+  current_work: GW-006 Degradation Ladder

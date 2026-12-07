@@ -1,0 +1,61 @@
+schema: gestaltwandler.gw021_resource_planning_contract.v2
+authority: ranking_only
+policy_id: gw021.reference_policy_v1
+scope_transfer: fresh_process_to_long_lived_ranking_hint_v1
+normalization: cohort_max_ratio_v1
+coverage_policy: all_feasible_candidates_or_disable_dimension
+transition_coverage_policy: all_changed_candidates_or_disable_transition_dimensions
+source:
+  hardware_identity_sha256: 3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88
+  measurement_profile_fingerprint: a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23
+  scope_sha256: 99f65ba4013248e9eb7dd1a3df0ffd4ab3c6246212fa67ee730df66364db9bf6
+  structure_fingerprint: 639e398ba2f30fc24f37529036e3fdc461b1a1fb2768a1729ee93307e8f2eaeb
+  evidence_fingerprint: b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa
+  minimum_distinct_runs: 5
+  percentile_method: nearest_rank_v1
+  workload_class: mission.analysis.reference_payload.v1
+  environment_class: fresh_python_process.capability_isolation.v1
+  fixture_sha256: 86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9
+application:
+  workload_class: mission.analysis.reference_payload.v1
+  environment_class: long_lived_compact_registry.reference_planning.v1
+  fixture_sha256: 86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9
+  target_hardware_identity_sha256: 3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88
+  registry_sha256: 9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09
+  budget_catalog_fingerprint: 67d72f3acbc1d24225311d824978b57f082a088d5b1c2c412ad073e58286a2eb
+  goal_sha256: 27f02fdf0528de1cbe4b009af5e67691c25d6640f0b7bb904f5d57be50bb9841
+  profile_ids:
+    - mission.gpu_lost
+capability_rules:
+  - source_metric: materialization_incremental_peak_rss_bytes
+    target_dimension: observed.materialization.incremental_working_set
+    percentile: p95
+    weight: 4.0
+    authority: ranking_only
+  - source_metric: execution_wall_time_ns
+    target_dimension: observed.execution.wall_time
+    percentile: p95
+    weight: 0.5
+    authority: ranking_only
+  - source_metric: execution_incremental_peak_rss_bytes
+    target_dimension: observed.execution.incremental_working_set
+    percentile: p95
+    weight: 0.25
+    authority: ranking_only
+transition_rules:
+  - source_metric: transition_wall_time_ns
+    target_dimension: observed.transition.wall_time
+    percentile: p95
+    weight: 0.5
+    authority: ranking_only
+  - source_metric: transition_incremental_peak_rss_bytes
+    target_dimension: observed.transition.incremental_working_set
+    percentile: p95
+    weight: 0.25
+    authority: ranking_only
+may_change_hard_feasibility: false
+may_replace_ram_peak_mb: false
+may_replace_cpu_units: false
+may_replace_transition_cost_units: false
+may_change_safety: false
+may_change_qualification_authority: false

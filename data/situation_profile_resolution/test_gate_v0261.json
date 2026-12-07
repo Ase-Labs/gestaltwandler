@@ -1,0 +1,29 @@
+{
+  "combined_test_count": 427,
+  "fingerprint": "af41eaa7c13e42aa3cc3071ffbf7e0f1af1907a8adff6752e3581604f307e6ec",
+  "fresh_process_requirement": "GW-023/GW-024/GW-025 process-boundary tests executed in fresh pytest processes",
+  "gw026_test_count": 28,
+  "inherited_test_count": 399,
+  "installed_wheel": "427/427 passed",
+  "negative_gates": {
+    "authority_context_drift": "Registry/Goal/Budget/Application mismatch fail-closed",
+    "duplicate_receipt_matches": "schema-invalid even with recomputed outer fingerprint",
+    "hardware_health_mismatch": "UNKNOWN",
+    "imported_receipt_authority_replay": "validate_against(resolver) required before use",
+    "loaded_profile_drift": "blocked by exact full-profile SHA revalidation",
+    "multiple_profile_matches": "AMBIGUOUS fail-closed; no ranking/tie-break",
+    "noncanonical_match_order": "schema-invalid",
+    "parent_gw025_policy_drift": "blocked before cycle use",
+    "profile_id_injection": "blocked by SituationSnapshot extra=forbid",
+    "receipt_selection_mismatch": "resolved selected profile must equal sole match",
+    "resolution_decision_tamper": "blocked by fingerprint/replay",
+    "zero_profile_matches": "UNKNOWN fail-closed before GW-025 planning/worker creation"
+  },
+  "parent": "GW-025 Chef-Planer v0.25.1",
+  "schema": "gestaltwandler.gw026_test_gate.v2",
+  "source": "427/427 passed",
+  "status": "FROZEN",
+  "version": "0.26.1",
+  "wheel_import_path": "/mnt/data/gw026_v0261_final_wheel_site/gestaltwandler/__init__.py",
+  "wheel_version": "0.26.1"
+}

@@ -1,0 +1,53 @@
+capability:
+  kind: transform
+  provides:
+  - robot_motion_command
+  requires:
+  - robot_perception
+  input_ports:
+  - name: perception
+    type: robot.perception.v1
+    runtime: mapping
+  output_ports:
+  - name: command
+    type: robot.motion.command.v1
+    runtime: mapping
+  context_inputs: []
+  state:
+    exports:
+    - robot.navigation_state.v1
+    imports:
+    - robot.navigation_state.v1
+    schemas:
+      robot.navigation_state.v1:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          distance_total:
+            runtime: number
+            required: true
+        allow_extra: false
+  owner: robotics-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-013
+  current_work: GW-013 Robotics Demonstrator
+  invariants:
+  - navigation_state_preserved
+  - typed_motion_contract
+  - obstacle_aware_motion
+  id: robot.navigation.low_power.fallback
+  version: 0.13.1
+  purpose: FALLBACK operational tier distinct from the GW-003 ?? operator
+  implementation: gestaltwandler.robotics_implementations:NavigateLowPowerFallbackTier
+  code_sha256: ed6805afe75a2f5f7e728a7fffb2349dc4729b0dbcb3c1475432c78ac899d862
+  resources:
+    cpu_cost: 0.45
+    storage_factor: 1.0
+  degradation:
+    level: fallback
+    next_capability: robot.navigation.low_power.minimal
+    when:
+    - resource_limit
+    resource_relief:
+    - cpu

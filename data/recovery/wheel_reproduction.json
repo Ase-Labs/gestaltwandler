@@ -1,0 +1,27 @@
+{
+  "compact_dna_fingerprint_identical": true,
+  "compact_dna_fingerprint_source": "d563279dd9255b4aad26d7f7b97d3d7acd19c6702890e4fa055f662948d099a5",
+  "compact_dna_fingerprint_wheel": "d563279dd9255b4aad26d7f7b97d3d7acd19c6702890e4fa055f662948d099a5",
+  "compact_registry_identity_identical": true,
+  "compact_registry_sha256_source": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "compact_registry_sha256_wheel": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "decision_fingerprint_identical": true,
+  "decision_fingerprint_source": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "decision_fingerprint_wheel": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "final_bytes_processed": 2527000,
+  "final_cycles_completed": 19,
+  "final_selected": "mission.analysis.low_power.full",
+  "recovery_cycles": [
+    12,
+    15,
+    17,
+    19
+  ],
+  "schema": "gestaltwandler.gw016_wheel_reproduction.v2",
+  "selection_sequence_identical": true,
+  "source_runtime_sha256": "2f585890b6752533c05a6182420b22ef1526a453123e1dd0cbe9c54b53cd768b",
+  "source_tests": "221/221 passed",
+  "state_sequence_identical": true,
+  "wheel_runtime_sha256": "2f585890b6752533c05a6182420b22ef1526a453123e1dd0cbe9c54b53cd768b",
+  "wheel_tests": "221/221 passed"
+}

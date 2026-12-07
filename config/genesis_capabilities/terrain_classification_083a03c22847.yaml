@@ -1,0 +1,37 @@
+capability:
+  id: genesis.terrain_classification.5b19b2b1722e
+  version: 0.9.1
+  kind: transform
+  provides:
+  - terrain_classification
+  requires: []
+  input_ports:
+  - name: image
+    type: data.image.rgb.v1
+    runtime: bytes
+    required: true
+  output_ports:
+  - name: terrain
+    type: data.terrain.classification.v1
+    runtime: mapping
+    required: true
+  context_inputs: []
+  fallback: null
+  state: null
+  degradation: null
+  implementation: gestaltwandler.genesis_generated.terrain_classification_083a03c22847:terrain_classification
+  code_sha256: 590f980adb68357b6026c49864b83817a6b1bd44d1b33719d410af24450a3ae5
+  resources:
+    cpu_cost: 0.25
+    storage_factor: 1.0
+  purpose: Classify terrain from offline RGB imagery; GW-009 Genesis demonstrator
+  owner: gestaltwandler-genesis
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-009
+  current_work: Generated from Capability Gap 5b19b2b1722e79f7033806d72e2ede660d42be3f17c410bf55fb406663fa772a
+  invariants:
+  - genesis_specification_bound
+  - typed_contract_matches_gap
+  - no_undeclared_semantic_requirements
+  handoff: null
+  context: null

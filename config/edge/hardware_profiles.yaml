@@ -1,0 +1,18 @@
+schema: gestaltwandler.edge_hardware_profiles.v1
+profiles:
+  - id: edge.high
+    ram_budget_mb: 16384
+    storage_budget_mb: 4096
+    cpu_budget_units: 8.0
+    energy_budget_j: 50.0
+    gpu_available: true
+    network_available: false
+    offline_required: true
+  - id: edge.low
+    ram_budget_mb: 2048
+    storage_budget_mb: 512
+    cpu_budget_units: 1.5
+    energy_budget_j: 4.0
+    gpu_available: false
+    network_available: false
+    offline_required: true

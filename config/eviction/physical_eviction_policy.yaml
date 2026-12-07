@@ -1,0 +1,17 @@
+schema: gestaltwandler.gw023_physical_eviction_policy.v1
+policy_id: gw023.reference_worker_eviction_policy_v1
+authority: execution_body_lifecycle
+parent_residency_policy_fingerprint: 0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181
+execution_boundary: isolated_python_worker_process_v1
+physical_eviction_definition: worker_process_terminated_v1
+logical_reclamation_required: true
+stateful_checkpoint_required: true
+exact_artifact_reload_required: true
+graceful_shutdown_timeout_ms: 3000
+worker_request_timeout_ms: 5000
+may_claim_memory_reclaimed_bytes: false
+physical_memory_reclamation_verified: false
+may_change_hard_feasibility: false
+may_change_safety: false
+may_change_qualification_authority: false
+may_mutate_capability_meta: false

@@ -1,0 +1,20 @@
+{
+  "capability_ids": [
+    "data.source",
+    "compress.strong",
+    "store.data"
+  ],
+  "compact_fingerprint": "055c4dc634d9b4a024765bd03130be6b8d7dfc0c05dca4a4d350f1d69545731d",
+  "materialized_after_execution": 3,
+  "materialized_after_resolution": 0,
+  "materialized_before_resolution": 0,
+  "materialized_ids_after_execution": [
+    "compress.strong",
+    "data.source",
+    "store.data"
+  ],
+  "output_bytes": 3374,
+  "schema": "gestaltwandler.compact_dna.demo.v1",
+  "selected": "compress.strong",
+  "source_registry_sha256": "22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78"
+}

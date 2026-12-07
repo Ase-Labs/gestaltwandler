@@ -1,0 +1,8 @@
+﻿{
+    "schema":  "gestaltwandler.gw020_windows_isolation_return.v1",
+    "expected_hardware_identity_sha256":  "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+    "runs":  5,
+    "evidence_sha256":  "60c565d43542dc7316729c1963849b28bfaebf727d6b832eef83d5ac089b636a",
+    "validation_sha256":  "a1be7cc96d4ab961c2ff4c56db3c7d9ef026c2a4f321024f05fd99c581d870e6",
+    "valid":  true
+}

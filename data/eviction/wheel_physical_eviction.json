@@ -1,0 +1,153 @@
+{
+  "authority": "execution_body_lifecycle",
+  "boundaries": {
+    "execution_body_process_termination_verified": true,
+    "hard_feasibility_changed": false,
+    "memory_reclaimed_bytes_claimed": false,
+    "python_main_process_module_unload_claimed": false,
+    "qualification_authority_changed": false,
+    "safety_changed": false
+  },
+  "checkpoint": {
+    "capability_id": "mission.analysis.low_power.full",
+    "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+    "fingerprint": "e17495dcf876f2d2ed6de516881b53d8629eaa7e2d5a65614617ab3148bc2553",
+    "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+    "schema": "gestaltwandler.gw023_eviction_checkpoint.v1",
+    "source_worker_generation": 1,
+    "source_worker_nonce": "bbf6e5dbeca6e188e9d298db6c5b9059",
+    "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+    "state_payload": {
+      "bytes_processed": 133000,
+      "cycles_completed": 1,
+      "last_mode": "low_power_full",
+      "last_quality": 0.86
+    },
+    "state_type": "edge.mission.analysis_state.v1",
+    "version": "0.15.1"
+  },
+  "first_execution": {
+    "byte_count": 133000,
+    "bytes_processed": 133000,
+    "cycles_completed": 1,
+    "mode": "low_power_full",
+    "quality": 0.86,
+    "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+  },
+  "hardware_observation": {
+    "enabled": true,
+    "memory_reclaimed_bytes": null,
+    "new_worker_pid": 20397,
+    "new_worker_working_set_after_reload_bytes": 115044352,
+    "observer": "procfs_rss_v1",
+    "old_worker_pid": 20385,
+    "old_worker_process_absent_after_eviction": true,
+    "old_worker_working_set_after_eviction_bytes": null,
+    "old_worker_working_set_before_eviction_bytes": 115224576,
+    "physical_memory_reclamation_verified": false,
+    "reload_wall_time_ns": 458059011
+  },
+  "logical_reclamation": {
+    "capability_id": "mission.analysis.low_power.full",
+    "cycle": 4,
+    "expected_additional_uses": 0,
+    "fingerprint": "876cb5512615592733ec932326031d559a7e712aeed607979032fbb676cd813b",
+    "forecast_fingerprint": "2267a762cf341ae5f879a37096e99dd26674e5bea683e2487004a482db60232a",
+    "idle_cycles": 3,
+    "last_used_cycle": 1,
+    "logical_reclamation_performed": true,
+    "memory_reclaimed_bytes": null,
+    "parent_decision_fingerprint": "a917bfd4dd7e5af80b9413f6a5f38d102d7048683cfeba0e5da59e728340746f",
+    "physical_unload_performed": false,
+    "physically_materialized_after": true,
+    "policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+    "reason": "logical_reclamation_only_physical_python_unload_not_supported",
+    "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "residency_state_after_fingerprint": "71fef61a31c7e4cf370ff5280b6b0edf9e52e22c43627b65465b1ce663e6f5b4",
+    "residency_state_before_fingerprint": "371c76b10582f977b07119a7101b4c41a86d786cd01e141e54141d9c7416c6ec",
+    "schema": "gestaltwandler.gw022_reclamation_receipt.v1"
+  },
+  "main_process": {
+    "active_worker_ids_after_reload": [
+      "mission.analysis.low_power.full"
+    ],
+    "target_module": "gestaltwandler.mission_implementations",
+    "target_module_loaded_after": false,
+    "target_module_loaded_before": false,
+    "underlying_compact_materialized_ids_after": []
+  },
+  "parent_residency_policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "physical_eviction": {
+    "active_worker_after": false,
+    "capability_id": "mission.analysis.low_power.full",
+    "checkpoint_fingerprint": "e17495dcf876f2d2ed6de516881b53d8629eaa7e2d5a65614617ab3148bc2553",
+    "execution_body_evicted": true,
+    "exit_code": 0,
+    "fingerprint": "ff422e08b68a3cc87faa411320efb1524b59e0320a264ce98624d647e5877845",
+    "forced_termination": false,
+    "graceful_shutdown_ack": true,
+    "logical_reclamation_receipt_fingerprint": "876cb5512615592733ec932326031d559a7e712aeed607979032fbb676cd813b",
+    "memory_reclaimed_bytes": null,
+    "physical_memory_reclamation_verified": false,
+    "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+    "process_terminated": true,
+    "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "residency_state_after_fingerprint": "ce289b23b12a3ad773959ea6221e6c28ea1384d65e2dd90adcb81b6b10b93f64",
+    "residency_state_before_fingerprint": "71fef61a31c7e4cf370ff5280b6b0edf9e52e22c43627b65465b1ce663e6f5b4",
+    "schema": "gestaltwandler.gw023_physical_eviction_receipt.v1",
+    "underlying_compact_registry_materialized_after": false,
+    "worker_before": {
+      "capability_id": "mission.analysis.low_power.full",
+      "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+      "generation": 1,
+      "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+      "pid": 20385,
+      "version": "0.15.1",
+      "worker_nonce": "bbf6e5dbeca6e188e9d298db6c5b9059"
+    }
+  },
+  "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+  "reference_fingerprint": "9d804df9f38a03b98abf7a4e658a96925578f4338edff9a27d521a4f2d5dd6a1",
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "reload": {
+    "capability_id": "mission.analysis.low_power.full",
+    "checkpoint_fingerprint": "e17495dcf876f2d2ed6de516881b53d8629eaa7e2d5a65614617ab3148bc2553",
+    "exact_artifact_identity_preserved": true,
+    "fingerprint": "56da31c290a70999752610dec29fa5fffe7f6db36758f92a972b248ed253201c",
+    "new_worker": {
+      "capability_id": "mission.analysis.low_power.full",
+      "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+      "generation": 2,
+      "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+      "pid": 20397,
+      "version": "0.15.1",
+      "worker_nonce": "c8f6bfb95659a72ce64dc3d6388f4851"
+    },
+    "old_worker": {
+      "capability_id": "mission.analysis.low_power.full",
+      "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+      "generation": 1,
+      "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+      "pid": 20385,
+      "version": "0.15.1",
+      "worker_nonce": "bbf6e5dbeca6e188e9d298db6c5b9059"
+    },
+    "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+    "prior_eviction_fingerprint": "ff422e08b68a3cc87faa411320efb1524b59e0320a264ce98624d647e5877845",
+    "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "schema": "gestaltwandler.gw023_physical_reload_receipt.v1",
+    "state_restored": true
+  },
+  "schema": "gestaltwandler.gw023_physical_eviction_reference.v1",
+  "second_execution": {
+    "byte_count": 133000,
+    "bytes_processed": 266000,
+    "cycles_completed": 2,
+    "mode": "low_power_full",
+    "quality": 0.86,
+    "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+  },
+  "selected_capability": "mission.analysis.low_power.full",
+  "state_continued_after_reload": true,
+  "structural_fingerprint": "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef"
+}

@@ -1,0 +1,4 @@
+workload_class: mission.analysis.reference_payload.v1
+environment_class: long_lived_compact_registry.reference_planning.v1
+fixture_sha256: 86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9
+target_hardware_identity_sha256: 3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88

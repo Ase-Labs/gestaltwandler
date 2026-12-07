@@ -1,0 +1,10 @@
+goal:
+  outcomes:
+    - type: terrain_assessed
+  constraints:
+    execution:
+      cpu_only: true
+      offline: true
+    quality:
+      minimum: 0.80
+  preferences: {}

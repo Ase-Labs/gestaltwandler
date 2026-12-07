@@ -1,0 +1,28 @@
+{
+  "fingerprint": "e70f373f9ccf7f5d9bdf3f85ed189178b78f440e5f5c29c777a655a9bc83ff96",
+  "full_reference_expected_byte_identical": false,
+  "hardware_identity": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "main_process_target_module_unloaded_source": true,
+  "main_process_target_module_unloaded_wheel": true,
+  "run_specific_fields": [
+    "pid",
+    "worker_nonce",
+    "working_set",
+    "reload_wall_time"
+  ],
+  "schema": "gestaltwandler.gw023_wheel_reproduction.v3",
+  "selected_capability_identical": true,
+  "source_reference_sha256": "ad7d05490edced86d8e2765d35ed060882b55dd1591ad5f2a6a5affaf79903bf",
+  "source_tests_passed": 358,
+  "state_sequence_identical": true,
+  "structural_fingerprint": "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef",
+  "structural_fingerprint_identical": true,
+  "underlying_compact_unmaterialized_source": true,
+  "underlying_compact_unmaterialized_wheel": true,
+  "version": "0.23.2",
+  "wheel_import_root": "separate_installed_target",
+  "wheel_reference_sha256": "184c388fbcac2b696263cf247b97232f780dff556bd18b86e142347e5261d9f7",
+  "wheel_tests_passed": 358,
+  "windows_validation_fingerprint": "a933909747293cff5ff2ce016e5697e011e6b08169ca4f3c2a82a3e7fc1abc4b",
+  "windows_validation_semantically_replayed": true
+}

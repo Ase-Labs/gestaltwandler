@@ -1,0 +1,599 @@
+{
+  "compact_capability_count": 10,
+  "compact_dna_fingerprint": "8d2ce938a65c4c7c74d8c1bdebe34a4e89a919e393505d10ee6d5264015d5f08",
+  "compact_materialized_after_metadata_lookup": 0,
+  "compact_materialized_initial": 0,
+  "compact_registry_sha256": "ef253fabe5121bc628487e4115dc89168b551ae286f5f7293485def74229b6cb",
+  "cycles": [
+    {
+      "cycle": 1,
+      "degradation_event": null,
+      "experience_fingerprint": "67cef6e6648a7080122104126775d34d3e8a7e9da056dd900f56f5192162e1ac",
+      "fallback_events": [],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.full",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.perception.lidar",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "drive",
+        "communication_mode": "connected",
+        "distance_total": 1.0,
+        "mode": "full",
+        "navigation_cycle": 1,
+        "sensor": "lidar",
+        "speed_mps": 1.0
+      },
+      "navigation_capability": "robot.navigation.full",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 70.0,
+        "communication_available": true,
+        "cpu_available": "high",
+        "lidar_available": true,
+        "low_light": false,
+        "name": "normal",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "e817c7c48fb60b277b901476254bad5839b6c990ba56a10209d6371342f38c91",
+      "state_migration_event": null
+    },
+    {
+      "cycle": 2,
+      "degradation_event": null,
+      "experience_fingerprint": "e33950c047ad9464aba5fa888092725c124ae330a8d6ffa739458a83c5d2cba6",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.full",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "drive",
+        "communication_mode": "connected",
+        "distance_total": 2.0,
+        "mode": "full",
+        "navigation_cycle": 2,
+        "sensor": "stereo",
+        "speed_mps": 1.0
+      },
+      "navigation_capability": "robot.navigation.full",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 65.0,
+        "communication_available": true,
+        "cpu_available": "high",
+        "lidar_available": false,
+        "low_light": false,
+        "name": "lidar_failure",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "e4ff6d4e4d39490659aefaafb2e815f63e50c85749b9dfca42a6186337bd024c",
+      "state_migration_event": null
+    },
+    {
+      "cycle": 3,
+      "degradation_event": null,
+      "experience_fingerprint": "f1d04e869b7ba4fde68f97cc096c29e95b6463028fd4e9d3273efeb19c775b0e",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.low_power.full",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.navigation.low_power.full",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "drive",
+        "communication_mode": "connected",
+        "distance_total": 2.55,
+        "mode": "low_power_full",
+        "navigation_cycle": 3,
+        "sensor": "stereo",
+        "speed_mps": 0.55
+      },
+      "navigation_capability": "robot.navigation.low_power.full",
+      "reconfiguration_event": {
+        "cycle": 3,
+        "new_navigation": "robot.navigation.low_power.full",
+        "previous_navigation": "robot.navigation.full",
+        "reason": "battery_percent below 20 selects the low-energy navigation Gestalt",
+        "trigger": "SITUATION_CHANGED"
+      },
+      "replanned": true,
+      "situation": {
+        "battery_percent": 15.0,
+        "communication_available": true,
+        "cpu_available": "high",
+        "lidar_available": false,
+        "low_light": false,
+        "name": "low_battery",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "b1668b191abcb73f8b7e516989970e98c382bdb644179cf98978d9108db5ca11",
+      "state_migration_event": {
+        "cycle": 3,
+        "exported_type": "robot.navigation_state.v1",
+        "imported_type": "robot.navigation_state.v1",
+        "source_capability": "robot.navigation.full",
+        "state_digest": "15791cac88075bf7955dc01107d62c11023a880de6680f65f6228b095b1aaccf",
+        "target_capability": "robot.navigation.low_power.full",
+        "transformer_id": null
+      }
+    },
+    {
+      "cycle": 4,
+      "degradation_event": null,
+      "experience_fingerprint": "ff06833be21399db5522c90684fbdc3335e723e30d720601dd9c3e2a109bcdc1",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.low_power.full",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.navigation.low_power.full",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "drive",
+        "communication_mode": "connected",
+        "distance_total": 2.87,
+        "mode": "low_power_full",
+        "navigation_cycle": 4,
+        "sensor": "stereo",
+        "speed_mps": 0.32
+      },
+      "navigation_capability": "robot.navigation.low_power.full",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 14.0,
+        "communication_available": true,
+        "cpu_available": "high",
+        "lidar_available": false,
+        "low_light": true,
+        "name": "low_light",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "c1b898403b861722342d3189eb402a46cb582739e172adb60008e13e54cdced0",
+      "state_migration_event": null
+    },
+    {
+      "cycle": 5,
+      "degradation_event": null,
+      "experience_fingerprint": "e293c98c9d9f5c934886257a9337198146bff63887cc54260643e04619f60475",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.low_power.full",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.navigation.low_power.full",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "drive",
+        "communication_mode": "local_autonomy",
+        "distance_total": 3.19,
+        "mode": "low_power_full",
+        "navigation_cycle": 5,
+        "sensor": "stereo",
+        "speed_mps": 0.32
+      },
+      "navigation_capability": "robot.navigation.low_power.full",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 13.0,
+        "communication_available": false,
+        "cpu_available": "high",
+        "lidar_available": false,
+        "low_light": true,
+        "name": "communication_failure",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "7ce85273106bfda51dcba54895d0682514a746035dcb88d6a0f4d3bcb919f176",
+      "state_migration_event": null
+    },
+    {
+      "cycle": 6,
+      "degradation_event": {
+        "cycle": 6,
+        "resource": "cpu",
+        "source_capability": "robot.navigation.low_power.full",
+        "source_level": "full",
+        "target_capability": "robot.navigation.low_power.degraded",
+        "target_level": "degraded",
+        "trigger": "resource_limit"
+      },
+      "experience_fingerprint": "228dc2599bf13551ad749d60fc4fe678bac4287d04c94be2ec2cf36920d01aa7",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.low_power.degraded",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.navigation.low_power.degraded",
+        "robot.navigation.low_power.full",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "drive",
+        "communication_mode": "local_autonomy",
+        "distance_total": 3.57,
+        "mode": "low_power_degraded",
+        "navigation_cycle": 6,
+        "sensor": "stereo",
+        "speed_mps": 0.38
+      },
+      "navigation_capability": "robot.navigation.low_power.degraded",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 12.0,
+        "communication_available": false,
+        "cpu_available": "critical",
+        "lidar_available": false,
+        "low_light": true,
+        "name": "cpu_pressure_degraded",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "bc7a769da80781546ea5f0587b71f909079706f1f0c2e5a9c994883b91ac1339",
+      "state_migration_event": {
+        "cycle": 6,
+        "exported_type": "robot.navigation_state.v1",
+        "imported_type": "robot.navigation_state.v1",
+        "source_capability": "robot.navigation.low_power.full",
+        "state_digest": "8d528d9efc1183540314ff6f2b748dd3aa93ed37477738e3e9f2d420f240f256",
+        "target_capability": "robot.navigation.low_power.degraded",
+        "transformer_id": null
+      }
+    },
+    {
+      "cycle": 7,
+      "degradation_event": {
+        "cycle": 7,
+        "resource": "cpu",
+        "source_capability": "robot.navigation.low_power.degraded",
+        "source_level": "degraded",
+        "target_capability": "robot.navigation.low_power.fallback",
+        "target_level": "fallback",
+        "trigger": "resource_limit"
+      },
+      "experience_fingerprint": "e3776cd56fe367a3503900f1abe50e090536a5eb2297cc3b6196d11f57c88c61",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.low_power.fallback",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.navigation.low_power.degraded",
+        "robot.navigation.low_power.fallback",
+        "robot.navigation.low_power.full",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "drive",
+        "communication_mode": "local_autonomy",
+        "distance_total": 3.83,
+        "mode": "low_power_fallback_tier",
+        "navigation_cycle": 7,
+        "sensor": "stereo",
+        "speed_mps": 0.26
+      },
+      "navigation_capability": "robot.navigation.low_power.fallback",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 11.0,
+        "communication_available": false,
+        "cpu_available": "critical",
+        "lidar_available": false,
+        "low_light": true,
+        "name": "cpu_pressure_fallback_tier",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "1fbba7b2734487b4528d8a2fafe20a8ead8cae1139d7d51ea4484e5ac522dbef",
+      "state_migration_event": {
+        "cycle": 7,
+        "exported_type": "robot.navigation_state.v1",
+        "imported_type": "robot.navigation_state.v1",
+        "source_capability": "robot.navigation.low_power.degraded",
+        "state_digest": "90505c26e49a04fd5825eb7ef594c04a3299d906485f6deea8bd5b8035dff29d",
+        "target_capability": "robot.navigation.low_power.fallback",
+        "transformer_id": null
+      }
+    },
+    {
+      "cycle": 8,
+      "degradation_event": {
+        "cycle": 8,
+        "resource": "cpu",
+        "source_capability": "robot.navigation.low_power.fallback",
+        "source_level": "fallback",
+        "target_capability": "robot.navigation.low_power.minimal",
+        "target_level": "minimal",
+        "trigger": "resource_limit"
+      },
+      "experience_fingerprint": "3edda17034dff8a110426091b64ccaf171b5b4187221c893218361b79ba0467b",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.low_power.minimal",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.navigation.low_power.degraded",
+        "robot.navigation.low_power.fallback",
+        "robot.navigation.low_power.full",
+        "robot.navigation.low_power.minimal",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "crawl",
+        "communication_mode": "local_autonomy",
+        "distance_total": 3.95,
+        "mode": "low_power_minimal",
+        "navigation_cycle": 8,
+        "sensor": "stereo",
+        "speed_mps": 0.12
+      },
+      "navigation_capability": "robot.navigation.low_power.minimal",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 10.0,
+        "communication_available": false,
+        "cpu_available": "critical",
+        "lidar_available": false,
+        "low_light": true,
+        "name": "cpu_pressure_minimal",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "ac8ceead1b5e9b8e835cfc62a985b2c1d56ddd81653a38941878f197151772c9",
+      "state_migration_event": {
+        "cycle": 8,
+        "exported_type": "robot.navigation_state.v1",
+        "imported_type": "robot.navigation_state.v1",
+        "source_capability": "robot.navigation.low_power.fallback",
+        "state_digest": "7fb2d00bd9d6ab536f572ef6153e882a4b0fae7cccc4d5e90c27e356ec8d2326",
+        "target_capability": "robot.navigation.low_power.minimal",
+        "transformer_id": null
+      }
+    },
+    {
+      "cycle": 9,
+      "degradation_event": {
+        "cycle": 9,
+        "resource": "cpu",
+        "source_capability": "robot.navigation.low_power.minimal",
+        "source_level": "minimal",
+        "target_capability": "robot.navigation.safe_state",
+        "target_level": "safe_state",
+        "trigger": "resource_limit"
+      },
+      "experience_fingerprint": "85c209fd9e97101ac07cd8208f1e650190e0af5b02ea3fbded5507297969d6b2",
+      "fallback_events": [
+        {
+          "fallback": "robot.perception.stereo",
+          "primary": "robot.perception.lidar",
+          "primary_error": "FallbackSignal: LiDAR unavailable in current sensor snapshot",
+          "trigger": "hardware_loss"
+        }
+      ],
+      "gestalt": [
+        "robot.sensor.snapshot",
+        "robot.perception.lidar ?? robot.perception.stereo",
+        "robot.navigation.safe_state",
+        "robot.motor.apply"
+      ],
+      "materialized_after_cycle": [
+        "robot.motor.apply",
+        "robot.navigation.full",
+        "robot.navigation.low_power.degraded",
+        "robot.navigation.low_power.fallback",
+        "robot.navigation.low_power.full",
+        "robot.navigation.low_power.minimal",
+        "robot.navigation.safe_state",
+        "robot.perception.lidar",
+        "robot.perception.stereo",
+        "robot.sensor.snapshot"
+      ],
+      "motor_receipt": {
+        "accepted": true,
+        "action": "stop",
+        "communication_mode": "local_autonomy",
+        "distance_total": 3.95,
+        "mode": "safe_state",
+        "navigation_cycle": 9,
+        "sensor": "stereo",
+        "speed_mps": 0.0
+      },
+      "navigation_capability": "robot.navigation.safe_state",
+      "reconfiguration_event": null,
+      "replanned": true,
+      "situation": {
+        "battery_percent": 9.0,
+        "communication_available": false,
+        "cpu_available": "critical",
+        "lidar_available": false,
+        "low_light": true,
+        "name": "cpu_pressure_safe_state",
+        "obstacle_distance_m": 4.0,
+        "target_distance_m": 12.0
+      },
+      "situation_sha256": "a8cdc3b079976e6ebf03a0430ff1e5f28c52c7696e48f7929a14463145de2d1c",
+      "state_migration_event": {
+        "cycle": 9,
+        "exported_type": "robot.navigation_state.v1",
+        "imported_type": "robot.navigation_state.v1",
+        "source_capability": "robot.navigation.low_power.minimal",
+        "state_digest": "0ae6fa34cadcc8866ecb4559faebaa25b57d5422d19c19ddccc82dccd872141e",
+        "target_capability": "robot.navigation.safe_state",
+        "transformer_id": null
+      }
+    }
+  ],
+  "decision_fingerprint": "2ce1338c935116a0a97fb3802f4bcac29ae79a3003afe240f15e61832abbb422",
+  "experience_records": 9,
+  "experience_scope": {
+    "environment_class": "closed_world.robot_sim.v1",
+    "schema": "gestaltwandler.experience_scope.v1",
+    "workload_class": "robotics.reference_mission.v1"
+  },
+  "experience_scope_sha256": "79bb8638bc5e00003eb1a0f5cf5baa4ae719b05fbbdebb5affd65311e7923944",
+  "materialized_final": [
+    "robot.motor.apply",
+    "robot.navigation.full",
+    "robot.navigation.low_power.degraded",
+    "robot.navigation.low_power.fallback",
+    "robot.navigation.low_power.full",
+    "robot.navigation.low_power.minimal",
+    "robot.navigation.safe_state",
+    "robot.perception.lidar",
+    "robot.perception.stereo",
+    "robot.sensor.snapshot"
+  ],
+  "schema": "gestaltwandler.robotics_demonstrator.v1",
+  "terrain_preflight": {
+    "assimilation_fingerprint": "d35472108c0aa4c7449698e3bdd838b4ca26fe50455343a55b9db91a89b8cae6",
+    "authority_fingerprint": "296fae760daf70b4e63ace92fe194599e2b7c62cfb3e10efd7e6c1de3748024c",
+    "authority_grants": [
+      "459cc5f0841bcc65e3d651837b5096a1307044b2867b4414a2144dcd05d6d932"
+    ],
+    "authority_status": "satisfied",
+    "base_gap_fingerprint": "5b19b2b1722e79f7033806d72e2ede660d42be3f17c410bf55fb406663fa772a",
+    "base_gap_reason": "no_provider",
+    "base_gap_status": "gap",
+    "genesis_specification_fingerprint": "083a03c228474137d588ccbc671f371f8ef2ba57d99eb6e2e04e38804bc52733",
+    "genesis_work_order_fingerprint": "36ba13de47c1efa259482c0783bd79b6c3f1aca1c23dbf9b4c60961ebb54f67a",
+    "qualification_fingerprint": "fe45aca66de3e1c4d9dd4eab14460fa81f46493dbeb9c35aca953e2c36f65039",
+    "terrain_result": {
+      "confidence": 0.99,
+      "label": "vegetation",
+      "mean_rgb": [
+        55.0,
+        175.0,
+        65.0
+      ]
+    }
+  }
+}

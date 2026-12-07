@@ -1,0 +1,32 @@
+{
+  "cng_is_additional_authorization_not_replacement": true,
+  "cng_policy_fingerprint": "8e96f797b3fdd2fb8a46934f9f209e5fe611ecc5e3495ba79d4f27dbc731dbc7",
+  "combined_source_test_state": "522/522",
+  "dual_authorization_count": 30,
+  "fingerprint": "57f8348dd453afb3ccb2d8c32f74757cb2f67734c96cc07a9c054adb60c4fc01",
+  "gw029_ed25519_remains_required": true,
+  "gw030_test_state": "14/14",
+  "hardware_attestation_claimed": false,
+  "os_protected_private_key_verified_in_reference": false,
+  "parent": "GW-029 Chef-Planer v0.29.1",
+  "parent_test_state": "508/508",
+  "reference_emulator_is_cng_evidence": false,
+  "reference_full_fingerprint": "270a51b8bbef026059f74b8f1ceb2704b2686326fd0af15bb686a194f691553e",
+  "reference_mode": "reference_emulator",
+  "reference_structural_fingerprint": "a5facd92f4a11522048c5c7bee586e822d5ec331cff133693b4a6941a9f5fda5",
+  "schema": "gestaltwandler.gw030_integration_evidence.v1",
+  "status": "software_contract_complete_awaiting_windows_cng_hardware_gate",
+  "tpm_backing_claimed": false,
+  "version": "0.30.0",
+  "wheel_reproduction_fingerprint": "25eaefcaef63a0a8511afc1aa4fbdb69ae5d7805efa77b85d62c6cc6570e75eb",
+  "wheel_structural_fingerprint": "a5facd92f4a11522048c5c7bee586e822d5ec331cff133693b4a6941a9f5fda5",
+  "wheel_test_state": "522/522",
+  "windows_cng_hardware_gate_required": true,
+  "windows_gate_required_claims": [
+    "Microsoft Software Key Storage Provider",
+    "CurrentUser/My certificate-store binding",
+    "CNG export policy = non-exportable",
+    "private-key export attempt fails",
+    "NCrypt key-handle signing with no Python private-key bytes"
+  ]
+}

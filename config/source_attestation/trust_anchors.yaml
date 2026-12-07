@@ -1,0 +1,21 @@
+schema: gestaltwandler.gw028_source_trust_anchor_registry.v1
+registry_id: gw028.reference_source_trust_roots_v1
+anchors:
+- trust_anchor_id: gw028.reference.gw028.connectivity_policy.reference.v1.ed25519.v1
+  adapter_id: gw028.connectivity_policy.reference.v1
+  public_key_b64: 3sSoqCe3MHVSiy4qyeJeZ1TnbTJ+je2+V2NNlDLjokI=
+  public_key_sha256: 263accdfb0c84e57086cfde7cedb50007c2339a57bf65017f7ed5e1d51c9549b
+  trust_semantics: configured_reference_ed25519_public_key_v1
+  production_root_of_trust: false
+- trust_anchor_id: gw028.reference.gw028.platform_availability.reference.v1.ed25519.v1
+  adapter_id: gw028.platform_availability.reference.v1
+  public_key_b64: ime9DDZJUetZL/k10IL05fWSFbu8iYYGvfC1vrywFaQ=
+  public_key_sha256: 2ebc4a971da1a3ef291a6b058303c8cafb3b00a5e8694496d94a29f920215232
+  trust_semantics: configured_reference_ed25519_public_key_v1
+  production_root_of_trust: false
+- trust_anchor_id: gw028.reference.gw028.resource_budget.reference.v1.ed25519.v1
+  adapter_id: gw028.resource_budget.reference.v1
+  public_key_b64: WZnpPTCz9KgCmp2684FEf964Ntatx4q1BFrTATO5v+A=
+  public_key_sha256: 6bc7add5557b4d1dd417406807f17ad70c447d98073cfa37f3cf9825a02cb333
+  trust_semantics: configured_reference_ed25519_public_key_v1
+  production_root_of_trust: false

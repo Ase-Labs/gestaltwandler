@@ -1,0 +1,28 @@
+{
+  "boundaries": {
+    "cryptographic_source_authentication_claimed": false,
+    "hardware_attestation_claimed": false,
+    "memory_reclaimed_bytes": null,
+    "physical_memory_reclamation_verified": false,
+    "planning_authority": "ranking_only",
+    "snapshot_source": "external_explicit_reference_observer_v1",
+    "wall_clock_freshness_claimed": false
+  },
+  "current_use_replay": "must validate expected_target_cycle",
+  "decision": "freeze bound_input_plus_issuance_ledger_replay_v1 with explicit current-use-cycle binding",
+  "fingerprint": "b4871916bfe9ddcaf8437885b333dfe3ae4fe51f9498e42c7e3c6a30c788a028",
+  "historical_audit_replay": "allowed without current-use authority claim",
+  "integration_evidence_fingerprint": "9497e391577134e2ab6fb457b5ff4fdf328b42f07c9238677e6bb6d87cb11c68",
+  "new_invariant": "preuse_receipt_target_cycle_equals_current_mission_cycle_v1",
+  "observation_authority_context_fingerprint": "190931c6295efa90ac344b716f32c0ba6293d40dffe6f0b212bda3d890d03013",
+  "observation_plan_fingerprint": "2f2784a914a8d5c55a1c40b994c1ee61cd47fa330f40d5259f9ab6685d0257ec",
+  "observation_policy_fingerprint": "28efc440b54ea5a1dadf0adee5658f8bff18978655d27f8f68c7f1e2039d87fa",
+  "schema": "gestaltwandler.gw027_chefplanner_freeze_evidence.v1",
+  "source_reference_sha256": "baa1027c88a7839e444679e13f3bdc8852f166ef390dbc25de127589b7df00c0",
+  "status": "FROZEN",
+  "structural_mission_fingerprint": "0c33fdc0bba02417efc321ca8513b02220594a26020a0ab2d2aac085805cd4ee",
+  "test_gate_fingerprint": "dc77f09c18b1b033caac602ab101c406ce7548f17cb353ef8e9dc6374387bd9d",
+  "version": "0.27.1",
+  "wheel_reference_sha256": "c4d9e3710b3fdfd1cdef496eca76203217276f892bb388dc0a50b8161a24b673",
+  "wheel_reproduction_fingerprint": "6fba44b24e54b456866a1012603c397c8801641edd3e074339fd270df584bf89"
+}

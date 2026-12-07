@@ -1,0 +1,34 @@
+{
+  "authority_class": "observational_non_authoritative",
+  "base_decision_fingerprint": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "fallback_attempt_provenance_bound": true,
+  "hard_constraint_authority_changed": false,
+  "measurement_profile_fingerprint": "5bd546b5e7224cb5e170695427cbf1c5a9140a09998dc3d4b1389f9ff887776d",
+  "planning_values_overwritten": false,
+  "qualification_authority_changed": false,
+  "schema": "gestaltwandler.gw017_integration_evidence.v2",
+  "source_reference": {
+    "cycle_process_cpu_total_ns": 20096858,
+    "cycle_wall_time_total_ns": 18856471,
+    "runtime_cycles": 19,
+    "sampled_process_rss_peak_bytes": 117698560,
+    "state_transitions": 10,
+    "transition_process_cpu_total_ns": 6134016,
+    "transition_wall_time_total_ns": 5662642
+  },
+  "state_transformer_artifact_provenance_bound": true,
+  "structural_fingerprint": "424e734e5e9cbee7efc9c5e3da45c2ca42e64fcedcdd9149c94c11dfc74af3a8",
+  "transition_cycles": [
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    12,
+    15,
+    17,
+    19
+  ],
+  "version": "0.17.1"
+}

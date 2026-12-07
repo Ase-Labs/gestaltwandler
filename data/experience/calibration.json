@@ -1,0 +1,62 @@
+{
+  "decision_fingerprint": "244e6c86dd93cf1d0381da94abfedc1f6d1268c891f20e7d053cb59e78cf0683",
+  "entries": [
+    {
+      "calibrated_storage_factor": 0.041458646616541354,
+      "capability_id": "compress.fast",
+      "capability_version": "0.2.1",
+      "code_sha256": "6313a6e2db31102edc4b5978c41de8b770b4da78b2db7dfc76381d062b58c2e6",
+      "meta_sha256": "d3f6adf4df3790d31a10b02df0818c8ad091c75fbfb7526f4b331f332ff4937f",
+      "observed_duration_ns_p95": 807932,
+      "observed_quality_mean": 1.0,
+      "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+      "source_experience_count": 3,
+      "source_profile_fingerprint": "38b9e2c952b83254573ae6f2ebc44fc5de9e1f67f99d002322c0922951e9c9b9"
+    },
+    {
+      "calibrated_storage_factor": 0.02536842105263158,
+      "capability_id": "compress.strong",
+      "capability_version": "0.2.1",
+      "code_sha256": "d4fe22513c3e4b5ad2feaf6f1b8c533fdb39ec3d89e5885eb629e0ec6231e225",
+      "meta_sha256": "3ecc02f592f377f7b3f1de27a3df1ffbac5540e5dc4769938d60697c23a9df83",
+      "observed_duration_ns_p95": 1854141,
+      "observed_quality_mean": 1.0,
+      "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+      "source_experience_count": 3,
+      "source_profile_fingerprint": "87d879c9de5dd0e1f01546410e42ebb323d92041d2203cb6f20f9da493d29006"
+    },
+    {
+      "calibrated_storage_factor": null,
+      "capability_id": "data.source",
+      "capability_version": "0.2.1",
+      "code_sha256": "0c105812b0683f41a3f2880e20c8a82abe81b3cf19b155b47d417454a6e64744",
+      "meta_sha256": "592ff714170a2b792b51f169073a0279a892860dd6c776c25dd93967d32b16e6",
+      "observed_duration_ns_p95": 361643,
+      "observed_quality_mean": null,
+      "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+      "source_experience_count": 6,
+      "source_profile_fingerprint": "4fd03861720cc8e4e8ada57cd90d1efaf2833a8931df16f8a5459546b9fc8b67"
+    },
+    {
+      "calibrated_storage_factor": null,
+      "capability_id": "store.data",
+      "capability_version": "0.2.1",
+      "code_sha256": "dda1a42123517f35fb002fefc6879007c92a8f7641553c72809529248824ee52",
+      "meta_sha256": "9e99e9cd472bad66da7a74fba54f94cd1e28f0fbe01f2108b0974139de0580f5",
+      "observed_duration_ns_p95": 82999,
+      "observed_quality_mean": null,
+      "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+      "source_experience_count": 6,
+      "source_profile_fingerprint": "32fbdb1dce3914aa55c1a0c977f22f92d6ee58311e82eccee36025eeb7cebe4e"
+    }
+  ],
+  "fingerprint": "86342fb5694ba44c40d019583644c6a2e71cc05f9d4fcdeda7210ad0007dba76",
+  "minimum_samples": 3,
+  "schema": "gestaltwandler.meta_calibration.v1",
+  "scope": {
+    "environment_class": "local.python.v1",
+    "schema": "gestaltwandler.experience_scope.v1",
+    "workload_class": "demo.text.sample.v1"
+  },
+  "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b"
+}

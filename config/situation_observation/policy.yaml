@@ -1,0 +1,62 @@
+schema: gestaltwandler.gw027_observation_authority_policy.v1
+policy_id: gw027.reference_situation_observation_authority_v1
+authority: authorized_observation_provenance_freshness_only
+observation_source_semantics: authorized_runtime_observer_issuance_v1
+freshness_semantics: mission_cycle_max_age_v1
+authority_clock: mission_cycle_boundary_monotonic_v1
+field_authority_semantics: single_authorized_observer_per_field_v1
+source_integrity_semantics: bound_input_plus_issuance_ledger_replay_v1
+wall_clock_freshness_claimed: false
+cryptographic_source_authentication_claimed: false
+hardware_attestation_claimed: false
+receipt_replay_required_before_gw026: true
+profile_id_input_permitted: false
+parent_gw026_policy_fingerprint: 8fa2f0fbf5b67b07a503529f3caf8680cdb158d515ead8b75b1ee8b5cab70bf2
+parent_resolution_authority_context_fingerprint: d1578be803662dc3b5eef0695fa661ce6fc41d234dea3c219dec2490a4ea0962
+parent_gw026_mission_plan_fingerprint: 5e3cce53caf95586c143365fc15394778723f32548581ead644716a0f7bebad3
+observation_plan_fingerprint: 2f2784a914a8d5c55a1c40b994c1ee61cd47fa330f40d5259f9ab6685d0257ec
+authority_context_fingerprint: 190931c6295efa90ac344b716f32c0ba6293d40dffe6f0b212bda3d890d03013
+mission_id: situation_profile_resolution.reference.v1
+required_fields:
+- cpu_available_units
+- energy_available_j
+- gpu_available
+- hardware_health
+- network_available
+- offline_required
+- ram_available_mb
+- storage_available_mb
+observers:
+- observer_id: gw027.connectivity.reference.v1
+  observer_version: "1"
+  source_kind: external_explicit_reference_observer_v1
+  fields:
+  - field_name: network_available
+    max_age_cycles: 0
+  - field_name: offline_required
+    max_age_cycles: 0
+- observer_id: gw027.platform.reference.v1
+  observer_version: "1"
+  source_kind: external_explicit_reference_observer_v1
+  fields:
+  - field_name: gpu_available
+    max_age_cycles: 0
+  - field_name: hardware_health
+    max_age_cycles: 0
+- observer_id: gw027.resources.reference.v1
+  observer_version: "1"
+  source_kind: external_explicit_reference_observer_v1
+  fields:
+  - field_name: cpu_available_units
+    max_age_cycles: 0
+  - field_name: energy_available_j
+    max_age_cycles: 0
+  - field_name: ram_available_mb
+    max_age_cycles: 0
+  - field_name: storage_available_mb
+    max_age_cycles: 0
+may_select_profile: false
+may_change_hard_feasibility_directly: false
+may_change_safety: false
+may_change_qualification_authority: false
+may_claim_hardware_measurement: false

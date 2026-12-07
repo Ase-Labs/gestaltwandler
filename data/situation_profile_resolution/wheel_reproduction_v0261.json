@@ -1,0 +1,31 @@
+{
+  "final_canonical_state_identical": true,
+  "fingerprint": "197141f0e2f3b1ea467cad2507ebf8d01c1472acfb034665ee0ce9e17b2ef8b5",
+  "full_reference_byte_identical": false,
+  "hard_feasible_cohorts_identical": true,
+  "physical_eviction_sequence_identical": true,
+  "profile_sequence_identical": true,
+  "reload_generation_sequence_identical": true,
+  "resolution_authority_context_fingerprint": "d1578be803662dc3b5eef0695fa661ce6fc41d234dea3c219dec2490a4ea0962",
+  "resolution_decision_fingerprints_identical": true,
+  "run_specific_fields_explain_difference": [
+    "worker_pid",
+    "worker_nonce",
+    "worker runtime receipts"
+  ],
+  "schema": "gestaltwandler.gw026_wheel_reproduction.v2",
+  "selection_sequence_identical": true,
+  "source_import": "project src (PYTHONPATH=src)",
+  "source_reference_fingerprint": "b920d95b23b4a8a629df6c14332cfc18fb07fb4f99dd721f4a31a66e605f9789",
+  "source_reference_sha256": "165406d43d54ec92eca9004b33d9e9e25e9e8da83edca85a7374dec8ddb1038a",
+  "source_structural_fingerprint": "171475d7a90b68e0e9c32ade25d76caddd01f9d185e005cbc9d7f8da9a6df0c6",
+  "source_tests": "427/427 passed (399 inherited + 28 GW-026; process-boundary files isolated)",
+  "structural_fingerprint_identical": true,
+  "version": "0.26.1",
+  "wheel_import": "/mnt/data/gw026_v0261_final_wheel_site/gestaltwandler/__init__.py",
+  "wheel_reference_fingerprint": "c6bda833483e5123b62732120d9b5935314da951ffcbb7ccc72c088450aac8b1",
+  "wheel_reference_sha256": "b2a552837bfdc22722e0f18a2a580eddc004acbd988a14808bb9255bddedfd3c",
+  "wheel_sha256": "ffed29f5d2526590ade6a6395795eb8af33cedb5e73d67b99235d4d35684b0fb",
+  "wheel_structural_fingerprint": "171475d7a90b68e0e9c32ade25d76caddd01f9d185e005cbc9d7f8da9a6df0c6",
+  "wheel_tests": "427/427 passed (399 inherited + 28 GW-026; installed final wheel)"
+}

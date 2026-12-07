@@ -1,0 +1,70 @@
+schema: gestaltwandler.gw028_source_authenticity_policy.v1
+policy_id: gw028.reference_source_authenticity_policy_v1
+authority: cryptographic_source_adapter_authenticity_only
+signature_algorithm: ed25519_v1
+attestation_semantics: adapter_signed_bound_source_claim_v1
+nonce_semantics: authority_issued_unique_per_attestation_cycle_nonce_replayable_receipt_v1
+source_path_semantics: exact_adapter_source_path_binding_v1
+parent_gw027_policy_fingerprint: 28efc440b54ea5a1dadf0adee5658f8bff18978655d27f8f68c7f1e2039d87fa
+parent_gw027_authority_context_fingerprint: 190931c6295efa90ac344b716f32c0ba6293d40dffe6f0b212bda3d890d03013
+parent_gw027_observation_plan_fingerprint: 2f2784a914a8d5c55a1c40b994c1ee61cd47fa330f40d5259f9ab6685d0257ec
+source_plan_fingerprint: 90fc9a2a1b56a688fb986dc9b68798b9655c0f56fdd94fa35f580040215e9566
+authority_context_fingerprint: 194e83793808371824a946e68673f83391bd6d1b96e4d39fe631548032a2b605
+mission_id: situation_profile_resolution.reference.v1
+cryptographic_adapter_authentication_claimed: true
+underlying_os_hardware_source_authentication_claimed: false
+hardware_attestation_claimed: false
+production_key_protection_claimed: false
+reference_private_keys_are_test_fixtures: true
+wall_clock_freshness_claimed: false
+parent_gw027_freshness_still_required: true
+may_select_profile: false
+may_change_hard_feasibility_directly: false
+may_change_safety: false
+may_change_qualification_authority: false
+adapters:
+- adapter_id: gw028.connectivity_policy.reference.v1
+  adapter_version: '1'
+  observer_id: gw027.connectivity.reference.v1
+  observer_version: '1'
+  source_class: mission_connectivity_policy_controller_reference_v1
+  measurement_path_id: bound_reference_connectivity_policy_values_v1
+  attestation_kind: ed25519_adapter_statement_v1
+  trust_anchor_id: gw028.reference.gw028.connectivity_policy.reference.v1.ed25519.v1
+  public_key_b64: 3sSoqCe3MHVSiy4qyeJeZ1TnbTJ+je2+V2NNlDLjokI=
+  public_key_sha256: 263accdfb0c84e57086cfde7cedb50007c2339a57bf65017f7ed5e1d51c9549b
+  fields:
+  - network_available
+  - offline_required
+  underlying_os_hardware_source_attested: false
+- adapter_id: gw028.platform_availability.reference.v1
+  adapter_version: '1'
+  observer_id: gw027.platform.reference.v1
+  observer_version: '1'
+  source_class: mission_platform_availability_controller_reference_v1
+  measurement_path_id: bound_reference_platform_availability_values_v1
+  attestation_kind: ed25519_adapter_statement_v1
+  trust_anchor_id: gw028.reference.gw028.platform_availability.reference.v1.ed25519.v1
+  public_key_b64: ime9DDZJUetZL/k10IL05fWSFbu8iYYGvfC1vrywFaQ=
+  public_key_sha256: 2ebc4a971da1a3ef291a6b058303c8cafb3b00a5e8694496d94a29f920215232
+  fields:
+  - gpu_available
+  - hardware_health
+  underlying_os_hardware_source_attested: false
+- adapter_id: gw028.resource_budget.reference.v1
+  adapter_version: '1'
+  observer_id: gw027.resources.reference.v1
+  observer_version: '1'
+  source_class: mission_resource_budget_controller_reference_v1
+  measurement_path_id: bound_reference_resource_budget_values_v1
+  attestation_kind: ed25519_adapter_statement_v1
+  trust_anchor_id: gw028.reference.gw028.resource_budget.reference.v1.ed25519.v1
+  public_key_b64: WZnpPTCz9KgCmp2684FEf964Ntatx4q1BFrTATO5v+A=
+  public_key_sha256: 6bc7add5557b4d1dd417406807f17ad70c447d98073cfa37f3cf9825a02cb333
+  fields:
+  - cpu_available_units
+  - energy_available_j
+  - ram_available_mb
+  - storage_available_mb
+  underlying_os_hardware_source_attested: false
+trust_anchor_registry_fingerprint: 8e2d01b176a1aabcc0db4849d1d58b15de659038ee0ee6637957c350ff16bc64

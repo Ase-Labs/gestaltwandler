@@ -1,0 +1,55 @@
+capability:
+  id: compress.full
+  version: 0.7.1
+  kind: transform
+  purpose: Full lossless compression service tier
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs: []
+  degradation:
+    level: full
+    next_capability: compress.degraded
+    when:
+    - resource_limit
+    - hardware_loss
+    - quality_below
+    - environment_change
+    - dependency_failure
+    resource_relief:
+    - cpu
+  implementation: gestaltwandler.degradation_implementations:compress_full
+  resources:
+    cpu_cost: 1.3
+    storage_factor: 0.25
+  invariants:
+  - lossless_compression
+  - typed_contract_preserved
+  - degradation_policy_bound_to_meta
+  code_sha256: 0ccb37610527d34a431e9bc9aec7fa2606570da70527db86b12fb42c4fc65fab
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-006
+  current_work: GW-007 WorkDNA Agent Handoff demonstrator
+  handoff:
+    next_role: optimization_developer
+    task: Continue work on compress.full without weakening its frozen degradation,
+      typing, lossless, or MetaLayer-authority contracts.
+  context:
+    required:
+    - project.master
+    - decision.gw006_freeze
+    - source.degradation
+    - manifest.compress_full
+    irrelevant:
+    - source.fallback_composer
+    - source.state_transformers

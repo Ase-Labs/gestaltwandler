@@ -1,0 +1,37 @@
+{
+  "authority": {
+    "class": "observational_non_authoritative",
+    "incremental_rss_semantics": "fresh_process_incremental_envelope_not_memory_ownership",
+    "may_change_qualification_authority": false,
+    "may_change_safety": false,
+    "may_replace_capability_ram_budget": false,
+    "may_replace_cpu_units": false,
+    "may_replace_transition_cost_units": false,
+    "may_satisfy_hard_budget": false
+  },
+  "freeze_hardening": {
+    "fresh_process_instance_proof_required_by_windows_gate": true,
+    "profile_minimum_equals_requested_runs": true,
+    "profiles_recomputed_from_raw_runs_at_validation": true,
+    "stale_gate_staging_cleared": true,
+    "windows_working_set_fail_closed": true
+  },
+  "local_reference": {
+    "evidence_fingerprint": "e18d595057f23fb785019037e5aae399dba03200bea4f82736bbd8ca98985484",
+    "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+    "runs_per_structure": 3,
+    "scope_sha256": "e25fd575fb54c77b93c145604c5d177eddca1e79eaaa01dd1c09db06c91cc349",
+    "structure_fingerprint": "ce8558c7aba56c50081e23e3fac27f396648dcd12d3989623edb7629e7a5590f",
+    "validation_valid": true,
+    "worker_instances": 21
+  },
+  "parent": "GW-019 Chef-Planer v0.19.2",
+  "schema": "gestaltwandler.gw020_integration_evidence.v1",
+  "status": "AWAITING_WINDOWS_CAPABILITY_ISOLATION_HARDWARE_GATE",
+  "tests": {
+    "frozen_lineage_passed": 269,
+    "gw020_passed": 18,
+    "total_passed": 287
+  },
+  "version": "0.20.1"
+}

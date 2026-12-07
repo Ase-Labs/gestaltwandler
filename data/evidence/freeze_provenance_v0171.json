@@ -1,0 +1,39 @@
+{
+  "fallback_stage": {
+    "attempted_artifacts": [
+      {
+        "capability_id": "compress.unstable_strong",
+        "capability_version": "0.3.0",
+        "code_sha256": "db649643c9221d063e4416d560a6f6901bc4705455bbffedda191ff4408a8e3e",
+        "meta_sha256": "f0ae5f2f7177ef4cd5598ba01ca19e5b4e51cdccbe8de57d6363435ec69f6d69"
+      },
+      {
+        "capability_id": "compress.fast",
+        "capability_version": "0.2.1",
+        "code_sha256": "6313a6e2db31102edc4b5978c41de8b770b4da78b2db7dfc76381d062b58c2e6",
+        "meta_sha256": "d3f6adf4df3790d31a10b02df0818c8ad091c75fbfb7526f4b331f332ff4937f"
+      }
+    ],
+    "executed_capability_id": "compress.fast",
+    "stage_id": "compress.unstable_strong ?? compress.fast"
+  },
+  "schema": "gestaltwandler.gw017_freeze_provenance.v1",
+  "state_transform_transition": {
+    "cycle": 2,
+    "exported_type": "compression.progress.v1",
+    "imported_type": "compression.progress.v2",
+    "source_capability": "compress.fast.stateful",
+    "source_code_sha256": "3907ca15b949dd640469f9314f3356ab9b85b2aef6fd5d41ab8ab9536b6a3aaa",
+    "source_meta_sha256": "e7c2835ef27e5b4fc2c5a0760062f0cba97ff392a7c27cacd6a102a8f74d96c4",
+    "source_version": "0.5.1",
+    "state_digest": "15390e86a9d13991290720cfdcf2344c7627b0f5b60c45df751ef50adc051659",
+    "target_capability": "compress.strong.stateful",
+    "target_code_sha256": "ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07",
+    "target_meta_sha256": "8fa2b9e47bfd7ef3127d5cea2014eced721b88c4cccb96de1dff9935d6aa1b81",
+    "target_version": "0.5.1",
+    "transformer_code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+    "transformer_id": "state.compression_progress.v1_to_v2",
+    "transformer_meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73",
+    "transformer_version": "0.5.0"
+  }
+}

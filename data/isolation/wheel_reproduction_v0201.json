@@ -1,0 +1,25 @@
+{
+  "full_evidence_expected_identical": false,
+  "identical": {
+    "measurement_profile": true,
+    "scope": true,
+    "structure": true
+  },
+  "reason": "fresh-process nonces, timing and process-memory observations are run-specific",
+  "schema": "gestaltwandler.gw020_wheel_reproduction.v1",
+  "source": {
+    "evidence_fingerprint": "e18d595057f23fb785019037e5aae399dba03200bea4f82736bbd8ca98985484",
+    "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+    "scope_sha256": "e25fd575fb54c77b93c145604c5d177eddca1e79eaaa01dd1c09db06c91cc349",
+    "structure_fingerprint": "ce8558c7aba56c50081e23e3fac27f396648dcd12d3989623edb7629e7a5590f",
+    "worker_instances": 21
+  },
+  "version": "0.20.1",
+  "wheel": {
+    "evidence_fingerprint": "f9a01ebf35c5d5551e091e808db8d0631bfff375aaf2e5185367c03dc92e67da",
+    "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+    "scope_sha256": "e25fd575fb54c77b93c145604c5d177eddca1e79eaaa01dd1c09db06c91cc349",
+    "structure_fingerprint": "ce8558c7aba56c50081e23e3fac27f396648dcd12d3989623edb7629e7a5590f",
+    "worker_instances": 21
+  }
+}

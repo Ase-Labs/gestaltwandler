@@ -1,0 +1,20 @@
+capability:
+  id: edge.payload.source
+  version: 0.14.1
+  kind: source
+  purpose: Provide the identical input payload to each GW-014 Edge hardware profile
+  provides: [edge_payload]
+  requires: []
+  input_ports: []
+  output_ports:
+    - {name: payload, type: edge.payload.bytes.v1, runtime: bytes}
+  context_inputs:
+    - {name: input_bytes, runtime: bytes}
+  implementation: gestaltwandler.edge_implementations:edge_payload_source
+  code_sha256: 0621ed4df53466120e38d29ad19574b23bb0acc86c27843e981ef7520c28f1b8
+  resources: {cpu_cost: 0.02, storage_factor: 1.0}
+  owner: edge-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-014
+  current_work: GW-014 Edge Demonstrator
+  invariants: [identical_input_payload]

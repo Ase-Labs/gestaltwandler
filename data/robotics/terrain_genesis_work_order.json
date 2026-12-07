@@ -1,0 +1,17 @@
+{
+  "fingerprint": "36ba13de47c1efa259482c0783bd79b6c3f1aca1c23dbf9b4c60961ebb54f67a",
+  "hard_invariants": [
+    "implementation_must_match_genesis_specification",
+    "no_undeclared_semantic_requirements",
+    "typed_ports_must_match_gap_exactly",
+    "candidate_must_pass_isolated_qualification_before_assimilation",
+    "offline_execution_required",
+    "cpu_only_execution_required",
+    "measured_quality_must_meet_gap_minimum"
+  ],
+  "role": "capability_developer",
+  "schema": "gestaltwandler.genesis_work_order.v1",
+  "source_gap_fingerprint": "5b19b2b1722e79f7033806d72e2ede660d42be3f17c410bf55fb406663fa772a",
+  "specification_fingerprint": "083a03c228474137d588ccbc671f371f8ef2ba57d99eb6e2e04e38804bc52733",
+  "task": "Implement missing capability terrain_classification exactly from Genesis Specification 083a03c228474137d588ccbc671f371f8ef2ba57d99eb6e2e04e38804bc52733; do not widen ports, requirements, or hard constraints."
+}

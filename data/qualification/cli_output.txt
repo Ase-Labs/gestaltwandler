@@ -1,0 +1,16 @@
+GESTALTWANDLER GW-011 – QUALIFICATION AUTHORITY
+
+Goal: terrain_assessed
+Frozen GW-008 status: GAP
+GW-008 gap: terrain_classification -> constraints_unverified
+Authority status: SATISFIED
+Execution profile: pure_python_closed_world_v1
+As-of: 2026-08-13T05:46:00Z
+Authority policy SHA-256: f60d2f41081dfd1cab6519b53badafbec86713420d1a277c5066d46395043cf6
+Authority store SHA-256: 087285335c9ee900305b560114f6cc102f6bf925cc555d120c7cdf2fb816ba34
+Revocation registry SHA-256: 3c1730f3c24fb92ad4786a782a592af5a0c6ad6876b1c91cff3f5998e7661f5c
+Satisfied: terrain_classification
+Capabilities: genesis.terrain_classification.5b19b2b1722e
+Authority grants: b3c2b82f0737975f4b8d9993d4a7fb6539cdaa65049dcf1077e90726d3079e37
+Fingerprint: ea50e65148cc67098df475128f9da93229c059f2d7c70604805fa5432b0285fc
+Written: data/qualification/authority_resolution.json

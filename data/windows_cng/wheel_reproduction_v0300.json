@@ -1,0 +1,19 @@
+{
+  "authorization_count_equal": true,
+  "final_state_equal": true,
+  "fingerprint": "25eaefcaef63a0a8511afc1aa4fbdb69ae5d7805efa77b85d62c6cc6570e75eb",
+  "full_reference_expected_to_differ": true,
+  "policy_equal": true,
+  "profile_sequence_equal": true,
+  "schema": "gestaltwandler.gw030_wheel_reproduction.v1",
+  "selection_sequence_equal": true,
+  "source_full_reference_fingerprint": "270a51b8bbef026059f74b8f1ceb2704b2686326fd0af15bb686a194f691553e",
+  "source_structural_fingerprint": "a5facd92f4a11522048c5c7bee586e822d5ec331cff133693b4a6941a9f5fda5",
+  "source_test_state": "522/522",
+  "structural_equal": true,
+  "version": "0.30.0",
+  "wheel_full_reference_fingerprint": "bc48c5055fed74c55c58d29e100d575d72907dba27b18696bbfa64b847b153e8",
+  "wheel_import_root": "/mnt/data/GW030_wheel_site/gestaltwandler/__init__.py",
+  "wheel_structural_fingerprint": "a5facd92f4a11522048c5c7bee586e822d5ec331cff133693b4a6941a9f5fda5",
+  "wheel_test_state": "522/522"
+}

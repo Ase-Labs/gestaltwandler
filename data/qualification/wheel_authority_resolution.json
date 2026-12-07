@@ -1,0 +1,29 @@
+{
+  "authority_policy_sha256": "f60d2f41081dfd1cab6519b53badafbec86713420d1a277c5066d46395043cf6",
+  "authority_store_sha256": "087285335c9ee900305b560114f6cc102f6bf925cc555d120c7cdf2fb816ba34",
+  "base_gap_fingerprint": "8b4fd8c5d5176059e73566f943ccaf3d1a2726e3cc991647946ec19a811c34ae",
+  "evaluation_context": {
+    "as_of": "2026-08-13T05:46:00Z",
+    "execution_profile": "pure_python_closed_world_v1",
+    "schema": "gestaltwandler.qualification_evaluation_context.v1"
+  },
+  "fingerprint": "ea50e65148cc67098df475128f9da93229c059f2d7c70604805fa5432b0285fc",
+  "goal_sha256": "af83b6cf55c114575da6d8f3cf55d481a77e673f19464f3ed3ff9d41719e4949",
+  "registry_sha256": "f59475447088332426895e9be1b59ad0981058a42081d1acb7f121416e2c13d6",
+  "requirement_catalog_sha256": "6a8784a27d59a9a2443b4a4d18727af20a53bd6d5025b06f4e9eb545049e2c30",
+  "revocation_registry_sha256": "3c1730f3c24fb92ad4786a782a592af5a0c6ad6876b1c91cff3f5998e7661f5c",
+  "satisfied": [
+    {
+      "compatible_capabilities": [
+        "genesis.terrain_classification.5b19b2b1722e"
+      ],
+      "grant_fingerprints": [
+        "b3c2b82f0737975f4b8d9993d4a7fb6539cdaa65049dcf1077e90726d3079e37"
+      ],
+      "requirement_id": "terrain_classification"
+    }
+  ],
+  "schema": "gestaltwandler.qualification_authority_analysis.v1",
+  "status": "satisfied",
+  "unresolved_gaps": []
+}

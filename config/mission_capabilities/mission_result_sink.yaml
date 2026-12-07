@@ -1,0 +1,31 @@
+capability:
+  id: mission.result.sink
+  version: 0.15.0
+  kind: sink
+  purpose: Persist the semantic mission analysis receipt including migrated cycle
+    state
+  provides:
+  - edge_result_stored
+  requires:
+  - edge_analysis
+  input_ports:
+  - name: analysis
+    type: edge.analysis.result.v1
+    runtime: mapping
+  output_ports:
+  - name: receipt
+    type: edge.analysis.receipt.v1
+    runtime: mapping
+  context_inputs: []
+  implementation: gestaltwandler.mission_implementations:mission_result_sink
+  code_sha256: eecafe885dc6522a11fde8ebb3aeda123fda5aeaa744732ea50899ce7b1b03b4
+  resources:
+    cpu_cost: 0.02
+    storage_factor: 0.01
+  owner: mission-adaptive-runtime
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-015
+  current_work: GW-015 Mission Adaptive Runtime
+  invariants:
+  - typed_edge_receipt
+  - mission_state_visible

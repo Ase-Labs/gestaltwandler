@@ -1,0 +1,60 @@
+{
+  "fingerprint": "c6f9d8bf6ef23bb57aa4e1a5278b16eb8077b6a529bf43f062ad12ee02d50dfa",
+  "gestalt": [
+    "data.source",
+    "compress.fast",
+    "store.data"
+  ],
+  "goal_sha256": "e30c49b4bc7225f70e80427eaf4d70af6470c7d5232a87be220c8481d4935300",
+  "observations": [
+    {
+      "capability_id": "data.source",
+      "capability_version": "0.2.1",
+      "code_sha256": "0c105812b0683f41a3f2880e20c8a82abe81b3cf19b155b47d417454a6e64744",
+      "duration_ns": 30185,
+      "input_bytes": null,
+      "meta_sha256": "592ff714170a2b792b51f169073a0279a892860dd6c776c25dd93967d32b16e6",
+      "output_bytes": 133000,
+      "quality": null,
+      "stage_index": 0,
+      "storage_factor": null
+    },
+    {
+      "capability_id": "compress.fast",
+      "capability_version": "0.2.1",
+      "code_sha256": "6313a6e2db31102edc4b5978c41de8b770b4da78b2db7dfc76381d062b58c2e6",
+      "duration_ns": 248001,
+      "input_bytes": 133000,
+      "meta_sha256": "d3f6adf4df3790d31a10b02df0818c8ad091c75fbfb7526f4b331f332ff4937f",
+      "output_bytes": 5514,
+      "quality": 1.0,
+      "stage_index": 1,
+      "storage_factor": 0.041458646616541354
+    },
+    {
+      "capability_id": "store.data",
+      "capability_version": "0.2.1",
+      "code_sha256": "dda1a42123517f35fb002fefc6879007c92a8f7641553c72809529248824ee52",
+      "duration_ns": 52749,
+      "input_bytes": 5514,
+      "meta_sha256": "9e99e9cd472bad66da7a74fba54f94cd1e28f0fbe01f2108b0974139de0580f5",
+      "output_bytes": null,
+      "quality": null,
+      "stage_index": 2,
+      "storage_factor": null
+    }
+  ],
+  "outcome": {
+    "lossless": true
+  },
+  "registry_sha256": "22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78",
+  "run_id": "gw010-a-3",
+  "schema": "gestaltwandler.experience.v1",
+  "scope": {
+    "environment_class": "local.python.v1",
+    "schema": "gestaltwandler.experience_scope.v1",
+    "workload_class": "demo.text.sample.v1"
+  },
+  "situation_sha256": "019a9b1f0b5185263f46c2c61ef13ba9409bd15e419d1657aa9922571957f2ea",
+  "success": true
+}

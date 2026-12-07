@@ -1,0 +1,15 @@
+rules:
+  - outcome: terrain_assessed
+    requirements:
+      - id: terrain_classification
+        provides:
+          - terrain_classification
+        requires: []
+        input_ports:
+          - name: image
+            type: data.image.rgb.v1
+            runtime: bytes
+        output_ports:
+          - name: terrain
+            type: data.terrain.classification.v1
+            runtime: mapping

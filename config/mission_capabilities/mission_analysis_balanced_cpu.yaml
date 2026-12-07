@@ -1,0 +1,61 @@
+capability:
+  kind: transform
+  provides:
+  - edge_analysis
+  requires:
+  - edge_payload
+  input_ports:
+  - name: payload
+    type: edge.payload.bytes.v1
+    runtime: bytes
+  output_ports:
+  - name: analysis
+    type: edge.analysis.result.v1
+    runtime: mapping
+  context_inputs:
+  - name: gpu_available
+    runtime: boolean
+  state:
+    exports:
+    - edge.mission.analysis_state.v1
+    imports:
+    - edge.mission.analysis_state.v1
+    schemas:
+      edge.mission.analysis_state.v1:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          bytes_processed:
+            runtime: integer
+            required: true
+          last_mode:
+            runtime: text
+            required: true
+          last_quality:
+            runtime: number
+            required: true
+        allow_extra: false
+  owner: mission-adaptive-runtime
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-015
+  current_work: GW-015 Mission Adaptive Runtime
+  invariants:
+  - typed_edge_analysis
+  - payload_identity_preserved
+  - mission_state_preserved
+  id: mission.analysis.balanced_cpu
+  version: 0.15.1
+  purpose: Balanced stateful CPU analysis for mid-mission hardware loss
+  implementation: gestaltwandler.mission_implementations:MissionBalancedCPUAnalysis
+  code_sha256: a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc
+  resources:
+    cpu_cost: 0.45
+    storage_factor: 0.12
+  degradation:
+    level: full
+    next_capability: mission.analysis.low_power.degraded
+    when:
+    - resource_limit
+    resource_relief:
+    - cpu

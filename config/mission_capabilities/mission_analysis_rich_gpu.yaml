@@ -1,0 +1,61 @@
+capability:
+  kind: transform
+  provides:
+  - edge_analysis
+  requires:
+  - edge_payload
+  input_ports:
+  - name: payload
+    type: edge.payload.bytes.v1
+    runtime: bytes
+  output_ports:
+  - name: analysis
+    type: edge.analysis.result.v1
+    runtime: mapping
+  context_inputs:
+  - name: gpu_available
+    runtime: boolean
+  state:
+    exports:
+    - edge.mission.analysis_state.v1
+    imports:
+    - edge.mission.analysis_state.v1
+    schemas:
+      edge.mission.analysis_state.v1:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          bytes_processed:
+            runtime: integer
+            required: true
+          last_mode:
+            runtime: text
+            required: true
+          last_quality:
+            runtime: number
+            required: true
+        allow_extra: false
+  owner: mission-adaptive-runtime
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-015
+  current_work: GW-015 Mission Adaptive Runtime
+  invariants:
+  - typed_edge_analysis
+  - payload_identity_preserved
+  - mission_state_preserved
+  id: mission.analysis.rich_gpu
+  version: 0.15.1
+  purpose: Rich stateful analysis for GPU-capable mission conditions
+  implementation: gestaltwandler.mission_implementations:MissionRichGPUAnalysis
+  code_sha256: 5347bf78d5271b0e8e9f2e1e72eb34e2635b9b5b2ff344d99ffa922ae26ed976
+  resources:
+    cpu_cost: 0.85
+    storage_factor: 0.2
+  degradation:
+    level: full
+    next_capability: mission.analysis.low_power.degraded
+    when:
+    - resource_limit
+    resource_relief:
+    - cpu

@@ -1,0 +1,19 @@
+{
+  "capability_id": "genesis.terrain_classification.5b19b2b1722e",
+  "capability_version": "0.9.1",
+  "input_mean_rgb": [
+    55,
+    175,
+    65
+  ],
+  "input_sha256": "82306e2c6a8d45dbc9a7a5d89867e672bc9369b6055632e58341c0033f56b546",
+  "result": {
+    "confidence": 0.99,
+    "label": "vegetation",
+    "mean_rgb": [
+      55.0,
+      175.0,
+      65.0
+    ]
+  }
+}

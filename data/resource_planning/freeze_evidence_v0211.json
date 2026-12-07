@@ -1,0 +1,46 @@
+{
+  "application_context_fingerprint": "be12246a9b5d421b2677c269a513545b874dcf7638d37066744a2ba4229bb034",
+  "application_scope_fingerprint": "b3dbb648e360ea669967e04161fb18fb869de6df2c65443b3a15cdcd6b997826",
+  "boundaries": {
+    "incremental_working_set_is_memory_ownership": false,
+    "may_change_hard_feasibility": false,
+    "may_change_qualification_authority": false,
+    "may_change_safety": false,
+    "observed_transition_values_may_replace_transition_cost_units": false,
+    "observed_values_may_replace_cpu_units": false,
+    "observed_values_may_replace_ram_peak_mb": false,
+    "transition_dimensions_require_complete_exact_pair_coverage": true
+  },
+  "chefplanner_freeze_fixes": [
+    "pre_use_raw_evidence_revalidation_and_derived_index_integrity",
+    "contract_drift_blocked_after_validation",
+    "explicit_source_to_application_scope_transfer_binding",
+    "exact_registry_budget_goal_profile_application_binding",
+    "current_analysis_requires_real_materialization",
+    "transformer_bound_transition_requires_exact_transformer_identity",
+    "serialized_decision_contains_replay_complete_fingerprint_inputs",
+    "non_finite_policy_weights_rejected"
+  ],
+  "contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+  "fingerprint": "c5ede46c5a14cd184206a7ee8eded682ba073f4b10daa6b760fee6ed18935fd0",
+  "parent": "GW-020 Chef-Planer v0.20.2",
+  "policy_acceptance": {
+    "normalization": "cohort_max_ratio_v1",
+    "policy_id": "gw021.reference_policy_v1",
+    "scope_transfer": "fresh_process_to_long_lived_ranking_hint_v1",
+    "universal_policy_claimed": false,
+    "weights_accepted_for": "exact GW-021 reference application scope only"
+  },
+  "reference_fingerprint": "371c2e9a0d486ee33fa8a3273701ad1450c8a727574484cb38881766f68e98d3",
+  "schema": "gestaltwandler.gw021_freeze_evidence.v1",
+  "source_evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+  "source_wheel_byte_identical": true,
+  "status": "FROZEN",
+  "tests": {
+    "frozen_parent": 288,
+    "gw021": 24,
+    "source_passed": 312,
+    "wheel_passed": 312
+  },
+  "version": "0.21.1"
+}

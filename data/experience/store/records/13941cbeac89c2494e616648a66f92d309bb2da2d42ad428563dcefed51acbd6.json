@@ -1,0 +1,60 @@
+{
+  "fingerprint": "13941cbeac89c2494e616648a66f92d309bb2da2d42ad428563dcefed51acbd6",
+  "gestalt": [
+    "data.source",
+    "compress.strong",
+    "store.data"
+  ],
+  "goal_sha256": "e30c49b4bc7225f70e80427eaf4d70af6470c7d5232a87be220c8481d4935300",
+  "observations": [
+    {
+      "capability_id": "data.source",
+      "capability_version": "0.2.1",
+      "code_sha256": "0c105812b0683f41a3f2880e20c8a82abe81b3cf19b155b47d417454a6e64744",
+      "duration_ns": 30381,
+      "input_bytes": null,
+      "meta_sha256": "592ff714170a2b792b51f169073a0279a892860dd6c776c25dd93967d32b16e6",
+      "output_bytes": 133000,
+      "quality": null,
+      "stage_index": 0,
+      "storage_factor": null
+    },
+    {
+      "capability_id": "compress.strong",
+      "capability_version": "0.2.1",
+      "code_sha256": "d4fe22513c3e4b5ad2feaf6f1b8c533fdb39ec3d89e5885eb629e0ec6231e225",
+      "duration_ns": 1854141,
+      "input_bytes": 133000,
+      "meta_sha256": "3ecc02f592f377f7b3f1de27a3df1ffbac5540e5dc4769938d60697c23a9df83",
+      "output_bytes": 3374,
+      "quality": 1.0,
+      "stage_index": 1,
+      "storage_factor": 0.02536842105263158
+    },
+    {
+      "capability_id": "store.data",
+      "capability_version": "0.2.1",
+      "code_sha256": "dda1a42123517f35fb002fefc6879007c92a8f7641553c72809529248824ee52",
+      "duration_ns": 65379,
+      "input_bytes": 3374,
+      "meta_sha256": "9e99e9cd472bad66da7a74fba54f94cd1e28f0fbe01f2108b0974139de0580f5",
+      "output_bytes": null,
+      "quality": null,
+      "stage_index": 2,
+      "storage_factor": null
+    }
+  ],
+  "outcome": {
+    "lossless": true
+  },
+  "registry_sha256": "22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78",
+  "run_id": "gw010-b-1",
+  "schema": "gestaltwandler.experience.v1",
+  "scope": {
+    "environment_class": "local.python.v1",
+    "schema": "gestaltwandler.experience_scope.v1",
+    "workload_class": "demo.text.sample.v1"
+  },
+  "situation_sha256": "6997d2d5e67c69eadcef9be261de5d542c1f551f5481159d970e855a764cf77d",
+  "success": true
+}

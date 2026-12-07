@@ -1,0 +1,36 @@
+{
+  "candidate_findings_fixed": 5,
+  "fingerprint": "6931e79cbe1a1c850f000b555acef03352a0f03ab2e183cc0d65300421e450ff",
+  "frozen_invariants": [
+    "session_reported_pid_equals_parent_observed_spawned_pid_v1",
+    "serialized_nonce_correlated_single_stream_v1",
+    "terminate_spawned_signer_fail_closed_v1",
+    "session_registry_trust_body_signature_bound_v1",
+    "no_implicit_fixture_fallback_v1"
+  ],
+  "integration_evidence_fingerprint": "61c8164ecb54e39d308f52a82d8ff70bb72f9eaef9d34a96389e2c4270a47d21",
+  "nonclaims": [
+    "privilege_separation",
+    "security_sandbox",
+    "production_key_protection",
+    "windows_cng_key_isolation",
+    "tpm_non_exportable_key",
+    "hardware_attestation",
+    "same_user_key_file_inaccessibility",
+    "new_hard_budget_authority"
+  ],
+  "parent": "GW-028 Chef-Planer v0.28.1",
+  "schema": "gestaltwandler.gw029_freeze_evidence.v1",
+  "signer_provider_registry_fingerprint": "9f73edbe528c29619c1bdf388a9edf0cdc1625b14dd6f27889d18eb193ed2d8f",
+  "signer_provisioning_authority_context_fingerprint": "4bf36f6679b078ba434bbd79fe5ddb9851ceaac27d679dea2962deb42527f828",
+  "signer_provisioning_policy_fingerprint": "5b333e7030da62b85aeba1d36a105d71373cf1c50736402e5d52ada9582e0698",
+  "source_reference_sha256": "2eaf1b46a17a935ab2ac4d095e95decf0aa8889b59c1a12bb2b0c0d5ca533e50",
+  "source_tests": "508/508 passed",
+  "source_trust_anchor_registry_fingerprint": "8e2d01b176a1aabcc0db4849d1d58b15de659038ee0ee6637957c350ff16bc64",
+  "status": "FROZEN",
+  "structural_fingerprint": "73ac95bf56c7f0344c0f26236dcb317a90bd101439649c1011c7990ffc6823ce",
+  "version": "0.29.1",
+  "wheel_reference_sha256": "4e9a42acf1625ac16708344af976c738120ed5889155abf8efabf26afad04c53",
+  "wheel_sha256": "f41567c39e203a03768da49b8e2de80c8e65ff38e3f58921b4ae5128134f2518",
+  "wheel_tests": "508/508 passed"
+}

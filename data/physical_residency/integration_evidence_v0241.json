@@ -1,0 +1,85 @@
+{
+  "active_execution_semantics": "already_active_worker_required_v1",
+  "all_evictions_terminated": true,
+  "all_old_processes_absent": true,
+  "combined_test_state": "380/380 Source; 380/380 installed Wheel (disjoint per test file)",
+  "execution_state_sequence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    null,
+    null,
+    null,
+    6,
+    7
+  ],
+  "final_state": {
+    "bytes_processed": 931000,
+    "cycles_completed": 7,
+    "last_mode": "low_power_full",
+    "last_quality": 0.86
+  },
+  "fingerprint": "9e4130f342e98a3246b062798a2a5ca083e89b30ecde80a50f5f69fd44dbb81f",
+  "forced_termination_count": 0,
+  "freshness_rule": "parent_canonical_state_must_be_equal_or_newer_than_eviction_checkpoint_v1",
+  "gw024_tests": 22,
+  "hard_feasibility_changed": false,
+  "memory_reclaimed_bytes": null,
+  "mission_plan_fingerprint": "d867c61ca58b7ef6c0f55a0a7f0df08da092814b68a4bbf10c429b3b42717f08",
+  "parent": "GW-023 Chef-Planer v0.23.2",
+  "parent_physical_eviction_policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+  "parent_planning_contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+  "parent_residency_policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "parent_test_lineage": 358,
+  "physical_eviction_count": 2,
+  "physical_evictions": [
+    "mission.analysis.low_power.full",
+    "mission.analysis.balanced_cpu"
+  ],
+  "physical_memory_reclamation_verified": false,
+  "policy_fingerprint": "73576a7b6036b1b0b8648cfb9a060c3db8dbb9eba6ab49bfc914055b68ef2f0a",
+  "qualification_authority_changed": false,
+  "reactivation_freshness_checks": [
+    {
+      "canonical_bytes_processed": 665000,
+      "canonical_cycles_completed": 5,
+      "capability_id": "mission.analysis.low_power.full",
+      "checkpoint_bytes_processed": 532000,
+      "checkpoint_cycles_completed": 4,
+      "cycle": 9,
+      "relation": "canonical_newer"
+    }
+  ],
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "reload_count": 1,
+  "reload_generation_transition": [
+    [
+      1,
+      2
+    ]
+  ],
+  "safety_changed": false,
+  "schema": "gestaltwandler.gw024_integration_evidence.v2",
+  "selection_sequence": [
+    "mission.analysis.low_power.full",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.balanced_cpu",
+    null,
+    null,
+    null,
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full"
+  ],
+  "source_wheel_final_state_identical": true,
+  "source_wheel_selection_identical": true,
+  "source_wheel_structural_identical": true,
+  "structural_fingerprint": "0ff1f44e3ff73e4a406e141b73142a6e7e7819a9b5eedb514745d9dea30522fe",
+  "test_gate_fingerprint": "b587c52ac7b881b471ea6ff38223c18bb21780084804858f37272b62fd9a09f8",
+  "unexpected_worker_loss_semantics": "fail_closed_no_implicit_rebirth_v1",
+  "version": "0.24.1",
+  "wheel_reproduction_fingerprint": "844209ae628fd3671039d732337afb4aecee06d5f14826a2e5007766bf89c581"
+}

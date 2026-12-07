@@ -1,0 +1,95 @@
+{
+  "capability_yaml_required_at_runtime": false,
+  "compact_dna_fingerprint": "d563279dd9255b4aad26d7f7b97d3d7acd19c6702890e4fa055f662948d099a5",
+  "compact_registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "decision_fingerprint": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "frozen_parent_tests": 209,
+  "global_safety_certification_claimed": false,
+  "gw016_tests": 10,
+  "hysteresis_blocks": [
+    {
+      "cycle": 10,
+      "headroom": 0.032258065,
+      "reason": "hysteresis_headroom_not_reached"
+    },
+    {
+      "cycle": 13,
+      "headroom": 0.038461538,
+      "reason": "hysteresis_headroom_not_reached"
+    }
+  ],
+  "mid_stage_hot_swap_claimed": false,
+  "parent": "GW-015 Chef-Planer v0.15.1",
+  "recovery_cycles": [
+    12,
+    15,
+    17,
+    19
+  ],
+  "recovery_edges": [
+    [
+      "safe_state",
+      "minimal"
+    ],
+    [
+      "minimal",
+      "fallback"
+    ],
+    [
+      "fallback",
+      "degraded"
+    ],
+    [
+      "degraded",
+      "full"
+    ]
+  ],
+  "recovery_policy_fingerprint": "18cef007909f2805e256ed6f57051d09071e06cfe82319a47faf309c82342e91",
+  "schema": "gestaltwandler.gw016_integration_evidence.v1",
+  "selected_sequence": [
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.degraded",
+    "mission.analysis.low_power.fallback",
+    "mission.analysis.low_power.minimal",
+    "mission.analysis.safe_state",
+    "mission.analysis.safe_state",
+    "mission.analysis.safe_state",
+    "mission.analysis.low_power.minimal",
+    "mission.analysis.low_power.minimal",
+    "mission.analysis.low_power.minimal",
+    "mission.analysis.low_power.fallback",
+    "mission.analysis.low_power.fallback",
+    "mission.analysis.low_power.degraded",
+    "mission.analysis.low_power.degraded",
+    "mission.analysis.low_power.full"
+  ],
+  "source_tests_passed": true,
+  "state_sequence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "total_tests": 219,
+  "transition_cost_kind": "explicit planning estimate, not measured physical energy/time",
+  "wheel_tests_passed": true
+}

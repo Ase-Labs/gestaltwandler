@@ -1,0 +1,23 @@
+schema: gestaltwandler.windows_gpu_hardware_gate_policy.v1
+mission: GW-019
+platform:
+  required_system: Windows
+  gpu_vendor: NVIDIA
+  minimum_gpu_count: 2
+collection:
+  runs: 5
+  process_sampling_interval_us: 500
+  gpu_sampling_interval_ms: 50
+scope:
+  workload_class: recovery.reference_mission.v1
+  environment_class: windows11.nvidia.workstation.v1
+  source_mission_id: edge.recovery.reference.v1
+authority:
+  class: hardware_observational_non_authoritative
+  may_override_capability_meta: false
+  may_satisfy_hard_constraints: false
+  may_replace_ram_peak_mb: false
+  may_replace_cpu_units: false
+  may_replace_energy_j: false
+  may_claim_gpu_kernel_execution: false
+  may_claim_per_capability_vram: false

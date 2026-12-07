@@ -1,0 +1,15 @@
+{
+  "authority_decision_identical": true,
+  "contract_identical": true,
+  "full_profile_evidence_expected_to_differ": true,
+  "measurement_profile_identical": true,
+  "profile_structure_identical": true,
+  "schema": "gestaltwandler.gw018_wheel_reproduction.v1",
+  "scope_identical": true,
+  "source_decision_fingerprint": "f80ebb6c37bc893f7e86be899f86a9dbbb608877c5f0cbad3a491830a555ac66",
+  "source_profile_evidence_fingerprint": "94effc2be2b5f826244cbe9b68833074bc6b07f1953225eade7a925b8c2ac0e4",
+  "source_tests": "253/253 passed",
+  "wheel_decision_fingerprint": "f80ebb6c37bc893f7e86be899f86a9dbbb608877c5f0cbad3a491830a555ac66",
+  "wheel_profile_evidence_fingerprint": "27c5b8c10706f5dbfdd04880d015ccbf11fa87d5ff4a0cf85927f487be38faf2",
+  "wheel_tests": "253/253 passed"
+}

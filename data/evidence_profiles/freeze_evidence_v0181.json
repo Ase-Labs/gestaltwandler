@@ -1,0 +1,23 @@
+{
+  "authority": {
+    "abstract_planning_units": false,
+    "capability_meta": false,
+    "hard_budget": false,
+    "observed_dimensions_ranking_only": true,
+    "qualification": false,
+    "safety": false
+  },
+  "calibration_authority_decision_fingerprint": "f80ebb6c37bc893f7e86be899f86a9dbbb608877c5f0cbad3a491830a555ac66",
+  "calibration_contract_fingerprint": "ff3c9223387035d2f4be144f4ab29b0416aa15cabcc8e46226363c8d0187fdb7",
+  "calibration_decision_binds_profile_evidence": true,
+  "percentile_method_contract_bound": "nearest_rank_v1",
+  "profile_integrity_rechecked_before_calibration": true,
+  "profile_structure_fingerprint": "15e1afb6b4be0b59318325edcbc180d13a817d8c4481460c7ba5c2d5e89f5303",
+  "replay_same_run_counts_as_distinct": false,
+  "same_evidence_set_order_independent": true,
+  "schema": "gestaltwandler.gw018_freeze_evidence.v1",
+  "scope_sha256": "f76f6ec0f401f619ebdf4b299eeba45a179fe8dc243aec562e0ff35e4ef46463",
+  "scope_source_mission_bound": true,
+  "tests": "253/253 passed",
+  "version": "0.18.1"
+}

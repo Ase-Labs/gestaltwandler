@@ -1,0 +1,91 @@
+{
+  "application_binding": {
+    "budget_catalog_fingerprint": "67d72f3acbc1d24225311d824978b57f082a088d5b1c2c412ad073e58286a2eb",
+    "environment_class": "long_lived_compact_registry.reference_planning.v1",
+    "fixture_sha256": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+    "goal_sha256": "27f02fdf0528de1cbe4b009af5e67691c25d6640f0b7bb904f5d57be50bb9841",
+    "profile_ids": [
+      "mission.gpu_lost"
+    ],
+    "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "target_hardware_identity_sha256": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+    "workload_class": "mission.analysis.reference_payload.v1"
+  },
+  "authority": {
+    "class": "ranking_only",
+    "hard_feasibility_changed": false,
+    "may_change_qualification_authority": false,
+    "may_change_safety": false,
+    "may_replace_cpu_units": false,
+    "may_replace_ram_peak_mb": false,
+    "may_replace_transition_cost_units": false
+  },
+  "fingerprint": "b7b64c60c7e26b4da99f2e00a6ac92c0bb4fffc971a3010f5ba805bb3a5cc313",
+  "freeze_fixes": [
+    "pre_use_raw_evidence_revalidation_and_derived_index_integrity",
+    "contract_drift_blocked_after_validation",
+    "explicit_source_to_application_scope_transfer_binding",
+    "exact_registry_budget_goal_profile_application_binding",
+    "current_analysis_requires_real_materialization",
+    "transformer_bound_transition_requires_exact_transformer_identity",
+    "serialized_decision_contains_replay_complete_fingerprint_inputs",
+    "non_finite_policy_weights_rejected"
+  ],
+  "frozen_parent_tests": 288,
+  "gw021_tests": 24,
+  "parent": "GW-020 Chef-Planer v0.20.2",
+  "planning_policy": {
+    "application_context_fingerprint": "be12246a9b5d421b2677c269a513545b874dcf7638d37066744a2ba4229bb034",
+    "application_scope_fingerprint": "b3dbb648e360ea669967e04161fb18fb869de6df2c65443b3a15cdcd6b997826",
+    "contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+    "normalization": "cohort_max_ratio_v1",
+    "policy_id": "gw021.reference_policy_v1",
+    "scope_honesty": "Reference-only policy for the exact bound workload/hardware/registry/goal/profile; not a universal resource law.",
+    "scope_transfer": "fresh_process_to_long_lived_ranking_hint_v1",
+    "weights": {
+      "observed.execution.incremental_working_set": 0.25,
+      "observed.execution.wall_time": 0.5,
+      "observed.materialization.incremental_working_set": 4.0,
+      "observed.transition.incremental_working_set": 0.25,
+      "observed.transition.wall_time": 0.5
+    }
+  },
+  "reference_behavior": {
+    "both_materialized": {
+      "base_selected": "mission.analysis.balanced_cpu",
+      "decision_fingerprint": "65f9505dcf148d349551e7957493ac188ea6f230a4e170548338de879c7d7e07",
+      "selected": "mission.analysis.balanced_cpu"
+    },
+    "cold": {
+      "base_selected": "mission.analysis.balanced_cpu",
+      "decision_fingerprint": "4a61d6e858b6b5750fdd72fe545ff0fd60a785f061d4943aac440ffb9826c192",
+      "selected": "mission.analysis.balanced_cpu"
+    },
+    "low_power_only_materialized": {
+      "base_selected": "mission.analysis.balanced_cpu",
+      "decision_fingerprint": "a917bfd4dd7e5af80b9413f6a5f38d102d7048683cfeba0e5da59e728340746f",
+      "selected": "mission.analysis.low_power.full"
+    }
+  },
+  "reference_fingerprint": "371c2e9a0d486ee33fa8a3273701ad1450c8a727574484cb38881766f68e98d3",
+  "schema": "gestaltwandler.gw021_integration_evidence.v2",
+  "source_evidence": {
+    "environment_class": "fresh_python_process.capability_isolation.v1",
+    "evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+    "fixture_sha256": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+    "hardware_identity_sha256": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+    "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+    "minimum_distinct_runs": 5,
+    "percentile_method": "nearest_rank_v1",
+    "scope_sha256": "99f65ba4013248e9eb7dd1a3df0ffd4ab3c6246212fa67ee730df66364db9bf6",
+    "structure_fingerprint": "639e398ba2f30fc24f37529036e3fdc461b1a1fb2768a1729ee93307e8f2eaeb",
+    "workload_class": "mission.analysis.reference_payload.v1"
+  },
+  "source_json_sha256": "af53c8d9e791cd5f7ce778d42d30e2729a14292366472dd76c5cf47c3beb425f",
+  "source_tests_total": 312,
+  "test_execution_note": "Complete suite executed per test module to avoid the known monolithic sandbox timeout; every collected test file is covered exactly once.",
+  "version": "0.21.1",
+  "wheel_json_sha256": "af53c8d9e791cd5f7ce778d42d30e2729a14292366472dd76c5cf47c3beb425f",
+  "wheel_reference_byte_identical": true,
+  "wheel_tests_total": 312
+}

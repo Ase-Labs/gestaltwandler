@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gestaltwandler-gw030"
+version = "0.30.0"
+description = "GW-030 Windows CNG / OS-Protected Signer Provider for Gestaltwandler"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.7,<3",
+  "PyYAML>=6.0,<7",
+  "cryptography>=45,<47",
+]
+
+[project.scripts]
+gestaltwandler = "gestaltwandler.cli:main"
+gestaltwandler-handoff = "gestaltwandler.workdna_cli:main"
+gestaltwandler-gap = "gestaltwandler.gap_cli:main"
+gestaltwandler-genesis = "gestaltwandler.genesis_cli:main"
+gestaltwandler-experience = "gestaltwandler.experience_cli:main"
+gestaltwandler-qualification = "gestaltwandler.qualification_cli:main"
+gestaltwandler-compact = "gestaltwandler.compact_cli:main"
+gestaltwandler-robotics = "gestaltwandler.robotics_cli:main"
+gestaltwandler-edge = "gestaltwandler.edge_cli:main"
+gestaltwandler-mission = "gestaltwandler.mission_cli:main"
+gestaltwandler-recovery = "gestaltwandler.recovery_cli:main"
+gestaltwandler-evidence = "gestaltwandler.resource_evidence_cli:main"
+gestaltwandler-evidence-profile = "gestaltwandler.evidence_profile_cli:main"
+gestaltwandler-windows-gpu-evidence = "gestaltwandler.windows_gpu_evidence_cli:main"
+gestaltwandler-isolation-evidence = "gestaltwandler.capability_isolation_cli:main"
+gestaltwandler-isolation-validate = "gestaltwandler.capability_isolation_validate_cli:main"
+gestaltwandler-resource-plan = "gestaltwandler.resource_planning_cli:main"
+gestaltwandler-residency = "gestaltwandler.residency_cli:main"
+gestaltwandler-physical-eviction = "gestaltwandler.physical_eviction_cli:main"
+gestaltwandler-physical-eviction-validate = "gestaltwandler.physical_eviction_validate:main"
+gestaltwandler-physical-residency-mission = "gestaltwandler.physical_residency_mission_cli:main"
+gestaltwandler-situation-residency = "gestaltwandler.situation_residency_cli:main"
+gestaltwandler-situation-profile-authority = "gestaltwandler.situation_profile_resolution_cli:main"
+gestaltwandler-observation-authority = "gestaltwandler.observation_authority_cli:main"
+gestaltwandler-source-attestation = "gestaltwandler.source_attestation_cli:main"
+gestaltwandler-signer-provisioning = "gestaltwandler.signer_provisioning_cli:main"
+gestaltwandler-windows-cng = "gestaltwandler.windows_cng_provider_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

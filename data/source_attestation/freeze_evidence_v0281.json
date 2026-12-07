@@ -1,0 +1,32 @@
+{
+  "authority_context_fingerprint": "194e83793808371824a946e68673f83391bd6d1b96e4d39fe631548032a2b605",
+  "fingerprint": "9c7e2f5ea33df566304d2d68085e6a850bc78093502000d05ed3f04e4d4e0a42",
+  "freeze_rules": [
+    "configured SourceTrustAnchorRegistry is independently bound by Policy and Authority Context",
+    "adapter policy key and test signer substitution cannot silently replace the configured trust root",
+    "attestation and validated receipt bind exact trust-anchor registry identity",
+    "nonce is unique per attestation issuance and cycle-bound; it is not a one-time receipt-consumption token",
+    "validated receipts remain replayable for audit and repeated pre-use verification",
+    "valid Ed25519 signature alone is not runtime authority; exact issuance-ledger membership is still required",
+    "reference trust root and private keys are test/configuration fixtures, not TPM/hardware/production roots of trust",
+    "no Windows raw-host telemetry substitution; reference source semantics remain mission/deployment controllers",
+    "no new hard-budget, Safety, Qualification, hardware-attestation, wall-clock or RAM-reclamation authority"
+  ],
+  "integration_evidence_fingerprint": "5846db8d268eb47fe10dcbad3415e000611adbf65dbdf35edc63c23fad88c677",
+  "parent": "GW-027 Chef-Planer v0.27.1",
+  "policy_fingerprint": "4d8caaf1b2237a956959820f90c94bfb117adac11d01e104094456617b81590e",
+  "schema": "gestaltwandler.gw028_chefplaner_freeze_evidence.v1",
+  "source_plan_fingerprint": "90fc9a2a1b56a688fb986dc9b68798b9655c0f56fdd94fa35f580040215e9566",
+  "source_reference_sha256": "607d85af7872ee698fd2a3878b09400bc4805192b63498db260ad61c402cadc2",
+  "status": "FROZEN",
+  "structural_fingerprint": "a498b08ccf754c2f48bbc9d40d8493bebba93e983e568d609a4164def4b64e32",
+  "test_gate_fingerprint": "669a506cb184384ae635f0159373b49fd8c0bc917f817098aa6e1538afe6b104",
+  "test_state": {
+    "installed_wheel": "482/482 passed",
+    "source": "482/482 passed"
+  },
+  "trust_anchor_registry_fingerprint": "8e2d01b176a1aabcc0db4849d1d58b15de659038ee0ee6637957c350ff16bc64",
+  "version": "0.28.1",
+  "wheel_reproduction_fingerprint": "deeadd0633b35dbf534be1e8d41ba60260d43fbdb27daabe987aca98aa5d43f6",
+  "wheel_sha256": "777da0bf12e1346d585a67770e915098c01875d81a3c5ac879ce68d9eb00ad2e"
+}

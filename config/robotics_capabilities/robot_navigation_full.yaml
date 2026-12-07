@@ -1,0 +1,46 @@
+capability:
+  kind: transform
+  provides:
+  - robot_motion_command
+  requires:
+  - robot_perception
+  input_ports:
+  - name: perception
+    type: robot.perception.v1
+    runtime: mapping
+  output_ports:
+  - name: command
+    type: robot.motion.command.v1
+    runtime: mapping
+  context_inputs: []
+  state:
+    exports:
+    - robot.navigation_state.v1
+    imports:
+    - robot.navigation_state.v1
+    schemas:
+      robot.navigation_state.v1:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          distance_total:
+            runtime: number
+            required: true
+        allow_extra: false
+  owner: robotics-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-013
+  current_work: GW-013 Robotics Demonstrator
+  invariants:
+  - navigation_state_preserved
+  - typed_motion_contract
+  - obstacle_aware_motion
+  id: robot.navigation.full
+  version: 0.13.0
+  purpose: Nominal stateful navigation mode
+  implementation: gestaltwandler.robotics_implementations:NavigateFull
+  code_sha256: 1749a9840a6db4f76b6042eb96896e2a7195200de3760d21b9bef08ea8cd9c0e
+  resources:
+    cpu_cost: 1.3
+    storage_factor: 1.0

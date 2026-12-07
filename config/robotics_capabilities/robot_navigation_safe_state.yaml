@@ -1,0 +1,50 @@
+capability:
+  kind: transform
+  provides:
+  - robot_motion_command
+  requires:
+  - robot_perception
+  input_ports:
+  - name: perception
+    type: robot.perception.v1
+    runtime: mapping
+  output_ports:
+  - name: command
+    type: robot.motion.command.v1
+    runtime: mapping
+  context_inputs: []
+  state:
+    exports:
+    - robot.navigation_state.v1
+    imports:
+    - robot.navigation_state.v1
+    schemas:
+      robot.navigation_state.v1:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          distance_total:
+            runtime: number
+            required: true
+        allow_extra: false
+  owner: robotics-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-013
+  current_work: GW-013 Robotics Demonstrator
+  invariants:
+  - navigation_state_preserved
+  - typed_motion_contract
+  - obstacle_aware_motion
+  id: robot.navigation.safe_state
+  version: 0.13.0
+  purpose: Robot-domain SAFE_STATE that commands stop
+  implementation: gestaltwandler.robotics_implementations:NavigateSafeState
+  code_sha256: 112fd80efd402fab8ca0d0265fb8d0b87195465596d6a9fd3ccbdc5212a03c0a
+  resources:
+    cpu_cost: 0.05
+    storage_factor: 1.0
+  degradation:
+    level: safe_state
+    next_capability: null
+    when: []

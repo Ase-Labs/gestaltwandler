@@ -1,0 +1,168 @@
+{
+  "authority_boundaries": {
+    "forecast_authority": "ranking_hint",
+    "hardware_measurement_claimed": false,
+    "may_create_new_profile": false,
+    "may_rewrite_authorized_profile": false,
+    "memory_reclaimed_bytes": null,
+    "multiple_match_semantics": "fail_closed_ambiguous_v1",
+    "physical_eviction_definition": "worker_process_terminated_and_absent_v1",
+    "physical_memory_reclamation_verified": false,
+    "planning_authority": "ranking_only",
+    "planning_bridge_may_change_hard_feasibility": false,
+    "profile_id_supplied_by_mission": false,
+    "profile_resolution_authority": "authorized_profile_resolution_only",
+    "profile_resolution_semantics": "exact_profile_resource_projection_plus_health_v1",
+    "qualification_authority_changed": false,
+    "safety_changed": false,
+    "situation_profile_changes_hard_feasible_cohort": true,
+    "snapshot_is_hardware_attestation": false,
+    "snapshot_source": "external_explicit_observation_v1",
+    "zero_match_semantics": "fail_closed_unknown_v1"
+  },
+  "authorized_profile_ids": [
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy"
+  ],
+  "claims": {
+    "memory_reclamation_claim_changed": false,
+    "multiple_matches_stop": true,
+    "new_hardware_measurement_claim": false,
+    "planning_bridge_remains_ranking_only": true,
+    "profile_id_supplied_by_mission": false,
+    "resolution_receipt_requires_authority_replay": true,
+    "resolution_receipt_semantically_closed": true,
+    "resolver_context_binds_registry_goal_budget_application": true,
+    "snapshot_is_hardware_attestation": false,
+    "zero_matches_stop": true
+  },
+  "final_canonical_state": {
+    "bytes_processed": 1064000,
+    "cycles_completed": 8,
+    "state_digest": "402c5f45b66634100906cc25cbd4feb5b9f3df86ae6c9dfa8220c2e055954414"
+  },
+  "fingerprint": "1131fdd8b98c8a29fe53d7cf44feaef49aaa00fa7d69e02bb8ecde096c1f10f5",
+  "hard_feasible_cohorts": [
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.rich_gpu"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.rich_gpu"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.rich_gpu"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ]
+  ],
+  "mission_plan_fingerprint": "5e3cce53caf95586c143365fc15394778723f32548581ead644716a0f7bebad3",
+  "parent": "GW-025 Chef-Planer v0.25.1",
+  "parent_gw025_policy_fingerprint": "5a925ed4a610695e39c766c43918358a21bcc0e1e4efa183cc26ecb14ebdbf56",
+  "physical_evictions": [
+    [
+      4,
+      [
+        "mission.analysis.rich_gpu"
+      ]
+    ],
+    [
+      5,
+      [
+        "mission.analysis.balanced_cpu"
+      ]
+    ]
+  ],
+  "profile_resolution_decision_fingerprints": [
+    "749c14f6ef4b43c07f814026213c075c8f60699ec28570adfb928f30de8c9620",
+    "0a94f9b09149237c5bf53e34248f9b6d95149e87a03617bfc5c76a182004e814",
+    "c24ca0e79b0bddb52b24965a5c9fd8f681dfadd484e714e5e1dfdf3175393ea4",
+    "749c14f6ef4b43c07f814026213c075c8f60699ec28570adfb928f30de8c9620",
+    "0a94f9b09149237c5bf53e34248f9b6d95149e87a03617bfc5c76a182004e814",
+    "c24ca0e79b0bddb52b24965a5c9fd8f681dfadd484e714e5e1dfdf3175393ea4",
+    "c24ca0e79b0bddb52b24965a5c9fd8f681dfadd484e714e5e1dfdf3175393ea4",
+    "749c14f6ef4b43c07f814026213c075c8f60699ec28570adfb928f30de8c9620",
+    "0a94f9b09149237c5bf53e34248f9b6d95149e87a03617bfc5c76a182004e814",
+    "c24ca0e79b0bddb52b24965a5c9fd8f681dfadd484e714e5e1dfdf3175393ea4"
+  ],
+  "profile_resolution_sequence": [
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy"
+  ],
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "reload_generations": [
+    [
+      "mission.analysis.rich_gpu",
+      1,
+      2
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      1,
+      2
+    ]
+  ],
+  "resolution_authority_context_fingerprint": "d1578be803662dc3b5eef0695fa661ce6fc41d234dea3c219dec2490a4ea0962",
+  "resolution_policy_fingerprint": "8fa2f0fbf5b67b07a503529f3caf8680cdb158d515ead8b75b1ee8b5cab70bf2",
+  "schema": "gestaltwandler.gw026_integration_evidence.v2",
+  "selection_sequence": [
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full",
+    null,
+    null,
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full"
+  ],
+  "source_reference_fingerprint": "b920d95b23b4a8a629df6c14332cfc18fb07fb4f99dd721f4a31a66e605f9789",
+  "source_reference_sha256": "165406d43d54ec92eca9004b33d9e9e25e9e8da83edca85a7374dec8ddb1038a",
+  "status": "FROZEN",
+  "structural_mission_fingerprint": "171475d7a90b68e0e9c32ade25d76caddd01f9d185e005cbc9d7f8da9a6df0c6",
+  "test_gate_fingerprint": "af41eaa7c13e42aa3cc3071ffbf7e0f1af1907a8adff6752e3581604f307e6ec",
+  "tests": {
+    "installed_wheel": "427/427",
+    "source": "427/427"
+  },
+  "version": "0.26.1",
+  "wheel_reproduction_fingerprint": "197141f0e2f3b1ea467cad2507ebf8d01c1472acfb034665ee0ce9e17b2ef8b5",
+  "wheel_sha256": "ffed29f5d2526590ade6a6395795eb8af33cedb5e73d67b99235d4d35684b0fb"
+}

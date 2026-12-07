@@ -1,0 +1,18 @@
+{
+  "chefplanner_freeze_tests": 3,
+  "fingerprint": "dc77f09c18b1b033caac602ab101c406ce7548f17cb353ef8e9dc6374387bd9d",
+  "freeze_tests": [
+    "wrong-cycle receipt with identical snapshot payload is rejected at pre-use boundary",
+    "observation guard rejects previous-cycle receipt replay even when snapshot payload matches",
+    "historical receipt replay remains available only when no current-use-cycle authority is claimed"
+  ],
+  "inherited_gw026_tests": 427,
+  "installed_wheel": "454/454 passed",
+  "installed_wheel_import_file": "/mnt/data/gw027_wheel_site/gestaltwandler/__init__.py",
+  "original_gw027_tests": 24,
+  "process_sensitive_files_run_in_fresh_processes": true,
+  "schema": "gestaltwandler.gw027_test_gate.v2",
+  "source": "454/454 passed",
+  "total_tests": 454,
+  "version": "0.27.1"
+}

@@ -1,0 +1,118 @@
+{
+  "authority_boundaries": {
+    "authority_clock": "mission_cycle_boundary_monotonic_v1",
+    "cryptographic_source_authentication_claimed": false,
+    "field_authority_semantics": "single_authorized_observer_per_field_v1",
+    "freshness_semantics": "mission_cycle_max_age_v1",
+    "hardware_attestation_claimed": false,
+    "memory_reclaimed_bytes": null,
+    "observation_authority": "authorized_observation_provenance_freshness_only",
+    "observation_authority_may_change_hard_feasibility_directly": false,
+    "observation_authority_may_select_profile": false,
+    "observation_source_semantics": "authorized_runtime_observer_issuance_v1",
+    "physical_memory_reclamation_verified": false,
+    "planning_authority": "ranking_only",
+    "profile_id_supplied_by_observation_plan": false,
+    "receipt_replay_required_before_gw026": true,
+    "snapshot_values_may_resolve_to_different_authorized_profile": true,
+    "source_integrity_semantics": "bound_input_plus_issuance_ledger_replay_v1",
+    "wall_clock_freshness_claimed": false
+  },
+  "authority_boundary_breakdown": {
+    "planning": 8,
+    "reclamation": 10,
+    "resolution": 10
+  },
+  "authority_boundary_revalidations": 28,
+  "claims": {
+    "cryptographic_source_authentication_claimed": false,
+    "field_provenance_bound": true,
+    "fingerprint_alone_is_authority": false,
+    "hard_feasibility_authority_added": false,
+    "hardware_attestation_claimed": false,
+    "issuance_ledger_replay_required": true,
+    "mission_cycle_freshness_enforced": true,
+    "preuse_target_cycle_match_required": true,
+    "qualification_authority_changed": false,
+    "safety_authority_changed": false,
+    "wall_clock_freshness_claimed": false
+  },
+  "field_provenance_records": 80,
+  "final_canonical_state": {
+    "committed_cycle": 10,
+    "fingerprint": "2bd92ce411f816da5e361353b0018c5f53a7eb1eb1fa5e2f2d0a18ff9e4b640c",
+    "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+    "source_capability": "mission.analysis.low_power.full",
+    "state_digest": "402c5f45b66634100906cc25cbd4feb5b9f3df86ae6c9dfa8220c2e055954414",
+    "state_payload": {
+      "bytes_processed": 1064000,
+      "cycles_completed": 8,
+      "last_mode": "low_power_full",
+      "last_quality": 0.86
+    },
+    "state_type": "edge.mission.analysis_state.v1"
+  },
+  "fingerprint": "9497e391577134e2ab6fb457b5ff4fdf328b42f07c9238677e6bb6d87cb11c68",
+  "freshness_freeze": {
+    "historical_replay_allowed_without_current_use_authority": true,
+    "identical_payload_cross_cycle_replay_blocked": true,
+    "preuse_receipt_target_must_equal_current_mission_cycle": true,
+    "semantics": "current_use_cycle_exact_target_v1"
+  },
+  "installed_wheel_tests": "454/454 passed",
+  "observation_authority_context_fingerprint": "190931c6295efa90ac344b716f32c0ba6293d40dffe6f0b212bda3d890d03013",
+  "observation_claims": 30,
+  "observation_plan_fingerprint": "2f2784a914a8d5c55a1c40b994c1ee61cd47fa330f40d5259f9ab6685d0257ec",
+  "observation_policy_fingerprint": "28efc440b54ea5a1dadf0adee5658f8bff18978655d27f8f68c7f1e2039d87fa",
+  "parent": "GW-026 Chef-Planer v0.26.1",
+  "parent_gw026_mission_plan_fingerprint": "5e3cce53caf95586c143365fc15394778723f32548581ead644716a0f7bebad3",
+  "parent_gw026_policy_fingerprint": "8fa2f0fbf5b67b07a503529f3caf8680cdb158d515ead8b75b1ee8b5cab70bf2",
+  "parent_resolution_authority_context_fingerprint": "d1578be803662dc3b5eef0695fa661ce6fc41d234dea3c219dec2490a4ea0962",
+  "parent_source_tests": "427/427 frozen",
+  "physical_eviction_cycles": [
+    {
+      "capabilities": [
+        "mission.analysis.rich_gpu"
+      ],
+      "cycle": 4
+    },
+    {
+      "capabilities": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "cycle": 5
+    }
+  ],
+  "profile_sequence": [
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy"
+  ],
+  "schema": "gestaltwandler.gw027_integration_evidence.v2",
+  "selection_sequence": [
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full",
+    null,
+    null,
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full"
+  ],
+  "source_reference_fingerprint": "f1a9b28401909b259216d4f9dd36c99b4a20b59b8f91ff31cb429aa005630349",
+  "source_reference_sha256": "baa1027c88a7839e444679e13f3bdc8852f166ef390dbc25de127589b7df00c0",
+  "source_tests": "454/454 passed",
+  "status": "FROZEN",
+  "structural_fingerprint": "0c33fdc0bba02417efc321ca8513b02220594a26020a0ab2d2aac085805cd4ee",
+  "trusted_snapshot_receipts": 10,
+  "version": "0.27.1"
+}

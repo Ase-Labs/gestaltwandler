@@ -1,0 +1,73 @@
+{
+  "distinct_reference_fingerprints": 5,
+  "distinct_worker_nonces": 10,
+  "expected_runs": 5,
+  "fingerprint": "a933909747293cff5ff2ce016e5697e011e6b08169ca4f3c2a82a3e7fc1abc4b",
+  "hardware_identity": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "memory_reclaimed_bytes_claimed": false,
+  "parent_residency_policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "physical_memory_reclamation_verified": false,
+  "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "runs": [
+    {
+      "new_worker_nonce": "915fc15591bf2038a899f4292d3002eb",
+      "new_worker_pid": 19020,
+      "new_worker_working_set_after_reload_bytes": 30670848,
+      "old_worker_nonce": "ffd787a7bb57d02ba67c85287f8923fc",
+      "old_worker_pid": 22636,
+      "old_worker_working_set_before_eviction_bytes": 32493568,
+      "reference_fingerprint": "088699b5e05c1dd3025d5a77c7c01ccb0664f5b550147894c6a42b5a4367472c",
+      "reload_wall_time_ns": 914981200,
+      "run": 1
+    },
+    {
+      "new_worker_nonce": "d63dcd2252f45341dbd928a1c5d2e26f",
+      "new_worker_pid": 6732,
+      "new_worker_working_set_after_reload_bytes": 30871552,
+      "old_worker_nonce": "009579a4fdb757dd7df5dcf5c342b784",
+      "old_worker_pid": 20572,
+      "old_worker_working_set_before_eviction_bytes": 31657984,
+      "reference_fingerprint": "4dac7b1f98ca2d1727073a87bdb0bac04c65c37b4c5b41e4103dc3f1c4fbeed8",
+      "reload_wall_time_ns": 867372800,
+      "run": 2
+    },
+    {
+      "new_worker_nonce": "8738ff0e78f4b17ffc4fedd4bafad22e",
+      "new_worker_pid": 13560,
+      "new_worker_working_set_after_reload_bytes": 30904320,
+      "old_worker_nonce": "77ac5921844f1237718edff6a7d926c0",
+      "old_worker_pid": 18056,
+      "old_worker_working_set_before_eviction_bytes": 31924224,
+      "reference_fingerprint": "c20654661fd450451bdf7fe083e58646fc16eb7ee0f9c0b6b7417ff263705769",
+      "reload_wall_time_ns": 886446100,
+      "run": 3
+    },
+    {
+      "new_worker_nonce": "474e4114999d3f6ae6404b185d1dc6db",
+      "new_worker_pid": 4604,
+      "new_worker_working_set_after_reload_bytes": 30879744,
+      "old_worker_nonce": "93d13f00849cb70ac7fcddd1ca9fb6dd",
+      "old_worker_pid": 9008,
+      "old_worker_working_set_before_eviction_bytes": 31744000,
+      "reference_fingerprint": "7432da6ffccc2c9db1b8b89678ead5f76c02a23a592699e401adddb3eb721fa6",
+      "reload_wall_time_ns": 921892200,
+      "run": 4
+    },
+    {
+      "new_worker_nonce": "182bdcbe8c9199049a88d76a323e9787",
+      "new_worker_pid": 14228,
+      "new_worker_working_set_after_reload_bytes": 30961664,
+      "old_worker_nonce": "8b6597d49047f10ae37de97a80f981d5",
+      "old_worker_pid": 9864,
+      "old_worker_working_set_before_eviction_bytes": 31567872,
+      "reference_fingerprint": "f860cd075832c8db818e2645c64471c811a89e2b3f177e7ab72060ec48ec9d1a",
+      "reload_wall_time_ns": 912248800,
+      "run": 5
+    }
+  ],
+  "schema": "gestaltwandler.gw023_windows_physical_eviction_validation.v1",
+  "structural_fingerprint": "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef",
+  "valid": true,
+  "validated_runs": 5
+}

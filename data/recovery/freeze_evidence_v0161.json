@@ -1,0 +1,40 @@
+{
+  "freeze_fixes": [
+    {
+      "id": "inverse_resource_authority",
+      "negative_probe": "storage recovery is rejected when target MetaLayer declares cpu relief only.",
+      "result": "PASS",
+      "rule": "RecoveryPolicy.resource must be authorized by target.degradation.resource_relief on the inverse frozen GW-006 edge."
+    },
+    {
+      "id": "state_path_preflight",
+      "negative_probe": "incompatible target import type with no transformer route is rejected before live mission transition.",
+      "result": "PASS",
+      "rule": "Every recovery edge must prove a canonical state route during metadata-only policy preflight."
+    }
+  ],
+  "parent": "GW-015 Chef-Planer v0.15.1",
+  "reference": {
+    "compact_dna_fingerprint": "d563279dd9255b4aad26d7f7b97d3d7acd19c6702890e4fa055f662948d099a5",
+    "compact_registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "decision_fingerprint": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+    "final_bytes_processed": 2527000,
+    "final_selected": "mission.analysis.low_power.full",
+    "final_state": 19,
+    "recovery_cycles": [
+      12,
+      15,
+      17,
+      19
+    ],
+    "recovery_policy_fingerprint": "18cef007909f2805e256ed6f57051d09071e06cfe82319a47faf309c82342e91"
+  },
+  "schema": "gestaltwandler.gw016_freeze_evidence.v0161",
+  "scope_boundary": "No mid-stage hot swap, no physical transition-cost measurement, no global safety certification; current reference hysteresis resource is CPU as authorized by the frozen degradation MetaLayer.",
+  "tests": {
+    "source": 221,
+    "wheel": 221
+  },
+  "version": "0.16.1",
+  "workstation_test_required": false
+}

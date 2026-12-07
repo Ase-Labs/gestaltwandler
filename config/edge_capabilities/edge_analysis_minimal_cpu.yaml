@@ -1,0 +1,19 @@
+capability:
+  id: edge.analysis.minimal_cpu
+  version: 0.14.1
+  kind: transform
+  purpose: Minimal CPU-only analysis candidate for constrained offline edge deployments
+  provides: [edge_analysis]
+  requires: [edge_payload]
+  input_ports:
+    - {name: payload, type: edge.payload.bytes.v1, runtime: bytes}
+  output_ports:
+    - {name: analysis, type: edge.analysis.result.v1, runtime: mapping}
+  implementation: gestaltwandler.edge_implementations:edge_analysis_minimal_cpu
+  code_sha256: ed1b0b2a0f85432b1a9f9be6a7ea0648268113e1cdd680635a248e48976314fb
+  resources: {cpu_cost: 0.16, storage_factor: 0.05}
+  owner: edge-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-014
+  current_work: GW-014 Edge Demonstrator
+  invariants: [typed_edge_analysis, payload_identity_preserved]

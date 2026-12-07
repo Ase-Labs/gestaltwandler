@@ -1,0 +1,13 @@
+{
+  "execution_profile": "pure_python_closed_world_v1",
+  "identical": true,
+  "schema": "gestaltwandler.gw0111_wheel_reproduction.v1",
+  "scope": {
+    "environment_class": "local.closed_world_python.v1",
+    "workload_class": "terrain.rgb.synthetic_reference.v1"
+  },
+  "source_fingerprint": "296fae760daf70b4e63ace92fe194599e2b7c62cfb3e10efd7e6c1de3748024c",
+  "source_status": "satisfied",
+  "wheel_fingerprint": "296fae760daf70b4e63ace92fe194599e2b7c62cfb3e10efd7e6c1de3748024c",
+  "wheel_status": "satisfied"
+}

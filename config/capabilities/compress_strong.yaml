@@ -1,0 +1,29 @@
+capability:
+  id: compress.strong
+  version: 0.2.1
+  kind: transform
+  purpose: Compress data more strongly at higher CPU cost
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs: []
+  implementation: gestaltwandler.implementations:compress_strong
+  resources:
+    cpu_cost: 1.2
+    storage_factor: 0.28
+  invariants:
+  - lossless_compression
+  code_sha256: d4fe22513c3e4b5ad2feaf6f1b8c533fdb39ec3d89e5885eb629e0ec6231e225
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-002
+  current_work: GW-002 Typed Capability Composition freeze patch

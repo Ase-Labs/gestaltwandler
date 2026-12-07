@@ -1,0 +1,23 @@
+{
+  "authority": "execution_body_lifecycle",
+  "fingerprint": "8b83a8c2e3bbec60511d4188b7fba63d05104da5434bc02575eae2568d36403b",
+  "frozen_gw022_reclamation_receipt": "876cb5512615592733ec932326031d559a7e712aeed607979032fbb676cd813b",
+  "hardware_freeze_fingerprint": "77e06a156e1a90f307a687e45733fdf20e9019fbe11134c4f38264b750f6400f",
+  "hardware_gate_runs": 5,
+  "hardware_identity": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "hardware_validation_fingerprint": "a933909747293cff5ff2ce016e5697e011e6b08169ca4f3c2a82a3e7fc1abc4b",
+  "installed_wheel_tests_passed": 358,
+  "memory_reclaimed_bytes": null,
+  "parent": "GW-022 Chef-Planer v0.22.1",
+  "parent_residency_policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "physical_eviction_claim": "worker_process_terminated_and_absent_v1",
+  "physical_memory_reclamation_verified": false,
+  "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "schema": "gestaltwandler.gw023_integration_evidence.v3",
+  "source_tests_passed": 358,
+  "status": "FROZEN",
+  "structural_fingerprint": "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef",
+  "version": "0.23.2",
+  "wheel_reproduction_fingerprint": "e70f373f9ccf7f5d9bdf3f85ed189178b78f440e5f5c29c777a655a9bc83ff96"
+}

@@ -1,0 +1,34 @@
+schema: gestaltwandler.gw029_signer_provider_registry.v1
+registry_id: gw029.reference_signer_provider_registry_v1
+parent_gw028_policy_fingerprint: 4d8caaf1b2237a956959820f90c94bfb117adac11d01e104094456617b81590e
+trust_anchor_registry_fingerprint: 8e2d01b176a1aabcc0db4849d1d58b15de659038ee0ee6637957c350ff16bc64
+providers:
+  - provider_id: gw029.external_process_provider.v1
+    provider_version: '1'
+    provider_kind: external_process_provider
+    private_key_location_semantics: child_process_fixture_memory_v1
+    process_boundary_required: true
+    privilege_separation_claimed: false
+    production_key_protection_claimed: false
+    reference_fixture_only: true
+  - provider_id: gw029.reference_fixture_provider.v1
+    provider_version: '1'
+    provider_kind: reference_fixture_provider
+    private_key_location_semantics: main_process_test_fixture_memory_v1
+    process_boundary_required: false
+    privilege_separation_claimed: false
+    production_key_protection_claimed: false
+    reference_fixture_only: true
+adapter_bindings:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    provider_id: gw029.external_process_provider.v1
+    trust_anchor_id: gw028.reference.gw028.connectivity_policy.reference.v1.ed25519.v1
+    public_key_sha256: 263accdfb0c84e57086cfde7cedb50007c2339a57bf65017f7ed5e1d51c9549b
+  - adapter_id: gw028.platform_availability.reference.v1
+    provider_id: gw029.external_process_provider.v1
+    trust_anchor_id: gw028.reference.gw028.platform_availability.reference.v1.ed25519.v1
+    public_key_sha256: 2ebc4a971da1a3ef291a6b058303c8cafb3b00a5e8694496d94a29f920215232
+  - adapter_id: gw028.resource_budget.reference.v1
+    provider_id: gw029.external_process_provider.v1
+    trust_anchor_id: gw028.reference.gw028.resource_budget.reference.v1.ed25519.v1
+    public_key_sha256: 6bc7add5557b4d1dd417406807f17ad70c447d98073cfa37f3cf9825a02cb333

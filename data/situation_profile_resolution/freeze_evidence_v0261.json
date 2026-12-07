@@ -1,0 +1,37 @@
+{
+  "chefplaner_corrections": [
+    "resolved selection must equal sole match",
+    "duplicate/noncanonical match lists blocked",
+    "resolution SHA fields schema-validated",
+    "imported/stored receipt replays via validate_against(resolver)",
+    "resolver bound to exact Registry/Goal/Budget/Application authority context",
+    "parent release test uses version invariant instead of hard-coded mission version"
+  ],
+  "decision": "Situation \u2192 Profile Resolution Authority accepted with semantic receipt closure and explicit ResolutionAuthorityContext",
+  "fingerprint": "039326d22b87193ea9b7523111c131c3554baf354d530c20959764ae66cd7757",
+  "frozen_boundaries": {
+    "memory_reclaimed_bytes": null,
+    "multiple_match": "AMBIGUOUS fail-closed",
+    "nearest_profile": false,
+    "physical_memory_reclamation_verified": false,
+    "planning_authority": "ranking_only",
+    "profile_synthesis": false,
+    "snapshot_is_hardware_attestation": false,
+    "snapshot_source": "external_explicit_observation_v1",
+    "zero_match": "UNKNOWN fail-closed"
+  },
+  "installed_wheel_tests": "427/427",
+  "integration_evidence_fingerprint": "1131fdd8b98c8a29fe53d7cf44feaef49aaa00fa7d69e02bb8ecde096c1f10f5",
+  "mission_plan_fingerprint": "5e3cce53caf95586c143365fc15394778723f32548581ead644716a0f7bebad3",
+  "parent": "GW-025 Chef-Planer v0.25.1",
+  "resolution_authority_context_fingerprint": "d1578be803662dc3b5eef0695fa661ce6fc41d234dea3c219dec2490a4ea0962",
+  "resolution_policy_fingerprint": "8fa2f0fbf5b67b07a503529f3caf8680cdb158d515ead8b75b1ee8b5cab70bf2",
+  "schema": "gestaltwandler.gw026_chefplaner_freeze_evidence.v1",
+  "source_tests": "427/427",
+  "status": "FROZEN",
+  "structural_mission_fingerprint": "171475d7a90b68e0e9c32ade25d76caddd01f9d185e005cbc9d7f8da9a6df0c6",
+  "suggested_next_boundary": "Situation Observation Provenance / Freshness Authority",
+  "test_gate_fingerprint": "af41eaa7c13e42aa3cc3071ffbf7e0f1af1907a8adff6752e3581604f307e6ec",
+  "version": "0.26.1",
+  "wheel_reproduction_fingerprint": "197141f0e2f3b1ea467cad2507ebf8d01c1472acfb034665ee0ce9e17b2ef8b5"
+}

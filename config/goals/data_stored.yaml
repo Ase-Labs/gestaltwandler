@@ -1,0 +1,8 @@
+goal:
+  outcomes:
+    - type: data_stored
+  constraints:
+    data_integrity:
+      minimum: required
+  preferences:
+    minimize_resource_pressure: true

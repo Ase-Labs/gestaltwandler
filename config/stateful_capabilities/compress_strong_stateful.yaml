@@ -1,0 +1,46 @@
+capability:
+  id: compress.strong.stateful
+  version: 0.5.1
+  kind: transform
+  purpose: Strong lossless compression with migratable execution-progress state
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs: []
+  state:
+    exports:
+    - compression.progress.v2
+    imports:
+    - compression.progress.v2
+    schemas:
+      compression.progress.v2:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          total_input_bytes:
+            runtime: integer
+            required: true
+        allow_extra: false
+  implementation: gestaltwandler.stateful_implementations:StatefulStrongCompressor
+  resources:
+    cpu_cost: 1.2
+    storage_factor: 0.28
+  invariants:
+  - lossless_compression
+  - state_export_matches_meta
+  - state_import_matches_meta
+  code_sha256: ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-005
+  current_work: GW-005 State Migration

@@ -1,0 +1,42 @@
+capability:
+  id: compress.fallback_tier
+  version: 0.6.1
+  kind: transform
+  purpose: Fallback ladder tier; distinct from GW-003 A ?? B
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs: []
+  degradation:
+    level: fallback
+    next_capability: compress.minimal
+    when:
+    - resource_limit
+    - hardware_loss
+    - quality_below
+    - environment_change
+    - dependency_failure
+    resource_relief:
+    - cpu
+  implementation: gestaltwandler.degradation_implementations:compress_fallback_tier
+  resources:
+    cpu_cost: 0.6
+    storage_factor: 0.48
+  invariants:
+  - lossless_compression
+  - typed_contract_preserved
+  - degradation_policy_bound_to_meta
+  code_sha256: 873015f3dd38f9d7487f10b7a2f2653973f5806a15c6599f261117d5e9caf373
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-006
+  current_work: GW-006 Degradation Ladder

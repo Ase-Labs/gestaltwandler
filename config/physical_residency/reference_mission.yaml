@@ -1,0 +1,74 @@
+schema: gestaltwandler.gw024_physical_residency_mission.v1
+mission_id: physical_residency.reference.v1
+profile_id: mission.gpu_lost
+cycles:
+  - cycle: 1
+    event: initial_low_power_reuse_horizon
+    analysis_required: true
+    horizon_cycles: 6
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 0
+      mission.analysis.low_power.full: 5
+  - cycle: 2
+    event: mission_phase_prefers_balanced
+    analysis_required: true
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 1
+      mission.analysis.low_power.full: 0
+  - cycle: 3
+    event: balanced_continues
+    analysis_required: true
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 1
+      mission.analysis.low_power.full: 0
+  - cycle: 4
+    event: low_power_warm_horizon_expires
+    analysis_required: true
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 1
+      mission.analysis.low_power.full: 0
+  - cycle: 5
+    event: balanced_finishes_current_work
+    analysis_required: true
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 1
+      mission.analysis.low_power.full: 0
+  - cycle: 6
+    event: analysis_slot_paused_1
+    analysis_required: false
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 0
+      mission.analysis.low_power.full: 0
+  - cycle: 7
+    event: analysis_slot_paused_2
+    analysis_required: false
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 0
+      mission.analysis.low_power.full: 0
+  - cycle: 8
+    event: balanced_warm_horizon_expires
+    analysis_required: false
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 0
+      mission.analysis.low_power.full: 0
+  - cycle: 9
+    event: low_power_reuse_returns
+    analysis_required: true
+    horizon_cycles: 6
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 0
+      mission.analysis.low_power.full: 5
+  - cycle: 10
+    event: low_power_continues_after_rebirth
+    analysis_required: true
+    horizon_cycles: 4
+    expected_additional_uses:
+      mission.analysis.balanced_cpu: 0
+      mission.analysis.low_power.full: 1

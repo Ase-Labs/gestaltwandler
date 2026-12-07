@@ -1,0 +1,20 @@
+capability:
+  id: robot.motor.apply
+  version: 0.13.0
+  kind: sink
+  purpose: Apply the selected motion command in the closed-world GW-013 motor simulation
+  provides: [motion_applied]
+  requires: [robot_motion_command]
+  input_ports:
+    - {name: command, type: robot.motion.command.v1, runtime: mapping}
+  output_ports:
+    - {name: receipt, type: robot.motion.receipt.v1, runtime: mapping}
+  context_inputs: []
+  implementation: gestaltwandler.robotics_implementations:robot_motor_apply
+  code_sha256: 6201bfcfd6b7b272af6f38f27bafe2ffc5a18f04dbd9e0e59b1070443b8eb62f
+  resources: {cpu_cost: 0.05, storage_factor: 1.0}
+  owner: robotics-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-013
+  current_work: GW-013 Robotics Demonstrator
+  invariants: [typed_motor_contract]

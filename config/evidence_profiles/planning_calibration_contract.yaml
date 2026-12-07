@@ -1,0 +1,58 @@
+schema: gestaltwandler.planning_calibration_contract.v2
+contract_id: gw018.reference.v1
+scope_sha256: f76f6ec0f401f619ebdf4b299eeba45a179fe8dc243aec562e0ff35e4ef46463
+measurement_profile_fingerprint: 5bd546b5e7224cb5e170695427cbf1c5a9140a09998dc3d4b1389f9ff887776d
+minimum_distinct_runs: 3
+minimum_observations: 3
+scope_match: exact
+artifact_match: exact
+percentile_method: nearest_rank_v1
+rules:
+- source_metric: runtime.wall_time_ns
+  target_dimension: observed.runtime.wall_time_ns
+  profile_kind: gestalt_runtime
+  statistic: p95
+  authority: ranking_only
+  conversion: identity
+  reason: Native wall-time evidence may be exposed as a scoped ranking hint without
+    redefining an abstract planning unit.
+- source_metric: transition.wall_time_ns
+  target_dimension: observed.transition.wall_time_ns
+  profile_kind: state_transition
+  statistic: p95
+  authority: ranking_only
+  conversion: identity
+  reason: Native transition wall-time evidence may be exposed as a scoped ranking
+    hint only.
+- source_metric: transition.imported_state_bytes
+  target_dimension: observed.transition.state_bytes
+  profile_kind: state_transition
+  statistic: p95
+  authority: ranking_only
+  conversion: identity
+  reason: Canonical-state payload size may be used as a scoped transition ranking
+    hint only.
+- source_metric: runtime.process_cpu_time_ns
+  target_dimension: cpu_units
+  profile_kind: gestalt_runtime
+  statistic: p95
+  authority: prohibited
+  conversion: none
+  reason: Process CPU nanoseconds are not dimensionally equivalent to the frozen abstract
+    cpu_units planning scale.
+- source_metric: runtime.sampled_peak_rss_bytes
+  target_dimension: ram_peak_mb
+  profile_kind: gestalt_runtime
+  statistic: p95
+  authority: prohibited
+  conversion: none
+  reason: Whole-process RSS is not capability-owned RAM and cannot authorize a Capability/Gestalt
+    hard RAM budget.
+- source_metric: transition.wall_time_ns
+  target_dimension: transition_cost_units
+  profile_kind: state_transition
+  statistic: p95
+  authority: prohibited
+  conversion: none
+  reason: Measured wall nanoseconds are not dimensionally equivalent to the abstract
+    transition-cost units used by recovery planning.

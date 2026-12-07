@@ -1,0 +1,13 @@
+{
+  "candidate_capability_id": "genesis.terrain_classification.5b19b2b1722e",
+  "code_sha256": "590f980adb68357b6026c49864b83817a6b1bd44d1b33719d410af24450a3ae5",
+  "evidence_fingerprint": "fe45aca66de3e1c4d9dd4eab14460fa81f46493dbeb9c35aca953e2c36f65039",
+  "execution_profile": "pure_python_closed_world_v1",
+  "fingerprint": "eff780539435ca69be77ed760a236e5d6f7b3ec278b859e138c399e52c82eba9",
+  "meta_sha256": "f1c4efaed9169b51c2f21a8763d36b5cc1d6563c59c4ec9b52b3de965369c316",
+  "performed_at": "2026-08-13T05:46:00Z",
+  "qualification_policy_sha256": "ae6a4ad30151ca10ccf446485ae5e63c9e417e24990f263c032264063690a1c7",
+  "qualification_suite_sha256": "350641605d7bb536dc55ba01c0e6173842265c830d167067938c74b91fb5fd44",
+  "run_id": "gw011-authority-observation-001",
+  "schema": "gestaltwandler.qualification_run_observation.v2"
+}

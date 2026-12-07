@@ -1,0 +1,18 @@
+GESTALTWANDLER GW-009 – CAPABILITY GENESIS
+
+Gap: 5b19b2b1722e79f7033806d72e2ede660d42be3f17c410bf55fb406663fa772a
+Genesis eligible: True
+Requirement: terrain_classification
+Candidate: genesis.terrain_classification.5b19b2b1722e
+Specification: 083a03c228474137d588ccbc671f371f8ef2ba57d99eb6e2e04e38804bc52733
+Measured quality: 1.000
+Required quality: 0.8
+Offline constraint (closed-world profile): PASS
+CPU-only constraint (closed-world profile): PASS
+Isolation: PASS
+Assimilation: ACCEPTED
+Registry before: 22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78
+Registry after:  f59475447088332426895e9be1b59ad0981058a42081d1acb7f121416e2c13d6
+Original no_provider gap closed: True
+GW-008 post-analysis: constraints_unverified
+Receipt: d35472108c0aa4c7449698e3bdd838b4ca26fe50455343a55b9db91a89b8cae6

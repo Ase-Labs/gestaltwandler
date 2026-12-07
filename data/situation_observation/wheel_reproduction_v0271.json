@@ -1,0 +1,21 @@
+{
+  "boundary_sequence_match": true,
+  "field_provenance_match": true,
+  "final_canonical_state_match": true,
+  "fingerprint": "6fba44b24e54b456866a1012603c397c8801641edd3e074339fd270df584bf89",
+  "full_runtime_fingerprint_expected_to_differ": true,
+  "installed_wheel_import_file": "/mnt/data/gw027_wheel_site/gestaltwandler/__init__.py",
+  "physical_eviction_sequence_match": true,
+  "profile_sequence_match": true,
+  "schema": "gestaltwandler.gw027_wheel_reproduction.v2",
+  "selection_sequence_match": true,
+  "source_reference_fingerprint": "f1a9b28401909b259216d4f9dd36c99b4a20b59b8f91ff31cb429aa005630349",
+  "source_reference_sha256": "baa1027c88a7839e444679e13f3bdc8852f166ef390dbc25de127589b7df00c0",
+  "structural_fingerprint_source": "0c33fdc0bba02417efc321ca8513b02220594a26020a0ab2d2aac085805cd4ee",
+  "structural_fingerprint_wheel": "0c33fdc0bba02417efc321ca8513b02220594a26020a0ab2d2aac085805cd4ee",
+  "structural_match": true,
+  "trusted_snapshot_receipt_fingerprints_match": true,
+  "version": "0.27.1",
+  "wheel_reference_fingerprint": "b23e8d717ef9d79ea096ef729fd7fd854d68d7d38a9088f203a87e5f8879c696",
+  "wheel_reference_sha256": "c4d9e3710b3fdfd1cdef496eca76203217276f892bb388dc0a50b8161a24b673"
+}

@@ -1,0 +1,3 @@
+resources:
+  cpu_available: medium
+  storage_available: high

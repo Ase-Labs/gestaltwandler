@@ -1,0 +1,92 @@
+{
+  "cache_empty_after_clear": true,
+  "calibration_decision_fingerprint": "244e6c86dd93cf1d0381da94abfedc1f6d1268c891f20e7d053cb59e78cf0683",
+  "calibration_fingerprint": "86342fb5694ba44c40d019583644c6a2e71cc05f9d4fcdeda7210ad0007dba76",
+  "experience_records": 6,
+  "experience_scope": {
+    "environment_class": "local.python.v1",
+    "schema": "gestaltwandler.experience_scope.v1",
+    "workload_class": "demo.text.sample.v1"
+  },
+  "experience_scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+  "experience_store_survives_cache_clear": true,
+  "qualification_authority_changed": false,
+  "resolver_authority_changed": false,
+  "runs": [
+    {
+      "experience_fingerprint": "ed53e6193140369c61fb0f90aeaa8927e4a5a8c2e8e44a8bd5bcc1fc64c79fa4",
+      "input_bytes": 133000,
+      "output_bytes": 5514,
+      "quality": 1.0,
+      "run_id": "gw010-a-1",
+      "selected": "compress.fast",
+      "situation": "A",
+      "storage_factor": 0.041458646616541354
+    },
+    {
+      "experience_fingerprint": "8747259b42c792809e6e33c7a77dc7e5143e1e5b28cc85d8f9c88e73adf51ac5",
+      "input_bytes": 133000,
+      "output_bytes": 5514,
+      "quality": 1.0,
+      "run_id": "gw010-a-2",
+      "selected": "compress.fast",
+      "situation": "A",
+      "storage_factor": 0.041458646616541354
+    },
+    {
+      "experience_fingerprint": "c6f9d8bf6ef23bb57aa4e1a5278b16eb8077b6a529bf43f062ad12ee02d50dfa",
+      "input_bytes": 133000,
+      "output_bytes": 5514,
+      "quality": 1.0,
+      "run_id": "gw010-a-3",
+      "selected": "compress.fast",
+      "situation": "A",
+      "storage_factor": 0.041458646616541354
+    },
+    {
+      "experience_fingerprint": "13941cbeac89c2494e616648a66f92d309bb2da2d42ad428563dcefed51acbd6",
+      "input_bytes": 133000,
+      "output_bytes": 3374,
+      "quality": 1.0,
+      "run_id": "gw010-b-1",
+      "selected": "compress.strong",
+      "situation": "B",
+      "storage_factor": 0.02536842105263158
+    },
+    {
+      "experience_fingerprint": "b57d54b70ce084396276b2b2ba1e8badad331f6de1f275af71e4f5a76f9c78e5",
+      "input_bytes": 133000,
+      "output_bytes": 3374,
+      "quality": 1.0,
+      "run_id": "gw010-b-2",
+      "selected": "compress.strong",
+      "situation": "B",
+      "storage_factor": 0.02536842105263158
+    },
+    {
+      "experience_fingerprint": "2ae4fd8616779d20ff2b4adc471d0b9aa1b459e991e0ff104c908b930ba032fb",
+      "input_bytes": 133000,
+      "output_bytes": 3374,
+      "quality": 1.0,
+      "run_id": "gw010-b-3",
+      "selected": "compress.strong",
+      "situation": "B",
+      "storage_factor": 0.02536842105263158
+    }
+  ],
+  "schema": "gestaltwandler.gw010_real_adaptation.v1",
+  "situation_b_after_experience": {
+    "cache_first_call": false,
+    "cache_second_call": true,
+    "effective_storage_factor": 0.041458646617,
+    "profile_source": "experience_calibrated",
+    "selected": "compress.fast",
+    "total_cost": 0.847504
+  },
+  "situation_b_before_experience": {
+    "effective_storage_factor": 0.28,
+    "profile_source": "declared",
+    "selected": "compress.strong",
+    "total_cost": 4.56
+  }
+}

@@ -1,0 +1,13 @@
+GESTALTWANDLER GW-014 – EDGE DEMONSTRATOR
+
+HIGH: 16384 MB RAM | CPU 8 | Storage 4096 MB | Energy 50 J | GPU=True | offline=True
+  Selected: edge.analysis.rich_gpu
+  Mode: rich_gpu | quality=0.97
+  Materialized: 3 / 6
+LOW: 2048 MB RAM | CPU 1.5 | Storage 512 MB | Energy 4 J | GPU=False | offline=True
+  Selected: edge.analysis.minimal_cpu
+  Mode: minimal_cpu | quality=0.82
+  Materialized: 3 / 6
+
+Decision fingerprint: 38f065074ec8606ef316840fc239fe5c9813160eadcee9f7d33ad0c1fec165f8
+Written: data/edge/wheel_edge_runtime.json

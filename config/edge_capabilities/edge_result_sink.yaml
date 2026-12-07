@@ -1,0 +1,19 @@
+capability:
+  id: edge.result.sink
+  version: 0.14.1
+  kind: sink
+  purpose: Persist the semantic result receipt of the selected GW-014 edge analysis Gestalt
+  provides: [edge_result_stored]
+  requires: [edge_analysis]
+  input_ports:
+    - {name: analysis, type: edge.analysis.result.v1, runtime: mapping}
+  output_ports:
+    - {name: receipt, type: edge.analysis.receipt.v1, runtime: mapping}
+  implementation: gestaltwandler.edge_implementations:edge_result_sink
+  code_sha256: 53281787c2115a707bf061e05a21225d3a17650354e2e960f58adac4df1bd1bf
+  resources: {cpu_cost: 0.02, storage_factor: 0.01}
+  owner: edge-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-014
+  current_work: GW-014 Edge Demonstrator
+  invariants: [typed_edge_receipt]

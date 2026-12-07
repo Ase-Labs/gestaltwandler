@@ -1,0 +1,57 @@
+{
+  "budget_aggregation": {
+    "cpu_units": "max(stage)",
+    "energy_j": "sum(stage)",
+    "ram_peak_mb": "max(stage)",
+    "requires_gpu": "or(stage)",
+    "requires_network": "or(stage)",
+    "resident_storage_mb": "sum(stage)"
+  },
+  "compact_dna_fingerprint": "501d1e696c5ffbd0cf6a4b8e106d4944b30b7f4a265b7a56586c1ec927c01a53",
+  "decision_fingerprint": "4d9fa1a9d04490009d68b7aeb3ea28e7ad73b91e12eac3a11425bdbe64eeb54b",
+  "freeze_rules": {
+    "goal_offline_cannot_be_weakened": true,
+    "hard_quality_runtime_postcondition": true,
+    "quality_estimate_resolver_authoritative": false,
+    "unrelated_goal_mapping_blocked": true,
+    "whole_gestalt_budget": true
+  },
+  "high": {
+    "materialized_after_execution": [
+      "edge.analysis.rich_gpu",
+      "edge.payload.source",
+      "edge.result.sink"
+    ],
+    "materialized_before_execution": [],
+    "receipt": {
+      "accepted": true,
+      "byte_count": 133000,
+      "mode": "rich_gpu",
+      "quality": 0.97,
+      "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+    },
+    "selected": "edge.analysis.rich_gpu"
+  },
+  "low": {
+    "materialized_after_execution": [
+      "edge.analysis.minimal_cpu",
+      "edge.payload.source",
+      "edge.result.sink"
+    ],
+    "materialized_before_execution": [],
+    "receipt": {
+      "accepted": true,
+      "byte_count": 133000,
+      "mode": "minimal_cpu",
+      "quality": 0.82,
+      "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+    },
+    "selected": "edge.analysis.minimal_cpu"
+  },
+  "schema": "gestaltwandler.gw014_freeze_evidence.v1",
+  "tests": {
+    "source": "192/192",
+    "wheel": "192/192"
+  },
+  "version": "0.14.1"
+}

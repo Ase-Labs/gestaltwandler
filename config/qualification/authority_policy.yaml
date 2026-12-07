@@ -1,0 +1,20 @@
+schema: gestaltwandler.qualification_authority_policy.v2
+authority_id: chef_planner.local.gw011
+trust_level: resolver_authoritative
+accepted_evidence_schema: gestaltwandler.genesis_qualification.v2
+trusted_evidence_bindings:
+  - qualification_suite_sha256: 350641605d7bb536dc55ba01c0e6173842265c830d167067938c74b91fb5fd44
+    qualification_policy_sha256: ae6a4ad30151ca10ccf446485ae5e63c9e417e24990f263c032264063690a1c7
+    execution_profile: pure_python_closed_world_v1
+    scope:
+      workload_class: terrain.rgb.synthetic_reference.v1
+      environment_class: local.closed_world_python.v1
+allowed_claims:
+  - offline
+  - cpu_only
+  - quality_min
+min_samples: 10
+require_process_isolation: true
+require_output_contract: true
+max_validity_days: 30
+requalification_required_after_expiry: true

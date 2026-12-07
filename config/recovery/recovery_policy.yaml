@@ -1,0 +1,42 @@
+schema: gestaltwandler.recovery_policy_catalog.v1
+entries:
+  - source_capability: mission.analysis.safe_state
+    source_meta_sha256: ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5
+    target_capability: mission.analysis.low_power.minimal
+    target_meta_sha256: e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1
+    resource: cpu
+    exit_headroom_ratio: 0.20
+    stable_cycles: 2
+    cooldown_cycles: 1
+    estimated_transition_cost_units: 0.40
+    max_transition_cost_units: 0.50
+  - source_capability: mission.analysis.low_power.minimal
+    source_meta_sha256: e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1
+    target_capability: mission.analysis.low_power.fallback
+    target_meta_sha256: 72749cc2f90b43d8f5f949af152d16ba6d6139f19031a0754470f1e3adb00923
+    resource: cpu
+    exit_headroom_ratio: 0.20
+    stable_cycles: 2
+    cooldown_cycles: 1
+    estimated_transition_cost_units: 0.35
+    max_transition_cost_units: 0.50
+  - source_capability: mission.analysis.low_power.fallback
+    source_meta_sha256: 72749cc2f90b43d8f5f949af152d16ba6d6139f19031a0754470f1e3adb00923
+    target_capability: mission.analysis.low_power.degraded
+    target_meta_sha256: 2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6
+    resource: cpu
+    exit_headroom_ratio: 0.20
+    stable_cycles: 2
+    cooldown_cycles: 1
+    estimated_transition_cost_units: 0.40
+    max_transition_cost_units: 0.55
+  - source_capability: mission.analysis.low_power.degraded
+    source_meta_sha256: 2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6
+    target_capability: mission.analysis.low_power.full
+    target_meta_sha256: 13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b
+    resource: cpu
+    exit_headroom_ratio: 0.20
+    stable_cycles: 2
+    cooldown_cycles: 1
+    estimated_transition_cost_units: 0.50
+    max_transition_cost_units: 0.60

@@ -1,0 +1,39 @@
+{
+  "grants": [
+    {
+      "assimilation_receipt_fingerprint": "d35472108c0aa4c7449698e3bdd838b4ca26fe50455343a55b9db91a89b8cae6",
+      "authority_id": "chef_planner.local.gw011",
+      "authority_policy_sha256": "d0e5e6aacdb18fb9794e3486574b8a5945c20134662b7e860066576129e1160b",
+      "capability_id": "genesis.terrain_classification.5b19b2b1722e",
+      "capability_version": "0.9.1",
+      "claims": {
+        "cpu_only_verified": true,
+        "measured_quality": 1.0,
+        "offline_verified": true,
+        "output_contract_passed": true,
+        "required_quality_at_qualification": 0.8,
+        "samples": 10
+      },
+      "code_sha256": "590f980adb68357b6026c49864b83817a6b1bd44d1b33719d410af24450a3ae5",
+      "execution_profile": "pure_python_closed_world_v1",
+      "fingerprint": "459cc5f0841bcc65e3d651837b5096a1307044b2867b4414a2144dcd05d6d932",
+      "issued_at": "2026-08-13T05:46:00Z",
+      "meta_sha256": "f1c4efaed9169b51c2f21a8763d36b5cc1d6563c59c4ec9b52b3de965369c316",
+      "not_after": "2026-09-12T05:46:00Z",
+      "not_before": "2026-08-13T05:46:00Z",
+      "qualification_fingerprint": "fe45aca66de3e1c4d9dd4eab14460fa81f46493dbeb9c35aca953e2c36f65039",
+      "qualification_observed_at": "2026-08-13T05:46:00Z",
+      "qualification_policy_sha256": "ae6a4ad30151ca10ccf446485ae5e63c9e417e24990f263c032264063690a1c7",
+      "qualification_run_fingerprint": "eff780539435ca69be77ed760a236e5d6f7b3ec278b859e138c399e52c82eba9",
+      "qualification_scope": {
+        "environment_class": "local.closed_world_python.v1",
+        "workload_class": "terrain.rgb.synthetic_reference.v1"
+      },
+      "qualification_suite_sha256": "350641605d7bb536dc55ba01c0e6173842265c830d167067938c74b91fb5fd44",
+      "revocation_id": "gw011:genesis.terrain_classification.5b19b2b1722e:2026-08-13",
+      "schema": "gestaltwandler.qualification_authority_grant.v2",
+      "trust_level": "resolver_authoritative"
+    }
+  ],
+  "schema": "gestaltwandler.qualification_authority_store.v1"
+}

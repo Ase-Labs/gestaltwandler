@@ -1,0 +1,29 @@
+{
+  "fingerprint": "601b6d92eebf0e1436c195c12de872c9b0b76779c3cd59051ebdf66c4c4370c1",
+  "freeze_rules": [
+    "reuse forecast is external_explicit_v1 ranking_hint only",
+    "sum of mutually exclusive expected additional uses may not exceed horizon_cycles",
+    "forecast and policy models are revalidated at use boundaries",
+    "residency cycle is monotone and may not move backwards",
+    "reclamation revalidates forecast against parent decision, registry, goal/application context and exact hard-feasible cohort",
+    "reclamation receipt binds policy, forecast, parent decision, registry and residency state before/after",
+    "reference evidence snapshots logical residency before and after reclamation at their true times",
+    "warm_horizon_cycles=3 and minimum_idle_cycles_before_reclamation=3 are reference-policy values only",
+    "logical reclamation never claims physical unload or reclaimed memory",
+    "GW-022 amortizes only the frozen GW-021 materialization ranking component",
+    "hard feasibility, Safety, Qualification Authority and CapabilityMeta remain unchanged"
+  ],
+  "installed_wheel_tests": "336/336 passed across all 24 test files",
+  "integration_evidence_fingerprint": "68520a8119d449cf10c5f509bae72a9275297414489f059790bb717c16e2a885",
+  "parent": "GW-021 Chef-Planer v0.21.1",
+  "policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "reclamation_receipt_fingerprint": "876cb5512615592733ec932326031d559a7e712aeed607979032fbb676cd813b",
+  "reference_fingerprint": "9333201019a3c2161c340cbd06e16976a6af06e85aa61bb212d1a0311cf65a6a",
+  "schema": "gestaltwandler.gw022_chefplaner_freeze_evidence.v1",
+  "source_tests": "336/336 passed across all 24 test files",
+  "source_wheel_reference_byte_identical": true,
+  "status": "FROZEN",
+  "version": "0.22.1",
+  "wheel_import_root": "installed target directory, not src",
+  "wheel_reproduction_fingerprint": "ad965635c34e99e89f24d3945c6835ceb4100ab0cf7c36881754a0c6497513ef"
+}

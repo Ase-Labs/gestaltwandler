@@ -1,0 +1,11 @@
+{
+  "cng_authorization_count": 30,
+  "cng_binding_fingerprint": "255c4649f6662c8975cf39233f1d1c6d44145597a50c2227f0745e5b4f28494a",
+  "cng_policy_fingerprint": "8e96f797b3fdd2fb8a46934f9f209e5fe611ecc5e3495ba79d4f27dbc731dbc7",
+  "mode": "reference_emulator",
+  "output": "/mnt/data/GW030_work/Gestaltwandler_GW030_Windows_CNG_Provider_v0.30.0/data/windows_cng/real_cng_contract_reference.json",
+  "reference_fingerprint": "270a51b8bbef026059f74b8f1ceb2704b2686326fd0af15bb686a194f691553e",
+  "schema": "gestaltwandler.gw030_cng_reference.v1",
+  "structural_fingerprint": "a5facd92f4a11522048c5c7bee586e822d5ec331cff133693b4a6941a9f5fda5",
+  "windows_gate_valid": null
+}

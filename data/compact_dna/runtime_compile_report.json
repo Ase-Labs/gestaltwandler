@@ -1,0 +1,10 @@
+{
+  "capability_count": 13,
+  "compiled_bytes": 3461,
+  "compression_ratio": 0.27368338,
+  "fingerprint": "9a0a21029a7aa72ab6f38fc04cff7996443379d1ebc57203acdc80125d5bbd8e",
+  "output": "/mnt/data/Gestaltwandler_GW012_Chefplaner_v0.12.1/data/compact_dna/runtime_registry.gwdna",
+  "schema": "gestaltwandler.compact_dna.compile_result.v1",
+  "source_registry_sha256": "83e443f762de41953e539f4019191e7b5d446fa2ae29c510c97cd1a175f85229",
+  "source_yaml_bytes": 12646
+}

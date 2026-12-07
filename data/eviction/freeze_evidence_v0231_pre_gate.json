@@ -1,0 +1,24 @@
+{
+  "expected_hardware_identity": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "fingerprint": "80ba767da19520c3bdfbe13255ee33a52868c524f4c17d69e0a5e4ffa49152e7",
+  "frozen_parent_tests": 336,
+  "hardware_gate_required": true,
+  "hardware_gate_runs_required": 5,
+  "integration_evidence_fingerprint": "f439ea2d78354c0f5dc5d7489f8b2249504b40ba2e1bd694f08892ccc4420249",
+  "memory_reclaimed_bytes": null,
+  "new_gw023_tests": 21,
+  "physical_memory_reclamation_verified": false,
+  "schema": "gestaltwandler.gw023_chefplaner_pre_gate_evidence.v1",
+  "source_tests": {
+    "failed": 0,
+    "passed": 357
+  },
+  "status": "SOFTWARE_FROZEN_FOR_HARDWARE_GATE_NOT_FINAL_PROJECT_FREEZE",
+  "structural_fingerprint": "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef",
+  "version": "0.23.1",
+  "wheel_reproduction_fingerprint": "777a11d44d055fbf16749c73e9fa3726db871d906a7e135715becde0bd07488d",
+  "wheel_tests": {
+    "failed": 0,
+    "passed": 357
+  }
+}

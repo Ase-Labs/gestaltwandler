@@ -1,0 +1,13 @@
+{
+  "authority": "observational_non_authoritative",
+  "capability_profiles": 4,
+  "evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+  "hardware_identity_sha256": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+  "minimum_distinct_runs": 5,
+  "schema": "gestaltwandler.gw020_isolation_validation.v1",
+  "scope_sha256": "99f65ba4013248e9eb7dd1a3df0ffd4ab3c6246212fa67ee730df66364db9bf6",
+  "structure_fingerprint": "639e398ba2f30fc24f37529036e3fdc461b1a1fb2768a1729ee93307e8f2eaeb",
+  "transition_profiles": 3,
+  "valid": true
+}

@@ -1,0 +1,61 @@
+capability:
+  kind: transform
+  provides:
+  - edge_analysis
+  requires:
+  - edge_payload
+  input_ports:
+  - name: payload
+    type: edge.payload.bytes.v1
+    runtime: bytes
+  output_ports:
+  - name: analysis
+    type: edge.analysis.result.v1
+    runtime: mapping
+  context_inputs:
+  - name: gpu_available
+    runtime: boolean
+  state:
+    exports:
+    - edge.mission.analysis_state.v1
+    imports:
+    - edge.mission.analysis_state.v1
+    schemas:
+      edge.mission.analysis_state.v1:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          bytes_processed:
+            runtime: integer
+            required: true
+          last_mode:
+            runtime: text
+            required: true
+          last_quality:
+            runtime: number
+            required: true
+        allow_extra: false
+  owner: mission-adaptive-runtime
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-015
+  current_work: GW-015 Mission Adaptive Runtime
+  invariants:
+  - typed_edge_analysis
+  - payload_identity_preserved
+  - mission_state_preserved
+  id: mission.analysis.low_power.minimal
+  version: 0.15.1
+  purpose: MINIMAL low-power mission analysis
+  implementation: gestaltwandler.mission_implementations:MissionLowPowerMinimalAnalysis
+  code_sha256: 9fbc346874ffca2c171bb31eae293277fc71ebdb97fdf1fac5aff2926b719ab2
+  resources:
+    cpu_cost: 0.1
+    storage_factor: 0.08
+  degradation:
+    level: minimal
+    next_capability: mission.analysis.safe_state
+    when:
+    - resource_limit
+    resource_relief:
+    - cpu

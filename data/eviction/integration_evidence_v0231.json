@@ -1,0 +1,35 @@
+{
+  "authority": "execution_body_lifecycle",
+  "boundaries": {
+    "capability_ram_ownership_claimed": false,
+    "descendant_process_cleanup_claimed": false,
+    "durable_checkpoint_claimed": false,
+    "exact_reclaimed_memory_bytes_claimed": false,
+    "hard_feasibility_changed": false,
+    "qualification_authority_changed": false,
+    "safety_changed": false,
+    "security_sandbox_claimed": false,
+    "worker_process_termination_is_physical_eviction_definition": true
+  },
+  "chefplaner_hardening": [
+    "exact_parent_residency_policy_receipt_required",
+    "physical_eviction_receipt_revalidated_before_reload",
+    "physical_eviction_policy_drift_fail_closed",
+    "per_worker_rpc_stream_serialized",
+    "win64_working_set_probe_k32_psapi_explicit_signatures",
+    "raw_windows_hardware_evidence_revalidated_fail_closed"
+  ],
+  "fingerprint": "f439ea2d78354c0f5dc5d7489f8b2249504b40ba2e1bd694f08892ccc4420249",
+  "frozen_gw022_reclamation_receipt": "876cb5512615592733ec932326031d559a7e712aeed607979032fbb676cd813b",
+  "installed_wheel_tests_passed": 357,
+  "parent": "GW-022 Chef-Planer v0.22.1",
+  "parent_residency_policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "schema": "gestaltwandler.gw023_integration_evidence.v2",
+  "source_tests_passed": 357,
+  "status": "AWAITING_WINDOWS_PHYSICAL_EVICTION_HARDWARE_GATE",
+  "structural_fingerprint": "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef",
+  "version": "0.23.1",
+  "wheel_reproduction_fingerprint": "777a11d44d055fbf16749c73e9fa3726db871d906a7e135715becde0bd07488d"
+}

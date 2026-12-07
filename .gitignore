@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+*.whl
+
+# Logs
+*.log
+
+# Runtime work directories (CACHE/INBOX/RETURN/TEMP/WORK) and hardware-gate returns
+CACHE/
+INBOX/
+RETURN/
+TEMP/
+WORK/
+*_HardwareGate/
+*_RETURN.zip
+
+# Runtime output (the robotics demonstrator wipes and rewrites its experience store on every run)
+data/output/*
+!data/output/.gitkeep
+data/robotics/experience_store/

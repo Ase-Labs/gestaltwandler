@@ -1,0 +1,10 @@
+goal:
+  outcomes:
+    - type: edge_analysis_completed
+  constraints:
+    execution:
+      offline: true
+    quality:
+      minimum: 0.80
+  preferences:
+    maximize_quality_within_budget: true

@@ -1,0 +1,15 @@
+﻿{
+    "schema":  "gestaltwandler.gw023_windows_physical_eviction_return.v2",
+    "runs":  5,
+    "hardware_identity":  "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+    "structural_fingerprint":  "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef",
+    "validation_fingerprint":  "a933909747293cff5ff2ce016e5697e011e6b08169ca4f3c2a82a3e7fc1abc4b",
+    "all_old_workers_terminated":  true,
+    "all_old_workers_absent_after":  true,
+    "all_state_restored":  true,
+    "all_state_continued":  true,
+    "all_workers_distinct_by_nonce":  true,
+    "memory_reclaimed_bytes_claimed":  false,
+    "physical_memory_reclamation_verified":  false,
+    "note":  "Worker process termination and process absence are verified. Working Set is observational evidence only; exact reclaimed bytes are intentionally not claimed."
+}

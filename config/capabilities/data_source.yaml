@@ -1,0 +1,28 @@
+capability:
+  id: data.source
+  version: 0.2.1
+  kind: source
+  purpose: Provide raw data to the GW-001 pipeline
+  provides:
+  - raw_data
+  requires: []
+  input_ports: []
+  output_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  context_inputs:
+  - name: input_file
+    runtime: text
+    required: true
+  implementation: gestaltwandler.implementations:data_source
+  resources:
+    cpu_cost: 0.05
+    storage_factor: 1.0
+  invariants:
+  - preserve_input_bytes
+  code_sha256: 0c105812b0683f41a3f2880e20c8a82abe81b3cf19b155b47d417454a6e64744
+  owner: gestaltwandler-core
+  status: stable
+  architecture_reference: MASTER_PROJECT.md#GW-002
+  current_work: GW-002 Typed Capability Composition freeze patch

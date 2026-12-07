@@ -1,0 +1,53 @@
+capability:
+  kind: transform
+  provides:
+  - robot_motion_command
+  requires:
+  - robot_perception
+  input_ports:
+  - name: perception
+    type: robot.perception.v1
+    runtime: mapping
+  output_ports:
+  - name: command
+    type: robot.motion.command.v1
+    runtime: mapping
+  context_inputs: []
+  state:
+    exports:
+    - robot.navigation_state.v1
+    imports:
+    - robot.navigation_state.v1
+    schemas:
+      robot.navigation_state.v1:
+        fields:
+          cycles_completed:
+            runtime: integer
+            required: true
+          distance_total:
+            runtime: number
+            required: true
+        allow_extra: false
+  owner: robotics-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-013
+  current_work: GW-013 Robotics Demonstrator
+  invariants:
+  - navigation_state_preserved
+  - typed_motion_contract
+  - obstacle_aware_motion
+  id: robot.navigation.low_power.minimal
+  version: 0.13.1
+  purpose: MINIMAL slow navigation tier
+  implementation: gestaltwandler.robotics_implementations:NavigateLowPowerMinimal
+  code_sha256: 3f25152af560bd5bbf192be3aa24cb6aac9df04451670430e8c2f80c3540c7c3
+  resources:
+    cpu_cost: 0.25
+    storage_factor: 1.0
+  degradation:
+    level: minimal
+    next_capability: robot.navigation.safe_state
+    when:
+    - resource_limit
+    resource_relief:
+    - cpu

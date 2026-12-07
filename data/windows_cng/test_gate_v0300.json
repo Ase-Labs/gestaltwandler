@@ -1,0 +1,17 @@
+{
+  "fingerprint": "7f7114534b25520079d55751389c99806a4f40eee3066c1b48eedb45f003ead9",
+  "gw030_tests": 14,
+  "inherited_tests": 508,
+  "monolithic_suite_note": "disjunct fresh-process execution used because inherited worker/process-boundary tests and sandbox timeout make monolithic execution inappropriate",
+  "parent": "GW-029 Chef-Planer v0.29.1",
+  "schema": "gestaltwandler.gw030_test_gate.v1",
+  "source_passed": 522,
+  "source_structural_fingerprint": "a5facd92f4a11522048c5c7bee586e822d5ec331cff133693b4a6941a9f5fda5",
+  "source_total": 522,
+  "version": "0.30.0",
+  "wheel_import_root": "/mnt/data/GW030_wheel_site/gestaltwandler/__init__.py",
+  "wheel_passed": 522,
+  "wheel_structural_fingerprint": "a5facd92f4a11522048c5c7bee586e822d5ec331cff133693b4a6941a9f5fda5",
+  "wheel_total": 522,
+  "windows_hardware_gate_status": "PENDING"
+}

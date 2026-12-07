@@ -1,0 +1,75 @@
+schema: gestaltwandler.robotics_reference_mission.v1
+scenarios:
+  - name: normal
+    battery_percent: 70
+    lidar_available: true
+    low_light: false
+    communication_available: true
+    cpu_available: high
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+  - name: lidar_failure
+    battery_percent: 65
+    lidar_available: false
+    low_light: false
+    communication_available: true
+    cpu_available: high
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+  - name: low_battery
+    battery_percent: 15
+    lidar_available: false
+    low_light: false
+    communication_available: true
+    cpu_available: high
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+  - name: low_light
+    battery_percent: 14
+    lidar_available: false
+    low_light: true
+    communication_available: true
+    cpu_available: high
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+  - name: communication_failure
+    battery_percent: 13
+    lidar_available: false
+    low_light: true
+    communication_available: false
+    cpu_available: high
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+degradation_scenarios:
+  - name: cpu_pressure_degraded
+    battery_percent: 12
+    lidar_available: false
+    low_light: true
+    communication_available: false
+    cpu_available: critical
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+  - name: cpu_pressure_fallback_tier
+    battery_percent: 11
+    lidar_available: false
+    low_light: true
+    communication_available: false
+    cpu_available: critical
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+  - name: cpu_pressure_minimal
+    battery_percent: 10
+    lidar_available: false
+    low_light: true
+    communication_available: false
+    cpu_available: critical
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0
+  - name: cpu_pressure_safe_state
+    battery_percent: 9
+    lidar_available: false
+    low_light: true
+    communication_available: false
+    cpu_available: critical
+    target_distance_m: 12.0
+    obstacle_distance_m: 4.0

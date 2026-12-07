@@ -1,0 +1,14 @@
+{
+  "chefplaner_freeze_tests": 4,
+  "combined_test_count": 399,
+  "fingerprint": "37bdda74b18d85a0bb34d90c64b6b7d6b9a2e27673a2012b03145c40fa7358fd",
+  "gw025_candidate_tests": 15,
+  "installed_wheel": "399/399 passed",
+  "package_version_consistent": true,
+  "parent_lineage_tests": 380,
+  "schema": "gestaltwandler.gw025_test_gate.v2",
+  "source": "399/399 passed",
+  "structural_source_wheel_identical": true,
+  "test_execution": "disjoint_test_files_fresh_processes_v1",
+  "version": "0.25.1"
+}

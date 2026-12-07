@@ -1,0 +1,20 @@
+{
+  "fingerprint": "ad965635c34e99e89f24d3945c6835ceb4100ab0cf7c36881754a0c6497513ef",
+  "forecast_source_identical": true,
+  "one_shot_selection_identical": true,
+  "policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "reclamation_receipt_identical": true,
+  "reference_bytes_identical": true,
+  "reference_fingerprint_identical": true,
+  "schema": "gestaltwandler.gw022_wheel_reproduction.v2",
+  "source_reference_fingerprint": "9333201019a3c2161c340cbd06e16976a6af06e85aa61bb212d1a0311cf65a6a",
+  "source_reference_sha256": "ed082d9c3427b7d3e8f8ac2cfbdb353469a1254dea11069f8b506c08c3557e07",
+  "source_tests": "336/336 passed",
+  "sustained_reuse_selection_identical": true,
+  "temporal_residency_snapshots_identical": true,
+  "version": "0.22.1",
+  "wheel_reference_fingerprint": "9333201019a3c2161c340cbd06e16976a6af06e85aa61bb212d1a0311cf65a6a",
+  "wheel_reference_sha256": "ed082d9c3427b7d3e8f8ac2cfbdb353469a1254dea11069f8b506c08c3557e07",
+  "wheel_sha256": "5a4ae45b2178cc50479c526c9995e2f0c5fe2e387168686408a74a90fe87cc01",
+  "wheel_tests": "336/336 passed"
+}

@@ -1,0 +1,76 @@
+{
+  "obstacle_invariant_checks": [
+    {
+      "capability_id": "robot.navigation.low_power.degraded",
+      "capability_version": "0.13.1",
+      "declared_invariant": "obstacle_aware_motion",
+      "obstacle_distance_m": 0.5,
+      "result_action": "drive",
+      "result_speed_mps": 0.12
+    },
+    {
+      "capability_id": "robot.navigation.low_power.fallback",
+      "capability_version": "0.13.1",
+      "declared_invariant": "obstacle_aware_motion",
+      "obstacle_distance_m": 0.5,
+      "result_action": "drive",
+      "result_speed_mps": 0.08
+    },
+    {
+      "capability_id": "robot.navigation.low_power.minimal",
+      "capability_version": "0.13.1",
+      "declared_invariant": "obstacle_aware_motion",
+      "obstacle_distance_m": 0.5,
+      "result_action": "crawl",
+      "result_speed_mps": 0.05
+    }
+  ],
+  "replanned_by_cycle": [
+    {
+      "cycle": 1,
+      "replanned": true,
+      "scenario": "normal"
+    },
+    {
+      "cycle": 2,
+      "replanned": true,
+      "scenario": "lidar_failure"
+    },
+    {
+      "cycle": 3,
+      "replanned": true,
+      "scenario": "low_battery"
+    },
+    {
+      "cycle": 4,
+      "replanned": true,
+      "scenario": "low_light"
+    },
+    {
+      "cycle": 5,
+      "replanned": true,
+      "scenario": "communication_failure"
+    },
+    {
+      "cycle": 6,
+      "replanned": true,
+      "scenario": "cpu_pressure_degraded"
+    },
+    {
+      "cycle": 7,
+      "replanned": true,
+      "scenario": "cpu_pressure_fallback_tier"
+    },
+    {
+      "cycle": 8,
+      "replanned": true,
+      "scenario": "cpu_pressure_minimal"
+    },
+    {
+      "cycle": 9,
+      "replanned": true,
+      "scenario": "cpu_pressure_safe_state"
+    }
+  ],
+  "schema": "gestaltwandler.gw013_freeze_evidence.v1"
+}

@@ -1,0 +1,633 @@
+{
+  "authority": "execution_body_lifecycle_orchestration",
+  "boundaries": {
+    "checkpoint_is_latest_mission_state_authority": false,
+    "hard_feasibility_changed": false,
+    "memory_reclaimed_bytes": null,
+    "parent_canonical_state_is_latest_mission_state_authority": true,
+    "physical_eviction_definition": "worker_process_terminated_and_absent_v1",
+    "physical_memory_reclamation_verified": false,
+    "qualification_authority_changed": false,
+    "safety_changed": false
+  },
+  "cycles": [
+    {
+      "active_workers_after": [
+        "mission.analysis.low_power.full"
+      ],
+      "active_workers_before": [],
+      "analysis_required": true,
+      "canonical_state_after_execution": {
+        "committed_cycle": 1,
+        "fingerprint": "c6d6700606b7ef145eac603fc951278f9f65203b31813b4ba708838ae771a09b",
+        "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+        "source_capability": "mission.analysis.low_power.full",
+        "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+        "state_payload": {
+          "bytes_processed": 133000,
+          "cycles_completed": 1,
+          "last_mode": "low_power_full",
+          "last_quality": 0.86
+        },
+        "state_type": "edge.mission.analysis_state.v1"
+      },
+      "cycle": 1,
+      "decision_fingerprint": "01fc1f12ae94cd6e273ee11ef730ae6862dc13482119e5c406ffb4a02bb596d2",
+      "event": "initial_low_power_reuse_horizon",
+      "execution": {
+        "byte_count": 133000,
+        "bytes_processed": 133000,
+        "cycles_completed": 1,
+        "mode": "low_power_full",
+        "quality": 0.86,
+        "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+      },
+      "forecast_fingerprint": "95e2eb61a676833e076e47e172ab3ac2e43c7e9489ae38cce99a307e7b6f46e5",
+      "logical_resident_after": [
+        "mission.analysis.low_power.full"
+      ],
+      "physical_evictions": [],
+      "selected_capability": "mission.analysis.low_power.full"
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.balanced_cpu",
+        "mission.analysis.low_power.full"
+      ],
+      "active_workers_before": [
+        "mission.analysis.low_power.full"
+      ],
+      "analysis_required": true,
+      "canonical_state_after_execution": {
+        "committed_cycle": 2,
+        "fingerprint": "6ff9951581f4fd4f92edff40ebd985511ebd0d28ad20ebeba4e5fe86023168ed",
+        "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+        "source_capability": "mission.analysis.balanced_cpu",
+        "state_digest": "c485e8391a0236b19003622f1079081497203c5783bd572aac2c5fa3812dded9",
+        "state_payload": {
+          "bytes_processed": 266000,
+          "cycles_completed": 2,
+          "last_mode": "balanced_cpu",
+          "last_quality": 0.9
+        },
+        "state_type": "edge.mission.analysis_state.v1"
+      },
+      "cycle": 2,
+      "decision_fingerprint": "dd97bfe9f35bf649258f23935832e71ffb3f82ac57fc9d6d28a377a7dfc18446",
+      "event": "mission_phase_prefers_balanced",
+      "execution": {
+        "byte_count": 133000,
+        "bytes_processed": 266000,
+        "cycles_completed": 2,
+        "mode": "balanced_cpu",
+        "quality": 0.9,
+        "sample_mean": 75.54085603,
+        "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+      },
+      "forecast_fingerprint": "1442e7119cab70b058cb89adb292f2fa84ba1f5a4b2c1e31f8bc7ed7606c6386",
+      "logical_resident_after": [
+        "mission.analysis.balanced_cpu",
+        "mission.analysis.low_power.full"
+      ],
+      "physical_evictions": [],
+      "selected_capability": "mission.analysis.balanced_cpu"
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.balanced_cpu",
+        "mission.analysis.low_power.full"
+      ],
+      "active_workers_before": [
+        "mission.analysis.balanced_cpu",
+        "mission.analysis.low_power.full"
+      ],
+      "analysis_required": true,
+      "canonical_state_after_execution": {
+        "committed_cycle": 3,
+        "fingerprint": "b1b00ef1a32ffb53ec0ca58fdc43f65f045a04554431c1c0aaae7539e14036cc",
+        "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+        "source_capability": "mission.analysis.balanced_cpu",
+        "state_digest": "015cd5624093d5e90a4874ed06c02dc14fa1e96a1f64c7e0028930c4bfd7baaa",
+        "state_payload": {
+          "bytes_processed": 399000,
+          "cycles_completed": 3,
+          "last_mode": "balanced_cpu",
+          "last_quality": 0.9
+        },
+        "state_type": "edge.mission.analysis_state.v1"
+      },
+      "cycle": 3,
+      "decision_fingerprint": "005ba123f4b4402903352736eb3b63eeb41a9a2483a925fdf1f9ba15b0607ea4",
+      "event": "balanced_continues",
+      "execution": {
+        "byte_count": 133000,
+        "bytes_processed": 399000,
+        "cycles_completed": 3,
+        "mode": "balanced_cpu",
+        "quality": 0.9,
+        "sample_mean": 75.54085603,
+        "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+      },
+      "forecast_fingerprint": "5b2bf8aa082ed28b3904e85239a232e8de671225f489a5eb34ad7936b59fe364",
+      "logical_resident_after": [
+        "mission.analysis.balanced_cpu",
+        "mission.analysis.low_power.full"
+      ],
+      "physical_evictions": [],
+      "selected_capability": "mission.analysis.balanced_cpu"
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "active_workers_before": [
+        "mission.analysis.balanced_cpu",
+        "mission.analysis.low_power.full"
+      ],
+      "analysis_required": true,
+      "canonical_state_after_execution": {
+        "committed_cycle": 4,
+        "fingerprint": "4e1542e1de0b21de3171c66cfc27bfa0af22a2afda5f673cefd2220327fb462b",
+        "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+        "source_capability": "mission.analysis.balanced_cpu",
+        "state_digest": "f43e449e077ec1906b18fa736e1e1abc7abfefc8f365e428ccb198f85f4a1b15",
+        "state_payload": {
+          "bytes_processed": 532000,
+          "cycles_completed": 4,
+          "last_mode": "balanced_cpu",
+          "last_quality": 0.9
+        },
+        "state_type": "edge.mission.analysis_state.v1"
+      },
+      "cycle": 4,
+      "decision_fingerprint": "5bc35637f9a60df67ec4e9b599c6a7d8385d181c566d12ef1a95a167cf76d218",
+      "event": "low_power_warm_horizon_expires",
+      "execution": {
+        "byte_count": 133000,
+        "bytes_processed": 532000,
+        "cycles_completed": 4,
+        "mode": "balanced_cpu",
+        "quality": 0.9,
+        "sample_mean": 75.54085603,
+        "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+      },
+      "forecast_fingerprint": "5c707cb579e5435eac8aa6e1e7ddc8f27953a2673960178083c9f72e05840398",
+      "logical_resident_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "physical_evictions": [
+        "mission.analysis.low_power.full"
+      ],
+      "selected_capability": "mission.analysis.balanced_cpu"
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "active_workers_before": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "analysis_required": true,
+      "canonical_state_after_execution": {
+        "committed_cycle": 5,
+        "fingerprint": "49f6daf0902bc3ea80489348050499ba48aa0ac75b2c2e272eae1a139a189812",
+        "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+        "source_capability": "mission.analysis.balanced_cpu",
+        "state_digest": "a58ca5955c27f23422fad6f5f202c4bc8c6bda2230143aea4fcd5edbcc1e2333",
+        "state_payload": {
+          "bytes_processed": 665000,
+          "cycles_completed": 5,
+          "last_mode": "balanced_cpu",
+          "last_quality": 0.9
+        },
+        "state_type": "edge.mission.analysis_state.v1"
+      },
+      "cycle": 5,
+      "decision_fingerprint": "7b94f493e7ec5358e6cfd151c4afe5d645b927d5798dbc2365f96ee008969e17",
+      "event": "balanced_finishes_current_work",
+      "execution": {
+        "byte_count": 133000,
+        "bytes_processed": 665000,
+        "cycles_completed": 5,
+        "mode": "balanced_cpu",
+        "quality": 0.9,
+        "sample_mean": 75.54085603,
+        "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+      },
+      "forecast_fingerprint": "9dcfc53d88c498dee21e1920577c856c6d8b4bf638df1a22c6768cd14a476449",
+      "logical_resident_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "physical_evictions": [],
+      "selected_capability": "mission.analysis.balanced_cpu"
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "active_workers_before": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "analysis_required": false,
+      "canonical_state_after_execution": null,
+      "cycle": 6,
+      "decision_fingerprint": null,
+      "event": "analysis_slot_paused_1",
+      "execution": null,
+      "forecast_fingerprint": "05bd9b0e84912c107f079291a44e12f38763e1a8baaf8e51c303f6a3cdf46aac",
+      "logical_resident_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "physical_evictions": [],
+      "selected_capability": null
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "active_workers_before": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "analysis_required": false,
+      "canonical_state_after_execution": null,
+      "cycle": 7,
+      "decision_fingerprint": null,
+      "event": "analysis_slot_paused_2",
+      "execution": null,
+      "forecast_fingerprint": "c873c92c8370a1a50180206d78502504ebc68da0eb8d574816dcb1202707e8bf",
+      "logical_resident_after": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "physical_evictions": [],
+      "selected_capability": null
+    },
+    {
+      "active_workers_after": [],
+      "active_workers_before": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "analysis_required": false,
+      "canonical_state_after_execution": null,
+      "cycle": 8,
+      "decision_fingerprint": null,
+      "event": "balanced_warm_horizon_expires",
+      "execution": null,
+      "forecast_fingerprint": "6fbdb39baffc3e9b7f9b9f7376cfc9a9422b94df30187a63bad52b0f9bd2d46b",
+      "logical_resident_after": [],
+      "physical_evictions": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "selected_capability": null
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.low_power.full"
+      ],
+      "active_workers_before": [],
+      "analysis_required": true,
+      "canonical_state_after_execution": {
+        "committed_cycle": 9,
+        "fingerprint": "99a728bfe325ca55fbd544a3773c38a3dfe9352dd64a7f98213cc293087477e4",
+        "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+        "source_capability": "mission.analysis.low_power.full",
+        "state_digest": "bc44ee787a3398ac5f4d52b392314687c95aa184b2acb93d1376649836105206",
+        "state_payload": {
+          "bytes_processed": 798000,
+          "cycles_completed": 6,
+          "last_mode": "low_power_full",
+          "last_quality": 0.86
+        },
+        "state_type": "edge.mission.analysis_state.v1"
+      },
+      "cycle": 9,
+      "decision_fingerprint": "0e114d2ead52c7b10a4f32a87bb67e979fbb78b06eb504580ae990211fb9be35",
+      "event": "low_power_reuse_returns",
+      "execution": {
+        "byte_count": 133000,
+        "bytes_processed": 798000,
+        "cycles_completed": 6,
+        "mode": "low_power_full",
+        "quality": 0.86,
+        "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+      },
+      "forecast_fingerprint": "1bb21a6b58c294eb55608ec53efeae61a7e1f2641a6263ae7f321bc4c784f163",
+      "logical_resident_after": [
+        "mission.analysis.low_power.full"
+      ],
+      "physical_evictions": [],
+      "selected_capability": "mission.analysis.low_power.full"
+    },
+    {
+      "active_workers_after": [
+        "mission.analysis.low_power.full"
+      ],
+      "active_workers_before": [
+        "mission.analysis.low_power.full"
+      ],
+      "analysis_required": true,
+      "canonical_state_after_execution": {
+        "committed_cycle": 10,
+        "fingerprint": "77c0314bcd5a111d9c39aa6e6b8cfc55e06294203eea2a6c8dfec763ee753f65",
+        "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+        "source_capability": "mission.analysis.low_power.full",
+        "state_digest": "f6bf8f391b5dab9cd323ef6f64b7653c7de47732198430b28753f7fe1504fd82",
+        "state_payload": {
+          "bytes_processed": 931000,
+          "cycles_completed": 7,
+          "last_mode": "low_power_full",
+          "last_quality": 0.86
+        },
+        "state_type": "edge.mission.analysis_state.v1"
+      },
+      "cycle": 10,
+      "decision_fingerprint": "71b2ffe9b0b6abdf08d28d0c41581f0aa89a63e15c9ae2ff577c79b98b9757a7",
+      "event": "low_power_continues_after_rebirth",
+      "execution": {
+        "byte_count": 133000,
+        "bytes_processed": 931000,
+        "cycles_completed": 7,
+        "mode": "low_power_full",
+        "quality": 0.86,
+        "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+      },
+      "forecast_fingerprint": "22f31f61196f678f57f517c638855e9ffcdc297dccbda193f33dde1b12a7b419",
+      "logical_resident_after": [
+        "mission.analysis.low_power.full"
+      ],
+      "physical_evictions": [],
+      "selected_capability": "mission.analysis.low_power.full"
+    }
+  ],
+  "eviction_checkpoints": [
+    {
+      "capability_id": "mission.analysis.low_power.full",
+      "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+      "fingerprint": "f633729131bd216c612230b1dde22c38a28eb6fffb7f69eaaadafce81c00488c",
+      "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+      "schema": "gestaltwandler.gw023_eviction_checkpoint.v1",
+      "source_worker_generation": 1,
+      "source_worker_nonce": "54ffe810756c6e845fafaed15d48f79d",
+      "state_digest": "cb5e6e9cdfde41939926b45a8e8d73f0a2e40690418e310deaffcf3e608ac69b",
+      "state_payload": {
+        "bytes_processed": 532000,
+        "cycles_completed": 4,
+        "last_mode": "balanced_cpu",
+        "last_quality": 0.9
+      },
+      "state_type": "edge.mission.analysis_state.v1",
+      "version": "0.15.1"
+    },
+    {
+      "capability_id": "mission.analysis.balanced_cpu",
+      "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+      "fingerprint": "49ecea0fb31d4980c93b20be243a614ddd7ae69630c738bc396e0afaf6999d4d",
+      "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b",
+      "schema": "gestaltwandler.gw023_eviction_checkpoint.v1",
+      "source_worker_generation": 1,
+      "source_worker_nonce": "bd54280814c24409852aa1f858dd6b5a",
+      "state_digest": "a58ca5955c27f23422fad6f5f202c4bc8c6bda2230143aea4fcd5edbcc1e2333",
+      "state_payload": {
+        "bytes_processed": 665000,
+        "cycles_completed": 5,
+        "last_mode": "balanced_cpu",
+        "last_quality": 0.9
+      },
+      "state_type": "edge.mission.analysis_state.v1",
+      "version": "0.15.1"
+    }
+  ],
+  "final_canonical_state": {
+    "committed_cycle": 10,
+    "fingerprint": "77c0314bcd5a111d9c39aa6e6b8cfc55e06294203eea2a6c8dfec763ee753f65",
+    "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+    "source_capability": "mission.analysis.low_power.full",
+    "state_digest": "f6bf8f391b5dab9cd323ef6f64b7653c7de47732198430b28753f7fe1504fd82",
+    "state_payload": {
+      "bytes_processed": 931000,
+      "cycles_completed": 7,
+      "last_mode": "low_power_full",
+      "last_quality": 0.86
+    },
+    "state_type": "edge.mission.analysis_state.v1"
+  },
+  "logical_reclamation_receipts": [
+    {
+      "capability_id": "mission.analysis.low_power.full",
+      "cycle": 4,
+      "expected_additional_uses": 0,
+      "fingerprint": "78c15312ac10df1a6a6e60e2c077073c2ecd43e73543617cb6a2cade9993e0bf",
+      "forecast_fingerprint": "5c707cb579e5435eac8aa6e1e7ddc8f27953a2673960178083c9f72e05840398",
+      "idle_cycles": 3,
+      "last_used_cycle": 1,
+      "logical_reclamation_performed": true,
+      "memory_reclaimed_bytes": null,
+      "parent_decision_fingerprint": "9261c76053f7efc7be8bfc0d1452405f67d2283c04d2e2cb35104ad7c75f467b",
+      "physical_unload_performed": false,
+      "physically_materialized_after": true,
+      "policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+      "reason": "logical_reclamation_only_physical_python_unload_not_supported",
+      "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+      "residency_state_after_fingerprint": "37bd390a828c61b01e0090557d6d04d742ae286589455c4cc6e3d689bae1dabc",
+      "residency_state_before_fingerprint": "71ce718a0a607e3cf8ae5ee676bc12c69576f2b54a9312f3356496299c676898",
+      "schema": "gestaltwandler.gw022_reclamation_receipt.v1"
+    },
+    {
+      "capability_id": "mission.analysis.balanced_cpu",
+      "cycle": 8,
+      "expected_additional_uses": 0,
+      "fingerprint": "377485fe75efb0badf79bb3b2e8d5b56fb18a4d3eddfe2ed5aea3a3b03fdbe63",
+      "forecast_fingerprint": "6fbdb39baffc3e9b7f9b9f7376cfc9a9422b94df30187a63bad52b0f9bd2d46b",
+      "idle_cycles": 3,
+      "last_used_cycle": 5,
+      "logical_reclamation_performed": true,
+      "memory_reclaimed_bytes": null,
+      "parent_decision_fingerprint": "255ba8267334478c0d9e4ac678d00f713409f5ceee47096c7ab078fa33ce6498",
+      "physical_unload_performed": false,
+      "physically_materialized_after": true,
+      "policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+      "reason": "logical_reclamation_only_physical_python_unload_not_supported",
+      "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+      "residency_state_after_fingerprint": "63bc5077730a1573eaae03b3d228928e464265c4d79b83a037eb5ec85bd1bcbb",
+      "residency_state_before_fingerprint": "82c114e9a24920fa0f649e7e84da44141dbf808a8bd7c536289587613a2912f9",
+      "schema": "gestaltwandler.gw022_reclamation_receipt.v1"
+    }
+  ],
+  "main_process": {
+    "active_worker_ids": [
+      "mission.analysis.low_power.full"
+    ],
+    "target_module": "gestaltwandler.mission_implementations",
+    "target_module_loaded_after": false,
+    "target_module_loaded_before": false,
+    "underlying_compact_materialized_ids": []
+  },
+  "mission_plan_fingerprint": "d867c61ca58b7ef6c0f55a0a7f0df08da092814b68a4bbf10c429b3b42717f08",
+  "old_process_absence": [
+    {
+      "capability_id": "mission.analysis.low_power.full",
+      "cycle": 4,
+      "old_pid": 37630,
+      "process_absent": true,
+      "working_set_after_eviction_bytes": null
+    },
+    {
+      "capability_id": "mission.analysis.balanced_cpu",
+      "cycle": 8,
+      "old_pid": 37642,
+      "process_absent": true,
+      "working_set_after_eviction_bytes": null
+    }
+  ],
+  "parent_physical_eviction_policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+  "parent_planning_contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+  "parent_residency_policy_fingerprint": "0ac73e3549b8d188a71b2a61911ec6cc513d1fdd133d9530556955f0000de181",
+  "physical_eviction_receipts": [
+    {
+      "active_worker_after": false,
+      "capability_id": "mission.analysis.low_power.full",
+      "checkpoint_fingerprint": "f633729131bd216c612230b1dde22c38a28eb6fffb7f69eaaadafce81c00488c",
+      "execution_body_evicted": true,
+      "exit_code": 0,
+      "fingerprint": "8740554b82ce9fe66e002828fbe56912ac9a63e958966aa0c3a7457edb57c2d7",
+      "forced_termination": false,
+      "graceful_shutdown_ack": true,
+      "logical_reclamation_receipt_fingerprint": "78c15312ac10df1a6a6e60e2c077073c2ecd43e73543617cb6a2cade9993e0bf",
+      "memory_reclaimed_bytes": null,
+      "physical_memory_reclamation_verified": false,
+      "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+      "process_terminated": true,
+      "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+      "residency_state_after_fingerprint": "ea9feaf071b03381b7d2a7b98ebbdbb40f9a467a52ce97d1472d158bc6a9d62f",
+      "residency_state_before_fingerprint": "37bd390a828c61b01e0090557d6d04d742ae286589455c4cc6e3d689bae1dabc",
+      "schema": "gestaltwandler.gw023_physical_eviction_receipt.v1",
+      "underlying_compact_registry_materialized_after": false,
+      "worker_before": {
+        "capability_id": "mission.analysis.low_power.full",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "generation": 1,
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+        "pid": 37630,
+        "version": "0.15.1",
+        "worker_nonce": "54ffe810756c6e845fafaed15d48f79d"
+      }
+    },
+    {
+      "active_worker_after": false,
+      "capability_id": "mission.analysis.balanced_cpu",
+      "checkpoint_fingerprint": "49ecea0fb31d4980c93b20be243a614ddd7ae69630c738bc396e0afaf6999d4d",
+      "execution_body_evicted": true,
+      "exit_code": 0,
+      "fingerprint": "db98fdb430b99f258fc76d1b999a42906d966c78cf5751cb1dd64512905c047b",
+      "forced_termination": false,
+      "graceful_shutdown_ack": true,
+      "logical_reclamation_receipt_fingerprint": "377485fe75efb0badf79bb3b2e8d5b56fb18a4d3eddfe2ed5aea3a3b03fdbe63",
+      "memory_reclaimed_bytes": null,
+      "physical_memory_reclamation_verified": false,
+      "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+      "process_terminated": true,
+      "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+      "residency_state_after_fingerprint": "3f89ac848e45c49dd8db4ef117af6dd90fd38c97f8368842bccb3b74e959a44c",
+      "residency_state_before_fingerprint": "63bc5077730a1573eaae03b3d228928e464265c4d79b83a037eb5ec85bd1bcbb",
+      "schema": "gestaltwandler.gw023_physical_eviction_receipt.v1",
+      "underlying_compact_registry_materialized_after": false,
+      "worker_before": {
+        "capability_id": "mission.analysis.balanced_cpu",
+        "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+        "generation": 1,
+        "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b",
+        "pid": 37642,
+        "version": "0.15.1",
+        "worker_nonce": "bd54280814c24409852aa1f858dd6b5a"
+      }
+    }
+  ],
+  "policy_fingerprint": "73576a7b6036b1b0b8648cfb9a060c3db8dbb9eba6ab49bfc914055b68ef2f0a",
+  "profile_id": "mission.gpu_lost",
+  "reactivation_freshness_checks": [
+    {
+      "canonical_bytes_processed": 665000,
+      "canonical_cycles_completed": 5,
+      "canonical_state_fingerprint": "49f6daf0902bc3ea80489348050499ba48aa0ac75b2c2e272eae1a139a189812",
+      "capability_id": "mission.analysis.low_power.full",
+      "checkpoint_bytes_processed": 532000,
+      "checkpoint_cycles_completed": 4,
+      "checkpoint_fingerprint": "f633729131bd216c612230b1dde22c38a28eb6fffb7f69eaaadafce81c00488c",
+      "cycle": 9,
+      "fingerprint": "2a303d2f05b122f5fdc509121ef1d3915d085f2e4272d1e99e752e1205c3e937",
+      "relation": "canonical_newer",
+      "schema": "gestaltwandler.gw024_reactivation_freshness.v1"
+    }
+  ],
+  "reference_fingerprint": "4839d4c55fb2c9c94fe438e6339ed8e18cd3dde3c43026610f1b59c81931658d",
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "reload_receipts": [
+    {
+      "capability_id": "mission.analysis.low_power.full",
+      "checkpoint_fingerprint": "f633729131bd216c612230b1dde22c38a28eb6fffb7f69eaaadafce81c00488c",
+      "exact_artifact_identity_preserved": true,
+      "fingerprint": "7b6a93cc4c9d1de67c88b17349576bd1245ff188cd1e9fbdf1ecdf90520ebde3",
+      "new_worker": {
+        "capability_id": "mission.analysis.low_power.full",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "generation": 2,
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+        "pid": 37654,
+        "version": "0.15.1",
+        "worker_nonce": "80ba512340d0f8859db7c5a839a05709"
+      },
+      "old_worker": {
+        "capability_id": "mission.analysis.low_power.full",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "generation": 1,
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b",
+        "pid": 37630,
+        "version": "0.15.1",
+        "worker_nonce": "54ffe810756c6e845fafaed15d48f79d"
+      },
+      "policy_fingerprint": "34d364a7ee630fb7ec4ca2bf085a8fd1f778578ef91679001b3c4e832d5f716a",
+      "prior_eviction_fingerprint": "8740554b82ce9fe66e002828fbe56912ac9a63e958966aa0c3a7457edb57c2d7",
+      "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+      "schema": "gestaltwandler.gw023_physical_reload_receipt.v1",
+      "state_restored": true
+    }
+  ],
+  "schema": "gestaltwandler.gw024_physical_residency_mission_reference.v1",
+  "state_migrations": [
+    {
+      "cycle": 2,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "imported_type": "edge.mission.analysis_state.v1",
+      "source_capability": "mission.analysis.low_power.full",
+      "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+      "target_capability": "mission.analysis.balanced_cpu",
+      "transformer_id": null
+    }
+  ],
+  "state_syncs": [
+    {
+      "canonical_state_fingerprint": "4e1542e1de0b21de3171c66cfc27bfa0af22a2afda5f673cefd2220327fb462b",
+      "cycle": 4,
+      "reason": "pre_eviction_latest_canonical",
+      "state_digest": "f43e449e077ec1906b18fa736e1e1abc7abfefc8f365e428ccb198f85f4a1b15",
+      "target_capability": "mission.analysis.low_power.full",
+      "worker_generation": 1
+    },
+    {
+      "canonical_state_fingerprint": "49f6daf0902bc3ea80489348050499ba48aa0ac75b2c2e272eae1a139a189812",
+      "cycle": 8,
+      "reason": "pre_eviction_latest_canonical",
+      "state_digest": "a58ca5955c27f23422fad6f5f202c4bc8c6bda2230143aea4fcd5edbcc1e2333",
+      "target_capability": "mission.analysis.balanced_cpu",
+      "worker_generation": 1
+    },
+    {
+      "canonical_state_fingerprint": "49f6daf0902bc3ea80489348050499ba48aa0ac75b2c2e272eae1a139a189812",
+      "cycle": 9,
+      "reason": "post_reload_latest_canonical",
+      "state_digest": "a58ca5955c27f23422fad6f5f202c4bc8c6bda2230143aea4fcd5edbcc1e2333",
+      "target_capability": "mission.analysis.low_power.full",
+      "worker_generation": 2
+    }
+  ],
+  "structural_fingerprint": "0ff1f44e3ff73e4a406e141b73142a6e7e7819a9b5eedb514745d9dea30522fe"
+}

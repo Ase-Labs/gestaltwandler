@@ -1,0 +1,14 @@
+{
+  "base_decision_fingerprint": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "distinct_runs": 5,
+  "evidence_fingerprint": "367d6cac02b5d23c41f7add82e0ab9f39c23ad8b4fcb18dd3475251659c629a6",
+  "gpu_count": 2,
+  "hardware_identity_sha256": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "measurement_profile_sha256": "1fd3c8ecbba866c67810bf688fddf1e02ef9cb072642363c077a1446010ec55e",
+  "schema": "gestaltwandler.windows_gpu_evidence_validation.v1",
+  "scope_sha256": "16e06445ce6e2b188cafb7c2c9f67ae2108b99b691a7a504114c12b82de46154",
+  "structural_fingerprint": "02c4b47f12a5eb4e0dec986d31a1cdf2b8aad820dbc366ca59aa0316d1a8dba0",
+  "valid": true,
+  "validator_import": "installed_wheel",
+  "wheel_sha256": "3632b8f63517c0ad3f3583e83fb4d983de343128f5f70b7bab9fa5fa28f70886"
+}

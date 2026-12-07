@@ -1,0 +1,19 @@
+contexts:
+  project.master:
+    kind: document
+    path: MASTER_PROJECT.md
+  decision.gw006_freeze:
+    kind: document
+    path: docs/CHEFPLANER_GW006_DECISION.md
+  source.degradation:
+    kind: source
+    path: src/gestaltwandler/degradation.py
+  manifest.compress_full:
+    kind: config
+    path: config/degradation_capabilities/compress_full.yaml
+  source.fallback_composer:
+    kind: source
+    path: src/gestaltwandler/fallback_composer.py
+  source.state_transformers:
+    kind: source
+    path: src/gestaltwandler/state_transformers.py

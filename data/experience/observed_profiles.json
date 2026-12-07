@@ -1,0 +1,132 @@
+[
+  {
+    "capability_id": "compress.fast",
+    "capability_version": "0.2.1",
+    "code_sha256": "6313a6e2db31102edc4b5978c41de8b770b4da78b2db7dfc76381d062b58c2e6",
+    "duration_ns_mean": 446939.667,
+    "duration_ns_p95": 807932,
+    "duration_ns_peak": 807932,
+    "duration_samples": 3,
+    "experience_count": 3,
+    "fingerprint": "38b9e2c952b83254573ae6f2ebc44fc5de9e1f67f99d002322c0922951e9c9b9",
+    "meta_sha256": "d3f6adf4df3790d31a10b02df0818c8ad091c75fbfb7526f4b331f332ff4937f",
+    "quality_mean": 1.0,
+    "quality_min": 1.0,
+    "quality_samples": 3,
+    "schema": "gestaltwandler.observed_profile.v1",
+    "scope": {
+      "environment_class": "local.python.v1",
+      "schema": "gestaltwandler.experience_scope.v1",
+      "workload_class": "demo.text.sample.v1"
+    },
+    "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+    "source_experience_fingerprints": [
+      "8747259b42c792809e6e33c7a77dc7e5143e1e5b28cc85d8f9c88e73adf51ac5",
+      "c6f9d8bf6ef23bb57aa4e1a5278b16eb8077b6a529bf43f062ad12ee02d50dfa",
+      "ed53e6193140369c61fb0f90aeaa8927e4a5a8c2e8e44a8bd5bcc1fc64c79fa4"
+    ],
+    "storage_factor_mean": 0.041458646617,
+    "storage_factor_p95": 0.041458646616541354,
+    "storage_factor_peak": 0.041458646616541354,
+    "storage_samples": 3
+  },
+  {
+    "capability_id": "compress.strong",
+    "capability_version": "0.2.1",
+    "code_sha256": "d4fe22513c3e4b5ad2feaf6f1b8c533fdb39ec3d89e5885eb629e0ec6231e225",
+    "duration_ns_mean": 1759674.667,
+    "duration_ns_p95": 1854141,
+    "duration_ns_peak": 1854141,
+    "duration_samples": 3,
+    "experience_count": 3,
+    "fingerprint": "87d879c9de5dd0e1f01546410e42ebb323d92041d2203cb6f20f9da493d29006",
+    "meta_sha256": "3ecc02f592f377f7b3f1de27a3df1ffbac5540e5dc4769938d60697c23a9df83",
+    "quality_mean": 1.0,
+    "quality_min": 1.0,
+    "quality_samples": 3,
+    "schema": "gestaltwandler.observed_profile.v1",
+    "scope": {
+      "environment_class": "local.python.v1",
+      "schema": "gestaltwandler.experience_scope.v1",
+      "workload_class": "demo.text.sample.v1"
+    },
+    "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+    "source_experience_fingerprints": [
+      "13941cbeac89c2494e616648a66f92d309bb2da2d42ad428563dcefed51acbd6",
+      "2ae4fd8616779d20ff2b4adc471d0b9aa1b459e991e0ff104c908b930ba032fb",
+      "b57d54b70ce084396276b2b2ba1e8badad331f6de1f275af71e4f5a76f9c78e5"
+    ],
+    "storage_factor_mean": 0.025368421053,
+    "storage_factor_p95": 0.02536842105263158,
+    "storage_factor_peak": 0.02536842105263158,
+    "storage_samples": 3
+  },
+  {
+    "capability_id": "data.source",
+    "capability_version": "0.2.1",
+    "code_sha256": "0c105812b0683f41a3f2880e20c8a82abe81b3cf19b155b47d417454a6e64744",
+    "duration_ns_mean": 86085.833,
+    "duration_ns_p95": 361643,
+    "duration_ns_peak": 361643,
+    "duration_samples": 6,
+    "experience_count": 6,
+    "fingerprint": "4fd03861720cc8e4e8ada57cd90d1efaf2833a8931df16f8a5459546b9fc8b67",
+    "meta_sha256": "592ff714170a2b792b51f169073a0279a892860dd6c776c25dd93967d32b16e6",
+    "quality_mean": null,
+    "quality_min": null,
+    "quality_samples": 0,
+    "schema": "gestaltwandler.observed_profile.v1",
+    "scope": {
+      "environment_class": "local.python.v1",
+      "schema": "gestaltwandler.experience_scope.v1",
+      "workload_class": "demo.text.sample.v1"
+    },
+    "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+    "source_experience_fingerprints": [
+      "13941cbeac89c2494e616648a66f92d309bb2da2d42ad428563dcefed51acbd6",
+      "2ae4fd8616779d20ff2b4adc471d0b9aa1b459e991e0ff104c908b930ba032fb",
+      "8747259b42c792809e6e33c7a77dc7e5143e1e5b28cc85d8f9c88e73adf51ac5",
+      "b57d54b70ce084396276b2b2ba1e8badad331f6de1f275af71e4f5a76f9c78e5",
+      "c6f9d8bf6ef23bb57aa4e1a5278b16eb8077b6a529bf43f062ad12ee02d50dfa",
+      "ed53e6193140369c61fb0f90aeaa8927e4a5a8c2e8e44a8bd5bcc1fc64c79fa4"
+    ],
+    "storage_factor_mean": null,
+    "storage_factor_p95": null,
+    "storage_factor_peak": null,
+    "storage_samples": 0
+  },
+  {
+    "capability_id": "store.data",
+    "capability_version": "0.2.1",
+    "code_sha256": "dda1a42123517f35fb002fefc6879007c92a8f7641553c72809529248824ee52",
+    "duration_ns_mean": 64061.5,
+    "duration_ns_p95": 82999,
+    "duration_ns_peak": 82999,
+    "duration_samples": 6,
+    "experience_count": 6,
+    "fingerprint": "32fbdb1dce3914aa55c1a0c977f22f92d6ee58311e82eccee36025eeb7cebe4e",
+    "meta_sha256": "9e99e9cd472bad66da7a74fba54f94cd1e28f0fbe01f2108b0974139de0580f5",
+    "quality_mean": null,
+    "quality_min": null,
+    "quality_samples": 0,
+    "schema": "gestaltwandler.observed_profile.v1",
+    "scope": {
+      "environment_class": "local.python.v1",
+      "schema": "gestaltwandler.experience_scope.v1",
+      "workload_class": "demo.text.sample.v1"
+    },
+    "scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+    "source_experience_fingerprints": [
+      "13941cbeac89c2494e616648a66f92d309bb2da2d42ad428563dcefed51acbd6",
+      "2ae4fd8616779d20ff2b4adc471d0b9aa1b459e991e0ff104c908b930ba032fb",
+      "8747259b42c792809e6e33c7a77dc7e5143e1e5b28cc85d8f9c88e73adf51ac5",
+      "b57d54b70ce084396276b2b2ba1e8badad331f6de1f275af71e4f5a76f9c78e5",
+      "c6f9d8bf6ef23bb57aa4e1a5278b16eb8077b6a529bf43f062ad12ee02d50dfa",
+      "ed53e6193140369c61fb0f90aeaa8927e4a5a8c2e8e44a8bd5bcc1fc64c79fa4"
+    ],
+    "storage_factor_mean": null,
+    "storage_factor_p95": null,
+    "storage_factor_peak": null,
+    "storage_samples": 0
+  }
+]

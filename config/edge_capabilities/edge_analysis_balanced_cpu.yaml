@@ -1,0 +1,19 @@
+capability:
+  id: edge.analysis.balanced_cpu
+  version: 0.14.1
+  kind: transform
+  purpose: Balanced CPU edge analysis candidate for mid-range deployments
+  provides: [edge_analysis]
+  requires: [edge_payload]
+  input_ports:
+    - {name: payload, type: edge.payload.bytes.v1, runtime: bytes}
+  output_ports:
+    - {name: analysis, type: edge.analysis.result.v1, runtime: mapping}
+  implementation: gestaltwandler.edge_implementations:edge_analysis_balanced_cpu
+  code_sha256: fafc8c46eddc47676b074b9efc76caa67390ab2c5486447fe65b7d10ef56d648
+  resources: {cpu_cost: 0.45, storage_factor: 0.12}
+  owner: edge-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-014
+  current_work: GW-014 Edge Demonstrator
+  invariants: [typed_edge_analysis, payload_identity_preserved]

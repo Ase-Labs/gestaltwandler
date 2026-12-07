@@ -1,0 +1,53 @@
+{
+  "authority_boundaries": {
+    "capability_ram_ownership_claimed": false,
+    "descendant_process_cleanup_claimed": false,
+    "durable_checkpoint_claimed": false,
+    "hard_budget_authority_changed": false,
+    "qualification_authority_changed": false,
+    "safety_changed": false,
+    "security_sandbox_claimed": false
+  },
+  "distinct_reference_fingerprints": 5,
+  "distinct_worker_nonces": 10,
+  "execution_body_eviction_verified": true,
+  "fingerprint": "64bd13289ca95a30b945e7baa26183ca60f4153c64a9c48cb0b6e7b76dc50b45",
+  "hardware_identity": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "integration_evidence_fingerprint": "8b83a8c2e3bbec60511d4188b7fba63d05104da5434bc02575eae2568d36403b",
+  "memory_reclaimed_bytes": null,
+  "old_worker_absence_verified_all_runs": true,
+  "physical_eviction_claim": "worker_process_terminated_and_absent_v1",
+  "physical_memory_reclamation_verified": false,
+  "reload_wall_time_ns": {
+    "max": 921892200,
+    "min": 867372800,
+    "p50": 912248800,
+    "p95_nearest_rank": 921892200
+  },
+  "schema": "gestaltwandler.gw023_windows_physical_eviction_freeze.v1",
+  "source_tests_passed": 358,
+  "state_continuation_verified_all_runs": true,
+  "state_restore_verified_all_runs": true,
+  "status": "FROZEN",
+  "structural_fingerprint": "e24f818967647fcc59c19b3d056d1c3f33136cf0f3b4d7e5b95b57ab6a7e83ef",
+  "validated_runs": 5,
+  "validation_fingerprint": "a933909747293cff5ff2ce016e5697e011e6b08169ca4f3c2a82a3e7fc1abc4b",
+  "version": "0.23.2",
+  "wheel_reproduction_fingerprint": "e70f373f9ccf7f5d9bdf3f85ed189178b78f440e5f5c29c777a655a9bc83ff96",
+  "wheel_tests_passed": 358,
+  "working_set_observation": {
+    "new_worker_after_reload_bytes": {
+      "max": 30961664,
+      "min": 30670848,
+      "p50": 30879744,
+      "p95_nearest_rank": 30961664
+    },
+    "old_worker_before_eviction_bytes": {
+      "max": 32493568,
+      "min": 31567872,
+      "p50": 31744000,
+      "p95_nearest_rank": 32493568
+    },
+    "semantics": "observational_process_working_set_only_not_reclaimed_bytes"
+  }
+}

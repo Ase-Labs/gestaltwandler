@@ -1,0 +1,17 @@
+{
+  "authority": "hardware_observational_non_authoritative",
+  "frozen_gw016_decision_fingerprint": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "frozen_parent_tests": 253,
+  "gw019_tests": 13,
+  "installed_wheel_tests": 266,
+  "linux_reference_measurement_profile_fingerprint": "5bd546b5e7224cb5e170695427cbf1c5a9140a09998dc3d4b1389f9ff887776d",
+  "parent": "GW-018 Chef-Planer v0.18.1",
+  "powershell_gate_sha256": "dd5a3cf02a4d9ea17f8acf74a1f6a5d118b64e37df8e408f39190e42837567f0",
+  "real_windows_gpu_evidence_collected": false,
+  "required_return_artifact": "GW019_WINDOWS_GPU_EVIDENCE_RETURN.zip",
+  "schema": "gestaltwandler.gw019_harness_validation.v1",
+  "source_tests": 266,
+  "status": "AWAITING_WINDOWS_GPU_HARDWARE_GATE",
+  "wheel_sha256": "daccc62490739f8b12b172eea25deba7c69b0d519b5d893ee12c15e62041ba06",
+  "windows_gpu_contract_profile_fingerprint": "1fd3c8ecbba866c67810bf688fddf1e02ef9cb072642363c077a1446010ec55e"
+}

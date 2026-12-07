@@ -1,0 +1,14 @@
+{
+  "decision_identical": true,
+  "experience_scope_sha256": "8afea35955c05e9e1bd36681ce853810f03e50c7f706eb653dceb1247d62623b",
+  "full_evidence_identical": false,
+  "note": "Full calibration evidence fingerprints may differ because measured runtime durations are real run-specific evidence; duration is excluded from the current decision fingerprint.",
+  "schema": "gestaltwandler.gw010_wheel_reproduction.v2",
+  "selection_identical": true,
+  "source_calibration_fingerprint": "86342fb5694ba44c40d019583644c6a2e71cc05f9d4fcdeda7210ad0007dba76",
+  "source_decision_fingerprint": "244e6c86dd93cf1d0381da94abfedc1f6d1268c891f20e7d053cb59e78cf0683",
+  "source_selected": "compress.fast",
+  "wheel_calibration_fingerprint": "8e3270a6569a35cfccf0e93e7895ec607767d03391b52b8108aa516f5d964379",
+  "wheel_decision_fingerprint": "244e6c86dd93cf1d0381da94abfedc1f6d1268c891f20e7d053cb59e78cf0683",
+  "wheel_selected": "compress.fast"
+}

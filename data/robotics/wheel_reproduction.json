@@ -1,0 +1,18 @@
+{
+  "compact_bytes_identical": true,
+  "compact_fingerprint_identical": true,
+  "decision_identical": true,
+  "experience_fingerprints_identical": false,
+  "fallback_sequence_identical": true,
+  "motor_receipts_identical": true,
+  "navigation_sequence_identical": true,
+  "note": "Experience fingerprints may differ because duration_ns is real run-specific evidence; duration is excluded from the GW-013 decision fingerprint.",
+  "replan_sequence_identical": true,
+  "schema": "gestaltwandler.gw013_wheel_reproduction.v1",
+  "source_compact_dna_fingerprint": "8d2ce938a65c4c7c74d8c1bdebe34a4e89a919e393505d10ee6d5264015d5f08",
+  "source_compact_file_sha256": "9232b85a4676e9596949b6a944015a1db145e226fc710d9be2afcf4e7ea459a6",
+  "source_decision_fingerprint": "2ce1338c935116a0a97fb3802f4bcac29ae79a3003afe240f15e61832abbb422",
+  "wheel_compact_dna_fingerprint": "8d2ce938a65c4c7c74d8c1bdebe34a4e89a919e393505d10ee6d5264015d5f08",
+  "wheel_compact_file_sha256": "9232b85a4676e9596949b6a944015a1db145e226fc710d9be2afcf4e7ea459a6",
+  "wheel_decision_fingerprint": "2ce1338c935116a0a97fb3802f4bcac29ae79a3003afe240f15e61832abbb422"
+}

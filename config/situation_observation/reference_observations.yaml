@@ -1,0 +1,163 @@
+schema: gestaltwandler.gw027_observation_mission.v1
+mission_id: situation_profile_resolution.reference.v1
+cycles:
+- cycle: 1
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: true
+      hardware_health: nominal
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 8.0
+      energy_available_j: 50.0
+      ram_available_mb: 16384.0
+      storage_available_mb: 4096.0
+- cycle: 2
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: gpu_unavailable
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 4.0
+      energy_available_j: 20.0
+      ram_available_mb: 8192.0
+      storage_available_mb: 2048.0
+- cycle: 3
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0
+- cycle: 4
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: true
+      hardware_health: nominal
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 8.0
+      energy_available_j: 50.0
+      ram_available_mb: 16384.0
+      storage_available_mb: 4096.0
+- cycle: 5
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: gpu_unavailable
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 4.0
+      energy_available_j: 20.0
+      ram_available_mb: 8192.0
+      storage_available_mb: 2048.0
+- cycle: 6
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0
+- cycle: 7
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0
+- cycle: 8
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: true
+      hardware_health: nominal
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 8.0
+      energy_available_j: 50.0
+      ram_available_mb: 16384.0
+      storage_available_mb: 4096.0
+- cycle: 9
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: gpu_unavailable
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 4.0
+      energy_available_j: 20.0
+      ram_available_mb: 8192.0
+      storage_available_mb: 2048.0
+- cycle: 10
+  observations:
+  - observer_id: gw027.connectivity.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - observer_id: gw027.platform.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - observer_id: gw027.resources.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0

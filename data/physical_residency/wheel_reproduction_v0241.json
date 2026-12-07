@@ -1,0 +1,65 @@
+{
+  "execution_state_sequence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    null,
+    null,
+    null,
+    6,
+    7
+  ],
+  "execution_state_sequence_identical": true,
+  "final_canonical_state_identical": true,
+  "fingerprint": "844209ae628fd3671039d732337afb4aecee06d5f14826a2e5007766bf89c581",
+  "full_runtime_identity_expected_to_differ": true,
+  "installed_wheel_package_version": "0.24.1",
+  "main_process_target_module_unloaded_source": true,
+  "main_process_target_module_unloaded_wheel": true,
+  "physical_eviction_sequence_identical": true,
+  "reactivation_freshness": [
+    {
+      "canonical_bytes_processed": 665000,
+      "canonical_cycles_completed": 5,
+      "capability_id": "mission.analysis.low_power.full",
+      "checkpoint_bytes_processed": 532000,
+      "checkpoint_cycles_completed": 4,
+      "cycle": 9,
+      "relation": "canonical_newer"
+    }
+  ],
+  "reactivation_freshness_identical": true,
+  "run_specific_fields": [
+    "worker_pid",
+    "worker_nonce",
+    "run_specific_physical_eviction_receipt_fingerprint",
+    "run_specific_reload_receipt_fingerprint"
+  ],
+  "schema": "gestaltwandler.gw024_wheel_reproduction.v2",
+  "selection_sequence": [
+    "mission.analysis.low_power.full",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.balanced_cpu",
+    null,
+    null,
+    null,
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full"
+  ],
+  "selection_sequence_identical": true,
+  "source_package_version": "0.24.1",
+  "source_reference_fingerprint": "1587853477a8b325e3553568be8ffeb5538a95e39970e1fd400bcc9913b29d99",
+  "source_reference_sha256": "0e00a44d0336a1811f669136ff5ce030bc2722999217fb5d4952818e976ebcd9",
+  "structural_fingerprint": "0ff1f44e3ff73e4a406e141b73142a6e7e7819a9b5eedb514745d9dea30522fe",
+  "structural_identical": true,
+  "underlying_compact_materialized_ids_source": [],
+  "underlying_compact_materialized_ids_wheel": [],
+  "version": "0.24.1",
+  "wheel_reference_fingerprint": "4839d4c55fb2c9c94fe438e6339ed8e18cd3dde3c43026610f1b59c81931658d",
+  "wheel_reference_sha256": "95cd8b3cc1a4c1c3dbd84214c92b7e6d0b6c159a81810d1bf140e5735663e8a1",
+  "wheel_sha256": "c0a273fc8202f064221721e0f003faade6c0c97ceded336af4a4c9b95f12c3fc"
+}

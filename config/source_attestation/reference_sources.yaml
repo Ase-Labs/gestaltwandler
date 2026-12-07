@@ -1,0 +1,163 @@
+schema: gestaltwandler.gw028_source_attestation_mission.v1
+mission_id: situation_profile_resolution.reference.v1
+cycles:
+- cycle: 1
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: true
+      hardware_health: nominal
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 8.0
+      energy_available_j: 50.0
+      ram_available_mb: 16384.0
+      storage_available_mb: 4096.0
+- cycle: 2
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: gpu_unavailable
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 4.0
+      energy_available_j: 20.0
+      ram_available_mb: 8192.0
+      storage_available_mb: 2048.0
+- cycle: 3
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0
+- cycle: 4
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: true
+      hardware_health: nominal
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 8.0
+      energy_available_j: 50.0
+      ram_available_mb: 16384.0
+      storage_available_mb: 4096.0
+- cycle: 5
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: gpu_unavailable
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 4.0
+      energy_available_j: 20.0
+      ram_available_mb: 8192.0
+      storage_available_mb: 2048.0
+- cycle: 6
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0
+- cycle: 7
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0
+- cycle: 8
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: true
+      hardware_health: nominal
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 8.0
+      energy_available_j: 50.0
+      ram_available_mb: 16384.0
+      storage_available_mb: 4096.0
+- cycle: 9
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: gpu_unavailable
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 4.0
+      energy_available_j: 20.0
+      ram_available_mb: 8192.0
+      storage_available_mb: 2048.0
+- cycle: 10
+  sources:
+  - adapter_id: gw028.connectivity_policy.reference.v1
+    values:
+      network_available: true
+      offline_required: false
+  - adapter_id: gw028.platform_availability.reference.v1
+    values:
+      gpu_available: false
+      hardware_health: resource_constrained
+  - adapter_id: gw028.resource_budget.reference.v1
+    values:
+      cpu_available_units: 1.5
+      energy_available_j: 4.0
+      ram_available_mb: 2048.0
+      storage_available_mb: 512.0

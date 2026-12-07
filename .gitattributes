@@ -1,0 +1,4 @@
+# Manifests, generated capability code, .gwdna registries and evidence files are
+# bound to exact SHA-256 values. Store and check out every file byte-for-byte,
+# without line-ending conversion (e.g. core.autocrlf on Windows).
+* -text

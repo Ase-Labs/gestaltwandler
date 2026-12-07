@@ -1,0 +1,143 @@
+{
+  "authority_boundaries": {
+    "forecast_authority": "ranking_hint",
+    "memory_reclaimed_bytes": null,
+    "physical_eviction_definition": "worker_process_terminated_and_absent_v1",
+    "physical_memory_reclamation_verified": false,
+    "planning_authority": "ranking_only",
+    "planning_bridge_may_change_hard_feasibility": false,
+    "profile_ids_alone_are_authoritative": false,
+    "profile_scope_extension": "explicit_exact_profile_binding_v1",
+    "qualification_authority_changed": false,
+    "safety_changed": false,
+    "situation_profile_changes_hard_feasible_cohort": true
+  },
+  "authorized_profiles": [
+    {
+      "profile_id": "mission.nominal_gpu",
+      "profile_sha256": "2101cdcfa947802888f41db581082d7b95fae345fa6f307b11f95c405eea7608"
+    },
+    {
+      "profile_id": "mission.gpu_lost",
+      "profile_sha256": "d971103b3fb69ee60391fe15de3ff15787889ad6855e06341ca6a3a70388fd47"
+    },
+    {
+      "profile_id": "mission.low_energy",
+      "profile_sha256": "263b2db594d634dda48a51132c9f732d98f74f363940e6ca9c0c9227e7a367a2"
+    }
+  ],
+  "expanded_application_scope_fingerprint": "fd9aca0fe28703aee73fc00b93bb1db0c67370b5174a5a7354bdfda20bde3a6a",
+  "expanded_physical_eviction_policy_fingerprint": "c2d6e9002d479e54a4360738daf2e501d686061ec222a529438ecba65152511a",
+  "expanded_planning_contract_fingerprint": "d062b554a617be43c9f296d3c082520ba684804c01dbc2a099cb9827157ddd04",
+  "expanded_residency_policy_fingerprint": "778560b72a88d2bbebd9d4be05ac1adef07532eeb45eec9b758f527c3130f664",
+  "final_bytes_processed": 1064000,
+  "final_cycles_completed": 8,
+  "fingerprint": "55947d71a3e73a231bebe16ca2b199c694df835e560bdd2d953b9b198ba5a89f",
+  "hard_feasible_cohorts": [
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.rich_gpu"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.rich_gpu"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.rich_gpu"
+    ],
+    [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full"
+    ],
+    [
+      "mission.analysis.low_power.full"
+    ]
+  ],
+  "main_process_target_module_loaded_after": false,
+  "mission_plan_fingerprint": "7736293887f9f13a18b49888eaa85d2aa61d8d8dcd20ea3befe41dcd9d541189",
+  "parent": "GW-024 Chef-Planer v0.24.1",
+  "parent_gw024_policy_fingerprint": "73576a7b6036b1b0b8648cfb9a060c3db8dbb9eba6ab49bfc914055b68ef2f0a",
+  "physical_eviction_sequence": [
+    [
+      4,
+      [
+        "mission.analysis.rich_gpu"
+      ]
+    ],
+    [
+      5,
+      [
+        "mission.analysis.balanced_cpu"
+      ]
+    ]
+  ],
+  "policy_fingerprint": "5a925ed4a610695e39c766c43918358a21bcc0e1e4efa183cc26ecb14ebdbf56",
+  "profile_sequence": [
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy"
+  ],
+  "reactivation_freshness": [
+    {
+      "canonical_cycles_completed": 5,
+      "capability_id": "mission.analysis.rich_gpu",
+      "checkpoint_cycles_completed": 3,
+      "relation": "canonical_newer"
+    },
+    {
+      "canonical_cycles_completed": 6,
+      "capability_id": "mission.analysis.balanced_cpu",
+      "checkpoint_cycles_completed": 3,
+      "relation": "canonical_newer"
+    }
+  ],
+  "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "schema": "gestaltwandler.gw025_integration_evidence.v2",
+  "selection_sequence": [
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full",
+    null,
+    null,
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full"
+  ],
+  "source_reference_fingerprint": "7af0808e4bb9d3657fc344569f7cac09a5d639486cb5388474574370c412fe29",
+  "source_structural_fingerprint": "4bc707879456659c61f33e475f6a77d1862512cffc8e25e62b0358dcfc08adcb",
+  "source_tests": "399/399 passed",
+  "status": "FROZEN",
+  "underlying_compact_materialized_ids": [],
+  "version": "0.25.1",
+  "wheel_tests": "399/399 passed"
+}

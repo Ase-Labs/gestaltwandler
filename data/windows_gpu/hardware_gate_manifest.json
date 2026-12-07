@@ -1,0 +1,22 @@
+{
+  "schema": "gestaltwandler.gw019_hardware_gate_manifest.v1",
+  "mission": "GW-019",
+  "status": "AWAITING_WINDOWS_GPU_HARDWARE_GATE",
+  "required_real_platform": "Windows",
+  "required_gpu_vendor": "NVIDIA",
+  "minimum_gpu_count": 2,
+  "runs": 5,
+  "process_metrics": [
+    "process_working_set_sampled_win32_v1",
+    "time.process_time_ns",
+    "time.perf_counter_ns"
+  ],
+  "gpu_metrics": [
+    "nvidia_smi_gpu_inventory_v1",
+    "nvidia_smi_device_memory_sampled_v1",
+    "nvidia_smi_compute_apps_used_memory_when_available_v1"
+  ],
+  "authority": "hardware_observational_non_authoritative",
+  "real_hardware_claims_complete": false,
+  "required_return_artifact": "GW019_WINDOWS_GPU_EVIDENCE_RETURN.zip"
+}

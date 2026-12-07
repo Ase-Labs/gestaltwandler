@@ -1,0 +1,21 @@
+{
+  "chefplaner_freeze_tests": 4,
+  "fingerprint": "669a506cb184384ae635f0159373b49fd8c0bc917f817098aa6e1538afe6b104",
+  "inherited_gw027_tests": 454,
+  "installed_wheel": "482/482 passed",
+  "installed_wheel_import_file": "/mnt/data/gw028_wheel_site/gestaltwandler/__init__.py",
+  "new_negative_proofs": [
+    "Policy public key plus shipped test private key substitution cannot replace configured trust root",
+    "Policy and Authority Context both bind the SourceTrustAnchorRegistry fingerprint",
+    "attestations and validated receipts explicitly bind the trust-anchor registry fingerprint",
+    "nonce semantics are unique per issuance while validated receipts remain intentionally replayable",
+    "existing unauthorized adapter, source-value drift, wrong-key, nonce substitution, issuance-ledger, cross-cycle and historical-audit proofs remain green"
+  ],
+  "original_gw028_tests": 24,
+  "schema": "gestaltwandler.gw028_test_gate.v1",
+  "source": "482/482 passed",
+  "test_files_run_disjointly_in_fresh_pytest_processes": true,
+  "total_tests": 482,
+  "version": "0.28.1",
+  "wheel_sha256": "777da0bf12e1346d585a67770e915098c01875d81a3c5ac879ce68d9eb00ad2e"
+}

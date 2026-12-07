@@ -1,0 +1,19 @@
+GESTALTWANDLER GW-013 – ROBOTICS DEMONSTRATOR
+
+Terrain preflight: no_provider -> Genesis -> SATISFIED
+Compact DNA: 10 capabilities
+Materialized before metadata search: 0
+Materialized after metadata search: 0
+Cycle 1: normal -> robot.navigation.full -> drive 1.00 m/s via lidar
+Cycle 2: lidar_failure -> robot.navigation.full -> drive 1.00 m/s via stereo | fallback=hardware_loss
+Cycle 3: low_battery -> robot.navigation.low_power.full -> drive 0.55 m/s via stereo | fallback=hardware_loss, situation_morph, state_migrated
+Cycle 4: low_light -> robot.navigation.low_power.full -> drive 0.32 m/s via stereo | fallback=hardware_loss
+Cycle 5: communication_failure -> robot.navigation.low_power.full -> drive 0.32 m/s via stereo | fallback=hardware_loss
+Cycle 6: cpu_pressure_degraded -> robot.navigation.low_power.degraded -> drive 0.38 m/s via stereo | fallback=hardware_loss, state_migrated, degrade=degraded
+Cycle 7: cpu_pressure_fallback_tier -> robot.navigation.low_power.fallback -> drive 0.26 m/s via stereo | fallback=hardware_loss, state_migrated, degrade=fallback
+Cycle 8: cpu_pressure_minimal -> robot.navigation.low_power.minimal -> crawl 0.12 m/s via stereo | fallback=hardware_loss, state_migrated, degrade=minimal
+Cycle 9: cpu_pressure_safe_state -> robot.navigation.safe_state -> stop 0.00 m/s via stereo | fallback=hardware_loss, state_migrated, degrade=safe_state
+Experience records: 9
+Final materialized: 10 / 10
+Decision fingerprint: 2ce1338c935116a0a97fb3802f4bcac29ae79a3003afe240f15e61832abbb422
+Written: data/robotics/wheel_robotics_runtime.json

@@ -1,0 +1,61 @@
+{
+  "all_working_set_fields_present": true,
+  "authority": {
+    "class": "hardware_observational_non_authoritative",
+    "may_claim_gpu_kernel_execution": false,
+    "may_claim_per_capability_vram": false,
+    "may_override_capability_meta": false,
+    "may_replace_cpu_units": false,
+    "may_replace_energy_j": false,
+    "may_replace_ram_peak_mb": false,
+    "may_satisfy_hard_constraints": false
+  },
+  "base_decision_fingerprint": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "distinct_runs": 5,
+  "evidence_fingerprint": "367d6cac02b5d23c41f7add82e0ab9f39c23ad8b4fcb18dd3475251659c629a6",
+  "gpu_count": 2,
+  "gpu_profiles": [
+    {
+      "device_used_vram_mib": {
+        "count": 17,
+        "maximum": 1024,
+        "minimum": 912,
+        "p50": 950,
+        "p95": 1024
+      },
+      "gpu_index": 0,
+      "name": "Quadro RTX 6000",
+      "process_attribution_available": false,
+      "process_used_vram_mib": null,
+      "total_vram_mib": 24576,
+      "uuid": "GPU-f34f4099-c1ea-5b4f-fa99-cef47ea852c1"
+    },
+    {
+      "device_used_vram_mib": {
+        "count": 17,
+        "maximum": 0,
+        "minimum": 0,
+        "p50": 0,
+        "p95": 0
+      },
+      "gpu_index": 1,
+      "name": "Quadro RTX 6000",
+      "process_attribution_available": false,
+      "process_used_vram_mib": null,
+      "total_vram_mib": 24576,
+      "uuid": "GPU-cc58fd10-fb00-fe5f-044c-e51d278a9933"
+    }
+  ],
+  "hardware_identity_sha256": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "measurement_profile_sha256": "1fd3c8ecbba866c67810bf688fddf1e02ef9cb072642363c077a1446010ec55e",
+  "original_return_zip_sha256": "b87a7d85a53a0af9bff3f62daf980bab0080fd01b99ce1a0cb9b7f7b50bdffd6",
+  "returned_evidence_file_sha256": "e66f02f02ff5df8b65bc8ca5d3a745c3d6707b06f1309e1480e678351b80222a",
+  "returned_validation_file_sha256": "b94bbe4d64ca58967786976f4f5d339fe1880021aa9f1908ab7437e371fe70da",
+  "schema": "gestaltwandler.gw019_freeze_evidence.v1",
+  "scope_sha256": "16e06445ce6e2b188cafb7c2c9f67ae2108b99b691a7a504114c12b82de46154",
+  "status": "CHEF_PLANER_FROZEN",
+  "structural_fingerprint": "02c4b47f12a5eb4e0dec986d31a1cdf2b8aad820dbc366ca59aa0316d1a8dba0",
+  "version": "0.19.2",
+  "wheel_sha256": "3632b8f63517c0ad3f3583e83fb4d983de343128f5f70b7bab9fa5fa28f70886",
+  "whole_process_working_set_peak_bytes": 48574464
+}

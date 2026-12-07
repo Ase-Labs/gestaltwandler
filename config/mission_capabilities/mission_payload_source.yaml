@@ -1,0 +1,27 @@
+capability:
+  id: mission.payload.source
+  version: 0.15.0
+  kind: source
+  purpose: Provide the identical mission payload on every GW-015 cycle
+  provides:
+  - edge_payload
+  requires: []
+  input_ports: []
+  output_ports:
+  - name: payload
+    type: edge.payload.bytes.v1
+    runtime: bytes
+  context_inputs:
+  - name: input_bytes
+    runtime: bytes
+  implementation: gestaltwandler.mission_implementations:mission_payload_source
+  code_sha256: 2915393aa2bf56b0b64ba7f0101f316629f19112220708077e9df7129df30151
+  resources:
+    cpu_cost: 0.02
+    storage_factor: 1.0
+  owner: mission-adaptive-runtime
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-015
+  current_work: GW-015 Mission Adaptive Runtime
+  invariants:
+  - identical_input_payload

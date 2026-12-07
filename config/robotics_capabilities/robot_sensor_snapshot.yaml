@@ -1,0 +1,25 @@
+capability:
+  id: robot.sensor.snapshot
+  version: 0.13.0
+  kind: source
+  purpose: Produce one validated closed-world robot sensor snapshot for the GW-013 simulation
+  provides: [robot_sensor_snapshot]
+  requires: []
+  input_ports: []
+  output_ports:
+    - {name: snapshot, type: robot.sensor.snapshot.v1, runtime: mapping}
+  context_inputs:
+    - {name: battery_percent, runtime: number}
+    - {name: lidar_available, runtime: boolean}
+    - {name: low_light, runtime: boolean}
+    - {name: communication_available, runtime: boolean}
+    - {name: target_distance_m, runtime: number}
+    - {name: obstacle_distance_m, runtime: number}
+  implementation: gestaltwandler.robotics_implementations:robot_sensor_snapshot
+  code_sha256: 4917be51d2eb0e4b687b8548585fe8d23dcc65c896f517ec0662907873d0a742
+  resources: {cpu_cost: 0.05, storage_factor: 1.0}
+  owner: robotics-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-013
+  current_work: GW-013 Robotics Demonstrator
+  invariants: [typed_sensor_snapshot]

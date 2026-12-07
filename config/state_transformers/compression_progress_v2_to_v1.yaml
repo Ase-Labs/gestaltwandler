@@ -1,0 +1,30 @@
+capability:
+  id: state.compression_progress.v2_to_v1
+  version: 0.5.0
+  kind: state_transformer
+  purpose: Transform canonical compression progress state from v2 to v1
+  provides:
+  - canonical_state.compression.progress.v1
+  requires:
+  - canonical_state.compression.progress.v2
+  input_ports:
+  - name: state
+    type: compression.progress.v2
+    runtime: mapping
+  output_ports:
+  - name: state
+    type: compression.progress.v1
+    runtime: mapping
+  context_inputs: []
+  implementation: gestaltwandler.state_transformers:compression_progress_v2_to_v1
+  resources:
+    cpu_cost: 0.01
+    storage_factor: 1.0
+  invariants:
+  - preserve_cycles_completed
+  - preserve_total_input_bytes
+  code_sha256: 5596c5f1b83184e9d1f36e59b1bc511ef8e4a5ad194034e599e1eead15093583
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-005
+  current_work: GW-005 State Migration

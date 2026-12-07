@@ -1,0 +1,32 @@
+capability:
+  id: store.data
+  version: 0.2.1
+  kind: sink
+  purpose: Persist compressed data
+  provides:
+  - data_stored
+  requires:
+  - compressed_data
+  input_ports:
+  - name: data
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  output_ports:
+  - name: receipt
+    type: storage.receipt.v1
+    runtime: mapping
+  context_inputs:
+  - name: output_file
+    runtime: text
+    required: true
+  implementation: gestaltwandler.implementations:store_data
+  resources:
+    cpu_cost: 0.05
+    storage_factor: 1.0
+  invariants:
+  - persist_payload
+  code_sha256: dda1a42123517f35fb002fefc6879007c92a8f7641553c72809529248824ee52
+  owner: gestaltwandler-core
+  status: stable
+  architecture_reference: MASTER_PROJECT.md#GW-002
+  current_work: GW-002 Typed Capability Composition freeze patch

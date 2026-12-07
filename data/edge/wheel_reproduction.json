@@ -1,0 +1,22 @@
+{
+  "compact_dna_fingerprint_identical": true,
+  "decision_identical": true,
+  "gwdna_bytes_identical": true,
+  "high_receipt_identical": true,
+  "high_selection_identical": true,
+  "low_receipt_identical": true,
+  "low_selection_identical": true,
+  "schema": "gestaltwandler.gw014_wheel_reproduction.v2",
+  "source_compact_dna_fingerprint": "501d1e696c5ffbd0cf6a4b8e106d4944b30b7f4a265b7a56586c1ec927c01a53",
+  "source_decision_fingerprint": "4d9fa1a9d04490009d68b7aeb3ea28e7ad73b91e12eac3a11425bdbe64eeb54b",
+  "source_gwdna_sha256": "e63bec6e70c6ec553f113f1da1ec0f02e8429e971867967b06a3d223912209ab",
+  "source_high_selected": "edge.analysis.rich_gpu",
+  "source_low_selected": "edge.analysis.minimal_cpu",
+  "source_tests": "192/192",
+  "wheel_compact_dna_fingerprint": "501d1e696c5ffbd0cf6a4b8e106d4944b30b7f4a265b7a56586c1ec927c01a53",
+  "wheel_decision_fingerprint": "4d9fa1a9d04490009d68b7aeb3ea28e7ad73b91e12eac3a11425bdbe64eeb54b",
+  "wheel_gwdna_sha256": "e63bec6e70c6ec553f113f1da1ec0f02e8429e971867967b06a3d223912209ab",
+  "wheel_high_selected": "edge.analysis.rich_gpu",
+  "wheel_low_selected": "edge.analysis.minimal_cpu",
+  "wheel_tests": "192/192"
+}

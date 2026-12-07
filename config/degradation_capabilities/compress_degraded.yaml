@@ -1,0 +1,42 @@
+capability:
+  id: compress.degraded
+  version: 0.6.1
+  kind: transform
+  purpose: Degraded lossless compression service tier
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs: []
+  degradation:
+    level: degraded
+    next_capability: compress.fallback_tier
+    when:
+    - resource_limit
+    - hardware_loss
+    - quality_below
+    - environment_change
+    - dependency_failure
+    resource_relief:
+    - cpu
+  implementation: gestaltwandler.degradation_implementations:compress_degraded
+  resources:
+    cpu_cost: 0.9
+    storage_factor: 0.35
+  invariants:
+  - lossless_compression
+  - typed_contract_preserved
+  - degradation_policy_bound_to_meta
+  code_sha256: 2257aff7be55aa5683a473bc94e6f9176e2002c5d31d1ff753bc3dd90b0374de
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-006
+  current_work: GW-006 Degradation Ladder

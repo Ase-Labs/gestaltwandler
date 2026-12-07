@@ -1,0 +1,17 @@
+{
+  "chefplaner_hardening_tests": "5/5 passed",
+  "execution_semantics": "process-sensitive test files executed in fresh pytest processes where required by inherited main-process/worker boundaries",
+  "fingerprint": "123a60841fadf535df74c08811b5e260b54e25925dee8ee66316cab2b3db20d1",
+  "freeze_reference_replay_tests": "1/1 passed",
+  "original_gw029_tests": "20/20 passed",
+  "parent_frozen_lineage": "482/482 GW-028 Chef-Planer v0.28.1 tests",
+  "schema": "gestaltwandler.gw029_test_gate.v2",
+  "source_structural_fingerprint": "73ac95bf56c7f0344c0f26236dcb317a90bd101439649c1011c7990ffc6823ce",
+  "source_total": "508/508 passed",
+  "structural_equal": true,
+  "version": "0.29.1",
+  "wheel_import": "/mnt/data/gw029_final_wheel_site/gestaltwandler/__init__.py",
+  "wheel_sha256": "f41567c39e203a03768da49b8e2de80c8e65ff38e3f58921b4ae5128134f2518",
+  "wheel_structural_fingerprint": "73ac95bf56c7f0344c0f26236dcb317a90bd101439649c1011c7990ffc6823ce",
+  "wheel_total": "508/508 passed"
+}

@@ -1,0 +1,66 @@
+{
+  "base_compact_fingerprint": "055c4dc634d9b4a024765bd03130be6b8d7dfc0c05dca4a4d350f1d69545731d",
+  "compact_source_registry_sha256": "22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78",
+  "lazy_loading_13_capability_registry": {
+    "after_meta_lookup": 0,
+    "after_provider_execution": 1,
+    "after_provider_lookup": 0,
+    "before": 0,
+    "capability_count": 13,
+    "materialized_ids": [
+      "genesis.terrain_classification.5b19b2b1722e"
+    ],
+    "terrain_provider_ids": [
+      "genesis.terrain_classification.5b19b2b1722e"
+    ],
+    "terrain_result": {
+      "confidence": 0.99,
+      "label": "vegetation",
+      "mean_rgb": [
+        55.0,
+        175.0,
+        65.0
+      ]
+    }
+  },
+  "registry_identity_identical": true,
+  "runs": [
+    {
+      "compact_materialized_after_execution": 3,
+      "compact_materialized_after_resolution": 0,
+      "compact_materialized_ids_after_execution": [
+        "compress.fast",
+        "data.source",
+        "store.data"
+      ],
+      "compact_output_bytes": 5514,
+      "compact_selected": "compress.fast",
+      "lossless": true,
+      "output_bytes_identical": true,
+      "selection_identical": true,
+      "situation": "A",
+      "source_output_bytes": 5514,
+      "source_selected": "compress.fast"
+    },
+    {
+      "compact_materialized_after_execution": 3,
+      "compact_materialized_after_resolution": 0,
+      "compact_materialized_ids_after_execution": [
+        "compress.strong",
+        "data.source",
+        "store.data"
+      ],
+      "compact_output_bytes": 3374,
+      "compact_selected": "compress.strong",
+      "lossless": true,
+      "output_bytes_identical": true,
+      "selection_identical": true,
+      "situation": "B",
+      "source_output_bytes": 3374,
+      "source_selected": "compress.strong"
+    }
+  ],
+  "schema": "gestaltwandler.gw012_real_compact_runtime.v2",
+  "source_registry_sha256": "22ed04ae3478c533ad871c62cd67f4dd76c39d97112d2bde009b2b036a36ea78",
+  "yaml_required_after_compilation": false
+}

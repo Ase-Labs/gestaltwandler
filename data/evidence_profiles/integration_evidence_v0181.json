@@ -1,0 +1,19 @@
+{
+  "authorized_ranking_hints": 3,
+  "calibration_authority_decision_fingerprint": "f80ebb6c37bc893f7e86be899f86a9dbbb608877c5f0cbad3a491830a555ac66",
+  "calibration_contract_fingerprint": "ff3c9223387035d2f4be144f4ab29b0416aa15cabcc8e46226363c8d0187fdb7",
+  "distinct_evidence_runs": 5,
+  "evidence_inputs": 5,
+  "frozen_gw016_decision": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+  "measurement_profile_fingerprint": "5bd546b5e7224cb5e170695427cbf1c5a9140a09998dc3d4b1389f9ff887776d",
+  "parent": "GW-017 Chef-Planer v0.17.1",
+  "profile_structure_fingerprint": "15e1afb6b4be0b59318325edcbc180d13a817d8c4481460c7ba5c2d5e89f5303",
+  "prohibited_mappings": 3,
+  "runtime_profiles": 7,
+  "schema": "gestaltwandler.gw018_integration_evidence.v1",
+  "scope_sha256": "f76f6ec0f401f619ebdf4b299eeba45a179fe8dc243aec562e0ff35e4ef46463",
+  "source_tests": "253/253 passed",
+  "transition_profiles": 10,
+  "version": "0.18.1",
+  "wheel_tests": "253/253 passed"
+}

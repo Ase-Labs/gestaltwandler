@@ -1,0 +1,155 @@
+{
+  "authority_boundary_breakdown": {
+    "planning": 8,
+    "reclamation": 10,
+    "resolution": 10
+  },
+  "authority_context_fingerprint": "194e83793808371824a946e68673f83391bd6d1b96e4d39fe631548032a2b605",
+  "claims": {
+    "authority_issued_unique_per_attestation_cycle_nonce": true,
+    "configured_trust_root_is_independent_of_adapter_policy_key_substitution": true,
+    "configured_trust_root_is_production_root": false,
+    "configured_trust_root_registry_required": true,
+    "cross_cycle_current_use_replay_blocked": true,
+    "ed25519_signature_validation_performed": true,
+    "exact_source_path_binding": true,
+    "exact_source_to_gw027_observer_input_binding": true,
+    "hard_feasibility_authority_added": false,
+    "hardware_attestation_claimed": false,
+    "historical_audit_preserved": true,
+    "issuance_ledger_replay_required": true,
+    "production_key_protection_claimed": false,
+    "qualification_authority_changed": false,
+    "receipt_replay_after_nonce_issuance_allowed": true,
+    "reference_private_keys_are_test_fixtures": true,
+    "safety_authority_changed": false,
+    "underlying_os_hardware_source_authentication_claimed": false,
+    "wall_clock_freshness_claimed": false
+  },
+  "final_canonical_state": {
+    "committed_cycle": 10,
+    "fingerprint": "2bd92ce411f816da5e361353b0018c5f53a7eb1eb1fa5e2f2d0a18ff9e4b640c",
+    "schema": "gestaltwandler.gw024_canonical_mission_state.v1",
+    "source_capability": "mission.analysis.low_power.full",
+    "state_digest": "402c5f45b66634100906cc25cbd4feb5b9f3df86ae6c9dfa8220c2e055954414",
+    "state_payload": {
+      "bytes_processed": 1064000,
+      "cycles_completed": 8,
+      "last_mode": "low_power_full",
+      "last_quality": 0.86
+    },
+    "state_type": "edge.mission.analysis_state.v1"
+  },
+  "fingerprint": "5846db8d268eb47fe10dcbad3415e000611adbf65dbdf35edc63c23fad88c677",
+  "installed_wheel_import_file": "/mnt/data/gw028_wheel_site/gestaltwandler/__init__.py",
+  "installed_wheel_tests": "482/482 passed",
+  "parent": "GW-027 Chef-Planer v0.27.1",
+  "parent_gw027_boundary_revalidations": 28,
+  "parent_source_tests": "454/454 frozen",
+  "physical_eviction_cycles": [
+    {
+      "capabilities": [
+        "mission.analysis.rich_gpu"
+      ],
+      "cycle": 4
+    },
+    {
+      "capabilities": [
+        "mission.analysis.balanced_cpu"
+      ],
+      "cycle": 5
+    }
+  ],
+  "profile_sequence": [
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy",
+    "mission.low_energy",
+    "mission.nominal_gpu",
+    "mission.gpu_lost",
+    "mission.low_energy"
+  ],
+  "schema": "gestaltwandler.gw028_integration_evidence.v1",
+  "selection_sequence": [
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full",
+    null,
+    null,
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full"
+  ],
+  "source_adapter_attestations": 30,
+  "source_adapter_contracts": [
+    {
+      "adapter_id": "gw028.connectivity_policy.reference.v1",
+      "adapter_version": "1",
+      "attestation_kind": "ed25519_adapter_statement_v1",
+      "fields": [
+        "network_available",
+        "offline_required"
+      ],
+      "fingerprint": "21d7f8deba5248f836280af793517c6fb3dfc9664a251320da57a1925ac76392",
+      "measurement_path_id": "bound_reference_connectivity_policy_values_v1",
+      "observer_id": "gw027.connectivity.reference.v1",
+      "observer_version": "1",
+      "public_key_b64": "3sSoqCe3MHVSiy4qyeJeZ1TnbTJ+je2+V2NNlDLjokI=",
+      "public_key_sha256": "263accdfb0c84e57086cfde7cedb50007c2339a57bf65017f7ed5e1d51c9549b",
+      "source_class": "mission_connectivity_policy_controller_reference_v1",
+      "trust_anchor_id": "gw028.reference.gw028.connectivity_policy.reference.v1.ed25519.v1",
+      "underlying_os_hardware_source_attested": false
+    },
+    {
+      "adapter_id": "gw028.platform_availability.reference.v1",
+      "adapter_version": "1",
+      "attestation_kind": "ed25519_adapter_statement_v1",
+      "fields": [
+        "gpu_available",
+        "hardware_health"
+      ],
+      "fingerprint": "2a30c68bbdbb119d98928dc98d6e00ce18c38b1558b243b5414fb02dca5a21a4",
+      "measurement_path_id": "bound_reference_platform_availability_values_v1",
+      "observer_id": "gw027.platform.reference.v1",
+      "observer_version": "1",
+      "public_key_b64": "ime9DDZJUetZL/k10IL05fWSFbu8iYYGvfC1vrywFaQ=",
+      "public_key_sha256": "2ebc4a971da1a3ef291a6b058303c8cafb3b00a5e8694496d94a29f920215232",
+      "source_class": "mission_platform_availability_controller_reference_v1",
+      "trust_anchor_id": "gw028.reference.gw028.platform_availability.reference.v1.ed25519.v1",
+      "underlying_os_hardware_source_attested": false
+    },
+    {
+      "adapter_id": "gw028.resource_budget.reference.v1",
+      "adapter_version": "1",
+      "attestation_kind": "ed25519_adapter_statement_v1",
+      "fields": [
+        "cpu_available_units",
+        "energy_available_j",
+        "ram_available_mb",
+        "storage_available_mb"
+      ],
+      "fingerprint": "fe8b297340ba1a6b6243ec4a6843731b915a998fc9d2682cb3b78a97e6fb0b56",
+      "measurement_path_id": "bound_reference_resource_budget_values_v1",
+      "observer_id": "gw027.resources.reference.v1",
+      "observer_version": "1",
+      "public_key_b64": "WZnpPTCz9KgCmp2684FEf964Ntatx4q1BFrTATO5v+A=",
+      "public_key_sha256": "6bc7add5557b4d1dd417406807f17ad70c447d98073cfa37f3cf9825a02cb333",
+      "source_class": "mission_resource_budget_controller_reference_v1",
+      "trust_anchor_id": "gw028.reference.gw028.resource_budget.reference.v1.ed25519.v1",
+      "underlying_os_hardware_source_attested": false
+    }
+  ],
+  "source_authenticity_policy_fingerprint": "4d8caaf1b2237a956959820f90c94bfb117adac11d01e104094456617b81590e",
+  "source_plan_fingerprint": "90fc9a2a1b56a688fb986dc9b68798b9655c0f56fdd94fa35f580040215e9566",
+  "source_preuse_attestation_revalidations": 84,
+  "source_tests": "482/482 passed",
+  "structural_fingerprint": "a498b08ccf754c2f48bbc9d40d8493bebba93e983e568d609a4164def4b64e32",
+  "trust_anchor_registry_fingerprint": "8e2d01b176a1aabcc0db4849d1d58b15de659038ee0ee6637957c350ff16bc64",
+  "validated_source_receipts": 30,
+  "version": "0.28.1"
+}

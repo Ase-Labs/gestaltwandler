@@ -1,0 +1,101 @@
+{
+  "base_decision_fingerprint": {
+    "identical": true,
+    "source": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a",
+    "wheel": "d29a0005d9458578121ab55ca0eb5452a66af72dbf4c195a05db3bf61b536b7a"
+  },
+  "full_evidence_fingerprint": {
+    "expected_identical": false,
+    "reason": "real timing/RSS are run-specific",
+    "source": "647c6a1cfee7219dc1b793378029140c0ee39f4c341bcf6e8404256e33904a2d",
+    "wheel": "9a0d815d6fd13900286e9f979fced1b26190715a815e27277b48dfcc8e070a56"
+  },
+  "measurement_profile_fingerprint": {
+    "identical": true,
+    "source": "5bd546b5e7224cb5e170695427cbf1c5a9140a09998dc3d4b1389f9ff887776d",
+    "wheel": "5bd546b5e7224cb5e170695427cbf1c5a9140a09998dc3d4b1389f9ff887776d"
+  },
+  "schema": "gestaltwandler.gw017_wheel_reproduction.v2",
+  "selection_sequence": {
+    "identical": true,
+    "source": [
+      "mission.analysis.rich_gpu",
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.safe_state",
+      "mission.analysis.safe_state",
+      "mission.analysis.safe_state",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.full"
+    ],
+    "wheel": [
+      "mission.analysis.rich_gpu",
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.safe_state",
+      "mission.analysis.safe_state",
+      "mission.analysis.safe_state",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.full"
+    ]
+  },
+  "structural_fingerprint": {
+    "identical": true,
+    "source": "424e734e5e9cbee7efc9c5e3da45c2ca42e64fcedcdd9149c94c11dfc74af3a8",
+    "wheel": "424e734e5e9cbee7efc9c5e3da45c2ca42e64fcedcdd9149c94c11dfc74af3a8"
+  },
+  "tests": {
+    "source": "233/233",
+    "wheel": "233/233"
+  },
+  "transition_cycles": {
+    "identical": true,
+    "source": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      12,
+      15,
+      17,
+      19
+    ],
+    "wheel": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      12,
+      15,
+      17,
+      19
+    ]
+  },
+  "version": "0.17.1"
+}

@@ -1,0 +1,35 @@
+capability:
+  id: compress.safe_state
+  version: 0.6.1
+  kind: transform
+  purpose: 'Domain-local conservative SAFE_STATE: preserve payload with minimum processing'
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs: []
+  degradation:
+    level: safe_state
+    next_capability: null
+    when: []
+  implementation: gestaltwandler.degradation_implementations:compress_safe_state
+  resources:
+    cpu_cost: 0.1
+    storage_factor: 1.02
+  invariants:
+  - lossless_compression
+  - typed_contract_preserved
+  - degradation_policy_bound_to_meta
+  code_sha256: 9c53bdbe4a038102cdba48a5a8ddc0b51a0ba09cf3290b277a086b383aadc08c
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-006
+  current_work: GW-006 Degradation Ladder

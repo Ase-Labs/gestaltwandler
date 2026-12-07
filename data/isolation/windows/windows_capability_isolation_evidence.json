@@ -1,0 +1,2100 @@
+{
+  "capability_run_count": 20,
+  "capability_runs": [
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.rich_gpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "5347bf78d5271b0e8e9f2e1e72eb34e2635b9b5b2ff344d99ffa922ae26ed976",
+        "meta_sha256": "62e48db1bd18ae06b682d08511a1aeedb209c090ef6d542b3a9e628face951bf"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "ae2d6df87f601639f9063757525d54cff7d8bc87b8a1cf697428100d5bd46c2f",
+      "evidence_fingerprint": "f720b5f42f02717992f353e614056585c3d651051745b1aa4288819d7d2080c5",
+      "execution": {
+        "incremental_peak_rss_bytes": 32768,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 36253696,
+        "rss_before_bytes": 36241408,
+        "rss_delta_bytes": 12288,
+        "sampled_peak_rss_bytes": 36274176,
+        "wall_time_ns": 33154700
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 282624,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 36106240,
+        "rss_before_bytes": 35942400,
+        "rss_delta_bytes": 163840,
+        "sampled_peak_rss_bytes": 36225024,
+        "wall_time_ns": 26271400
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 203,
+      "process_baseline_rss_bytes": 35938304,
+      "run_id": "cap-1-mission_analysis_rich_gpu",
+      "run_nonce": "7ac9ed651bcdd857345cfa1d38ad35d3",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8ca29af8b6adba6476070777554e9c637d7dbd0ca627a91efe4688fc67e98dae",
+      "worker_instance_nonce": "5d6fc97357a5b87db3f9a253a938779e",
+      "worker_pid": 20436
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.balanced_cpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+        "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "6ea2ef2048cf69f1a1468e42770ac798479a60c3f5137966af8ffee81f55ce01",
+      "execution": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36024320,
+        "rss_before_bytes": 36020224,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36044800,
+        "wall_time_ns": 2255800
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 479232,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35885056,
+        "rss_before_bytes": 35405824,
+        "rss_delta_bytes": 479232,
+        "sampled_peak_rss_bytes": 35885056,
+        "wall_time_ns": 25107600
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 205,
+      "process_baseline_rss_bytes": 35401728,
+      "run_id": "cap-1-mission_analysis_balanced_cpu",
+      "run_nonce": "51b1aedd2a117acce71a415d1279ae27",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "03cb9138aba7425e18c200114309e9dabba5fe4017baa0553a3ffa99446675f6",
+      "worker_instance_nonce": "86249d891bc1238c162e785b0824bd52",
+      "worker_pid": 21140
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "f70b7227112d707469e01be9caad4903e9f352a46150b054634221baef06a237",
+      "execution": {
+        "incremental_peak_rss_bytes": 20480,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36106240,
+        "rss_before_bytes": 36102144,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36122624,
+        "wall_time_ns": 1955500
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 512000,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35966976,
+        "rss_before_bytes": 35454976,
+        "rss_delta_bytes": 512000,
+        "sampled_peak_rss_bytes": 35966976,
+        "wall_time_ns": 25217800
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 182,
+      "process_baseline_rss_bytes": 35450880,
+      "run_id": "cap-1-mission_analysis_low_power_full",
+      "run_nonce": "7068f0d97b7952f83d8560d3a02ef0cf",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8616ea179c19430b5242d9c0108dc0872cc8218e5cfc81500cb1de2e6be1e0e5",
+      "worker_instance_nonce": "e842e2879f2dd47ae46ebc7283ffa4c8",
+      "worker_pid": 22940
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "3f5170bfcb7fe7464e39801181c7646538ddaaf5b2ffbfa4b2d10d5d3af2d409",
+      "execution": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 36028416,
+        "rss_before_bytes": 36020224,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 36048896,
+        "wall_time_ns": 1920900
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 561152,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35889152,
+        "rss_before_bytes": 35328000,
+        "rss_delta_bytes": 561152,
+        "sampled_peak_rss_bytes": 35889152,
+        "wall_time_ns": 23338300
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 195,
+      "process_baseline_rss_bytes": 35323904,
+      "run_id": "cap-1-mission_analysis_safe_state",
+      "run_nonce": "e4678b8633aa19b36fcc5c3727ad7eb7",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "6a912b304a2ce0faf408c2dc786b12b61b3a1338bcd609ab075d20bbbf4056b2",
+      "worker_instance_nonce": "eaf7c2321084edce318972a46916291c",
+      "worker_pid": 10408
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.rich_gpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "5347bf78d5271b0e8e9f2e1e72eb34e2635b9b5b2ff344d99ffa922ae26ed976",
+        "meta_sha256": "62e48db1bd18ae06b682d08511a1aeedb209c090ef6d542b3a9e628face951bf"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "ae2d6df87f601639f9063757525d54cff7d8bc87b8a1cf697428100d5bd46c2f",
+      "evidence_fingerprint": "28ea7ef11c97842b0122f59b4240a31b36324ca0e77b09762f71f6bf9ff0077b",
+      "execution": {
+        "incremental_peak_rss_bytes": 32768,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35946496,
+        "rss_before_bytes": 35934208,
+        "rss_delta_bytes": 12288,
+        "sampled_peak_rss_bytes": 35966976,
+        "wall_time_ns": 35149600
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 548864,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35790848,
+        "rss_before_bytes": 35241984,
+        "rss_delta_bytes": 548864,
+        "sampled_peak_rss_bytes": 35790848,
+        "wall_time_ns": 26271500
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 203,
+      "process_baseline_rss_bytes": 35237888,
+      "run_id": "cap-2-mission_analysis_rich_gpu",
+      "run_nonce": "327f5686e7dc68e6d74bf4f9004fdba5",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8ca29af8b6adba6476070777554e9c637d7dbd0ca627a91efe4688fc67e98dae",
+      "worker_instance_nonce": "a5bdd44947c0381af320abe4039f9a72",
+      "worker_pid": 6364
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.balanced_cpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+        "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "395199a53f88f53851374df71db01acff4e8b7793a9caa0031ce832420d3d26c",
+      "execution": {
+        "incremental_peak_rss_bytes": 20480,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35954688,
+        "rss_before_bytes": 35954688,
+        "rss_delta_bytes": 0,
+        "sampled_peak_rss_bytes": 35975168,
+        "wall_time_ns": 1897200
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 475136,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35823616,
+        "rss_before_bytes": 35348480,
+        "rss_delta_bytes": 475136,
+        "sampled_peak_rss_bytes": 35823616,
+        "wall_time_ns": 24421600
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 205,
+      "process_baseline_rss_bytes": 35344384,
+      "run_id": "cap-2-mission_analysis_balanced_cpu",
+      "run_nonce": "f5862644d6c5bfe7314a91371801b625",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "03cb9138aba7425e18c200114309e9dabba5fe4017baa0553a3ffa99446675f6",
+      "worker_instance_nonce": "9b38fc9fcf9e2fa770fd0d612c47ea72",
+      "worker_pid": 12164
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "55b3e4ddd8f29a4d0a6d73ce97d4c320ab04a0f73121e6461d8985628641677f",
+      "execution": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36020224,
+        "rss_before_bytes": 36016128,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36040704,
+        "wall_time_ns": 1615700
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 471040,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35880960,
+        "rss_before_bytes": 35409920,
+        "rss_delta_bytes": 471040,
+        "sampled_peak_rss_bytes": 35880960,
+        "wall_time_ns": 13269500
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 182,
+      "process_baseline_rss_bytes": 35405824,
+      "run_id": "cap-2-mission_analysis_low_power_full",
+      "run_nonce": "5d332547fb1a9d4876c4f1c6e23816a8",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8616ea179c19430b5242d9c0108dc0872cc8218e5cfc81500cb1de2e6be1e0e5",
+      "worker_instance_nonce": "ab1a1b46e59efa030d8f49f0f84dad83",
+      "worker_pid": 9852
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "e6d5caeae5cf63d220ca3d34b0574b4fa2b9be4ca4b50f7387c222d82c07c34b",
+      "execution": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36061184,
+        "rss_before_bytes": 36048896,
+        "rss_delta_bytes": 12288,
+        "sampled_peak_rss_bytes": 36077568,
+        "wall_time_ns": 1784900
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 622592,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35917824,
+        "rss_before_bytes": 35295232,
+        "rss_delta_bytes": 622592,
+        "sampled_peak_rss_bytes": 35917824,
+        "wall_time_ns": 23794600
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 195,
+      "process_baseline_rss_bytes": 35291136,
+      "run_id": "cap-2-mission_analysis_safe_state",
+      "run_nonce": "040ef294615aac823fbc6539a3f84bca",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "6a912b304a2ce0faf408c2dc786b12b61b3a1338bcd609ab075d20bbbf4056b2",
+      "worker_instance_nonce": "be4b413644635a31c756ff8ecf6e8ffe",
+      "worker_pid": 9300
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.rich_gpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "5347bf78d5271b0e8e9f2e1e72eb34e2635b9b5b2ff344d99ffa922ae26ed976",
+        "meta_sha256": "62e48db1bd18ae06b682d08511a1aeedb209c090ef6d542b3a9e628face951bf"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "ae2d6df87f601639f9063757525d54cff7d8bc87b8a1cf697428100d5bd46c2f",
+      "evidence_fingerprint": "62c49b164a25eaaeebffae1bbeed557d60bfe32945ce9a935e317c62e47c4b84",
+      "execution": {
+        "incremental_peak_rss_bytes": 40960,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 36081664,
+        "rss_before_bytes": 36065280,
+        "rss_delta_bytes": 16384,
+        "sampled_peak_rss_bytes": 36106240,
+        "wall_time_ns": 29843200
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 471040,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35942400,
+        "rss_before_bytes": 35471360,
+        "rss_delta_bytes": 471040,
+        "sampled_peak_rss_bytes": 35942400,
+        "wall_time_ns": 24940100
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 203,
+      "process_baseline_rss_bytes": 35467264,
+      "run_id": "cap-3-mission_analysis_rich_gpu",
+      "run_nonce": "610e4cfe9efe1a803c5a98b0251212b9",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8ca29af8b6adba6476070777554e9c637d7dbd0ca627a91efe4688fc67e98dae",
+      "worker_instance_nonce": "59f36c54b3cf0910db90726564542b34",
+      "worker_pid": 5300
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.balanced_cpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+        "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "505b8eb407247852a49994157384d88e538250561509098295cb4d6378358605",
+      "execution": {
+        "incremental_peak_rss_bytes": 20480,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 36147200,
+        "rss_before_bytes": 36139008,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 36159488,
+        "wall_time_ns": 1604800
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 479232,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 36016128,
+        "rss_before_bytes": 35536896,
+        "rss_delta_bytes": 479232,
+        "sampled_peak_rss_bytes": 36016128,
+        "wall_time_ns": 19845900
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 205,
+      "process_baseline_rss_bytes": 35532800,
+      "run_id": "cap-3-mission_analysis_balanced_cpu",
+      "run_nonce": "7e66f5215d4cec1f4e62a077a555607f",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "03cb9138aba7425e18c200114309e9dabba5fe4017baa0553a3ffa99446675f6",
+      "worker_instance_nonce": "bcace92276fa07168f5af122821057f7",
+      "worker_pid": 23492
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "5a15a9e02c9e4a82a1ff3e59ca52c2ed773477cefc09c7e2e163789a962b060a",
+      "execution": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36110336,
+        "rss_before_bytes": 36106240,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36134912,
+        "wall_time_ns": 1923500
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 581632,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35966976,
+        "rss_before_bytes": 35389440,
+        "rss_delta_bytes": 577536,
+        "sampled_peak_rss_bytes": 35971072,
+        "wall_time_ns": 25140300
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 182,
+      "process_baseline_rss_bytes": 35385344,
+      "run_id": "cap-3-mission_analysis_low_power_full",
+      "run_nonce": "32dd3284d1f6b551fd002bd061412356",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8616ea179c19430b5242d9c0108dc0872cc8218e5cfc81500cb1de2e6be1e0e5",
+      "worker_instance_nonce": "0834948ee134295bd47f44509c825243",
+      "worker_pid": 20704
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "12da808452937a0dd0cd9244e16803fa25dbd6b75433062ab3b3f2b34d7d4567",
+      "execution": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35807232,
+        "rss_before_bytes": 35799040,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 35827712,
+        "wall_time_ns": 1792300
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 483328,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35659776,
+        "rss_before_bytes": 35176448,
+        "rss_delta_bytes": 483328,
+        "sampled_peak_rss_bytes": 35659776,
+        "wall_time_ns": 22998700
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 195,
+      "process_baseline_rss_bytes": 35172352,
+      "run_id": "cap-3-mission_analysis_safe_state",
+      "run_nonce": "4dc0045a65732bd142984fe4e8e4c616",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "6a912b304a2ce0faf408c2dc786b12b61b3a1338bcd609ab075d20bbbf4056b2",
+      "worker_instance_nonce": "a97f8e4c71abd0415a88a67ab9c304fa",
+      "worker_pid": 18640
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.rich_gpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "5347bf78d5271b0e8e9f2e1e72eb34e2635b9b5b2ff344d99ffa922ae26ed976",
+        "meta_sha256": "62e48db1bd18ae06b682d08511a1aeedb209c090ef6d542b3a9e628face951bf"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "ae2d6df87f601639f9063757525d54cff7d8bc87b8a1cf697428100d5bd46c2f",
+      "evidence_fingerprint": "94b62f7d86df746c4ca0389f42d3330bff520d9034c24e1e5d60e09cd4ceb230",
+      "execution": {
+        "incremental_peak_rss_bytes": 36864,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35975168,
+        "rss_before_bytes": 35958784,
+        "rss_delta_bytes": 16384,
+        "sampled_peak_rss_bytes": 35995648,
+        "wall_time_ns": 30885300
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 458752,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35827712,
+        "rss_before_bytes": 35368960,
+        "rss_delta_bytes": 458752,
+        "sampled_peak_rss_bytes": 35827712,
+        "wall_time_ns": 23080200
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 203,
+      "process_baseline_rss_bytes": 35364864,
+      "run_id": "cap-4-mission_analysis_rich_gpu",
+      "run_nonce": "80cd838ce456dcbee86e8f87ee5dc3ea",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8ca29af8b6adba6476070777554e9c637d7dbd0ca627a91efe4688fc67e98dae",
+      "worker_instance_nonce": "5a4335846dc17edf221992a84f34bc81",
+      "worker_pid": 22188
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.balanced_cpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+        "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "8e8a4dce8b18b4338144551e02b8eb64834956c99a0f4aee91fb106a353384a6",
+      "execution": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35975168,
+        "rss_before_bytes": 35966976,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 35991552,
+        "wall_time_ns": 1800700
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 528384,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35831808,
+        "rss_before_bytes": 35303424,
+        "rss_delta_bytes": 528384,
+        "sampled_peak_rss_bytes": 35831808,
+        "wall_time_ns": 21959600
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 205,
+      "process_baseline_rss_bytes": 35299328,
+      "run_id": "cap-4-mission_analysis_balanced_cpu",
+      "run_nonce": "4f9afe0e494a63528029c1c0124b5807",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "03cb9138aba7425e18c200114309e9dabba5fe4017baa0553a3ffa99446675f6",
+      "worker_instance_nonce": "6210efc544d958a46c461daa0394c882",
+      "worker_pid": 20304
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "3aec10c53b84184c9d1edaa2ed7fd22fb97117d5177050098a019cfd140721cc",
+      "execution": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 36032512,
+        "rss_before_bytes": 36028416,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36052992,
+        "wall_time_ns": 1880600
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 442368,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35897344,
+        "rss_before_bytes": 35454976,
+        "rss_delta_bytes": 442368,
+        "sampled_peak_rss_bytes": 35897344,
+        "wall_time_ns": 24502200
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 182,
+      "process_baseline_rss_bytes": 35450880,
+      "run_id": "cap-4-mission_analysis_low_power_full",
+      "run_nonce": "90ad473098b6ab8b0fc08470b7adbea9",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8616ea179c19430b5242d9c0108dc0872cc8218e5cfc81500cb1de2e6be1e0e5",
+      "worker_instance_nonce": "f68df863b868a744b0ed7d87cf636be9",
+      "worker_pid": 4492
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "af7167c7cc9477c37b39b9153479cb219b3722999b88c8196328d71d06d922e3",
+      "execution": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 36356096,
+        "rss_before_bytes": 36352000,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36376576,
+        "wall_time_ns": 1722200
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 536576,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 36225024,
+        "rss_before_bytes": 35688448,
+        "rss_delta_bytes": 536576,
+        "sampled_peak_rss_bytes": 36225024,
+        "wall_time_ns": 23183300
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 195,
+      "process_baseline_rss_bytes": 35684352,
+      "run_id": "cap-4-mission_analysis_safe_state",
+      "run_nonce": "4fd89284ad1f9f5061fd574e79189a9d",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "6a912b304a2ce0faf408c2dc786b12b61b3a1338bcd609ab075d20bbbf4056b2",
+      "worker_instance_nonce": "64d7ebd323188607e4c67d5937ca78cf",
+      "worker_pid": 18928
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.rich_gpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "5347bf78d5271b0e8e9f2e1e72eb34e2635b9b5b2ff344d99ffa922ae26ed976",
+        "meta_sha256": "62e48db1bd18ae06b682d08511a1aeedb209c090ef6d542b3a9e628face951bf"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "ae2d6df87f601639f9063757525d54cff7d8bc87b8a1cf697428100d5bd46c2f",
+      "evidence_fingerprint": "df9f10f461ba959679c66577d7b15535a26c48d002f57abbda6dc4a94e9c65c7",
+      "execution": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35901440,
+        "rss_before_bytes": 35889152,
+        "rss_delta_bytes": 12288,
+        "sampled_peak_rss_bytes": 35917824,
+        "wall_time_ns": 14756100
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 393216,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35749888,
+        "rss_before_bytes": 35356672,
+        "rss_delta_bytes": 393216,
+        "sampled_peak_rss_bytes": 35749888,
+        "wall_time_ns": 12244400
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 203,
+      "process_baseline_rss_bytes": 35352576,
+      "run_id": "cap-5-mission_analysis_rich_gpu",
+      "run_nonce": "ac9f99475db5f27681e1e8e64250a2e8",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8ca29af8b6adba6476070777554e9c637d7dbd0ca627a91efe4688fc67e98dae",
+      "worker_instance_nonce": "59ef2e1be0ae227f39b5ca800099abac",
+      "worker_pid": 19196
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.balanced_cpu",
+        "capability_version": "0.15.1",
+        "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+        "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "3ac8c380482da7a04a08988701afa2849ed709daf89ec7c5deb422302f118b4e",
+      "execution": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35823616,
+        "rss_before_bytes": 35815424,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 35840000,
+        "wall_time_ns": 1813900
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 450560,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35676160,
+        "rss_before_bytes": 35229696,
+        "rss_delta_bytes": 446464,
+        "sampled_peak_rss_bytes": 35680256,
+        "wall_time_ns": 23854100
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 205,
+      "process_baseline_rss_bytes": 35225600,
+      "run_id": "cap-5-mission_analysis_balanced_cpu",
+      "run_nonce": "828ec6f996a380f88ce584f9ade406ed",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "03cb9138aba7425e18c200114309e9dabba5fe4017baa0553a3ffa99446675f6",
+      "worker_instance_nonce": "779a0842c3252f8d01dcf375b5b1a3a4",
+      "worker_pid": 12316
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "96c6cd83bd0ca0424bbca8faeba09c6486ebeaddab7c354c7f2a2da4e22eddff",
+      "execution": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35848192,
+        "rss_before_bytes": 35844096,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 35868672,
+        "wall_time_ns": 1846900
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 487424,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35704832,
+        "rss_before_bytes": 35217408,
+        "rss_delta_bytes": 487424,
+        "sampled_peak_rss_bytes": 35704832,
+        "wall_time_ns": 23003800
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 182,
+      "process_baseline_rss_bytes": 35213312,
+      "run_id": "cap-5-mission_analysis_low_power_full",
+      "run_nonce": "51f58c3ef72f7784a3fac7cbd4fda138",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "8616ea179c19430b5242d9c0108dc0872cc8218e5cfc81500cb1de2e6be1e0e5",
+      "worker_instance_nonce": "02e1fbd583fc5228871f839da4930688",
+      "worker_pid": 9152
+    },
+    {
+      "artifact": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "authority": "observational_non_authoritative",
+      "context_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "evidence_fingerprint": "8aa71c9af1506752039f5389d7d6fcf3e26e0f5f65e8f278934dc6e8c1c4ba24",
+      "execution": {
+        "incremental_peak_rss_bytes": 32768,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35913728,
+        "rss_before_bytes": 35905536,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 35938304,
+        "wall_time_ns": 1836900
+      },
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "input_bytes": 133000,
+      "kind": "capability",
+      "materialization": {
+        "incremental_peak_rss_bytes": 442368,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35766272,
+        "rss_before_bytes": 35323904,
+        "rss_delta_bytes": 442368,
+        "sampled_peak_rss_bytes": 35766272,
+        "wall_time_ns": 23111600
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "output_bytes": 195,
+      "process_baseline_rss_bytes": 35319808,
+      "run_id": "cap-5-mission_analysis_safe_state",
+      "run_nonce": "a3c719fab3b73470d0599b6ae4ee4256",
+      "schema": "gestaltwandler.capability_isolation_run.v1",
+      "structure_fingerprint": "6a912b304a2ce0faf408c2dc786b12b61b3a1338bcd609ab075d20bbbf4056b2",
+      "worker_instance_nonce": "25efbceb4a7d11b6d6ee8c1198ccd743",
+      "worker_pid": 14612
+    }
+  ],
+  "evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+  "profiles": {
+    "authority": {
+      "class": "observational_non_authoritative",
+      "incremental_rss_semantics": "fresh_process_incremental_envelope_not_memory_ownership",
+      "may_change_qualification_authority": false,
+      "may_change_safety": false,
+      "may_replace_capability_ram_budget": false,
+      "may_replace_cpu_units": false,
+      "may_replace_transition_cost_units": false,
+      "may_satisfy_hard_budget": false
+    },
+    "capability_profiles": [
+      {
+        "artifact": {
+          "capability_id": "mission.analysis.balanced_cpu",
+          "capability_version": "0.15.1",
+          "code_sha256": "a996881d52ade8485341e5ec5a4c00d8d89e6b08e50ce22724eff02d8c6836bc",
+          "meta_sha256": "f68c978799d76b94e4703e7deb4134bf5b6fd9f3f61c00d6b0f86dff159e650b"
+        },
+        "distinct_runs": 5,
+        "eligible_for_evidence_use": true,
+        "evidence_fingerprints": [
+          "395199a53f88f53851374df71db01acff4e8b7793a9caa0031ce832420d3d26c",
+          "3ac8c380482da7a04a08988701afa2849ed709daf89ec7c5deb422302f118b4e",
+          "505b8eb407247852a49994157384d88e538250561509098295cb4d6378358605",
+          "6ea2ef2048cf69f1a1468e42770ac798479a60c3f5137966af8ffee81f55ce01",
+          "8e8a4dce8b18b4338144551e02b8eb64834956c99a0f4aee91fb106a353384a6"
+        ],
+        "execution_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 24576,
+          "minimum": 20480,
+          "p50": 24576,
+          "p95": 24576
+        },
+        "execution_process_cpu_time_ns": {
+          "count": 5,
+          "maximum": 15625000,
+          "minimum": 0,
+          "p50": 0,
+          "p95": 15625000
+        },
+        "execution_retained_rss_delta_bytes": {
+          "count": 5,
+          "maximum": 8192,
+          "minimum": 0,
+          "p50": 8192,
+          "p95": 8192
+        },
+        "execution_wall_time_ns": {
+          "count": 5,
+          "maximum": 2255800,
+          "minimum": 1604800,
+          "p50": 1813900,
+          "p95": 2255800
+        },
+        "kind": "capability",
+        "materialization_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 528384,
+          "minimum": 450560,
+          "p50": 479232,
+          "p95": 528384
+        },
+        "percentile_method": "nearest_rank_v1",
+        "structure_fingerprint": "03cb9138aba7425e18c200114309e9dabba5fe4017baa0553a3ffa99446675f6"
+      },
+      {
+        "artifact": {
+          "capability_id": "mission.analysis.safe_state",
+          "capability_version": "0.15.1",
+          "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+          "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+        },
+        "distinct_runs": 5,
+        "eligible_for_evidence_use": true,
+        "evidence_fingerprints": [
+          "12da808452937a0dd0cd9244e16803fa25dbd6b75433062ab3b3f2b34d7d4567",
+          "3f5170bfcb7fe7464e39801181c7646538ddaaf5b2ffbfa4b2d10d5d3af2d409",
+          "8aa71c9af1506752039f5389d7d6fcf3e26e0f5f65e8f278934dc6e8c1c4ba24",
+          "af7167c7cc9477c37b39b9153479cb219b3722999b88c8196328d71d06d922e3",
+          "e6d5caeae5cf63d220ca3d34b0574b4fa2b9be4ca4b50f7387c222d82c07c34b"
+        ],
+        "execution_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 32768,
+          "minimum": 24576,
+          "p50": 28672,
+          "p95": 32768
+        },
+        "execution_process_cpu_time_ns": {
+          "count": 5,
+          "maximum": 15625000,
+          "minimum": 0,
+          "p50": 0,
+          "p95": 15625000
+        },
+        "execution_retained_rss_delta_bytes": {
+          "count": 5,
+          "maximum": 12288,
+          "minimum": 4096,
+          "p50": 8192,
+          "p95": 12288
+        },
+        "execution_wall_time_ns": {
+          "count": 5,
+          "maximum": 1920900,
+          "minimum": 1722200,
+          "p50": 1792300,
+          "p95": 1920900
+        },
+        "kind": "capability",
+        "materialization_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 622592,
+          "minimum": 442368,
+          "p50": 536576,
+          "p95": 622592
+        },
+        "percentile_method": "nearest_rank_v1",
+        "structure_fingerprint": "6a912b304a2ce0faf408c2dc786b12b61b3a1338bcd609ab075d20bbbf4056b2"
+      },
+      {
+        "artifact": {
+          "capability_id": "mission.analysis.low_power.full",
+          "capability_version": "0.15.1",
+          "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+          "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+        },
+        "distinct_runs": 5,
+        "eligible_for_evidence_use": true,
+        "evidence_fingerprints": [
+          "3aec10c53b84184c9d1edaa2ed7fd22fb97117d5177050098a019cfd140721cc",
+          "55b3e4ddd8f29a4d0a6d73ce97d4c320ab04a0f73121e6461d8985628641677f",
+          "5a15a9e02c9e4a82a1ff3e59ca52c2ed773477cefc09c7e2e163789a962b060a",
+          "96c6cd83bd0ca0424bbca8faeba09c6486ebeaddab7c354c7f2a2da4e22eddff",
+          "f70b7227112d707469e01be9caad4903e9f352a46150b054634221baef06a237"
+        ],
+        "execution_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 28672,
+          "minimum": 20480,
+          "p50": 24576,
+          "p95": 28672
+        },
+        "execution_process_cpu_time_ns": {
+          "count": 5,
+          "maximum": 31250000,
+          "minimum": 0,
+          "p50": 0,
+          "p95": 31250000
+        },
+        "execution_retained_rss_delta_bytes": {
+          "count": 5,
+          "maximum": 4096,
+          "minimum": 4096,
+          "p50": 4096,
+          "p95": 4096
+        },
+        "execution_wall_time_ns": {
+          "count": 5,
+          "maximum": 1955500,
+          "minimum": 1615700,
+          "p50": 1880600,
+          "p95": 1955500
+        },
+        "kind": "capability",
+        "materialization_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 581632,
+          "minimum": 442368,
+          "p50": 487424,
+          "p95": 581632
+        },
+        "percentile_method": "nearest_rank_v1",
+        "structure_fingerprint": "8616ea179c19430b5242d9c0108dc0872cc8218e5cfc81500cb1de2e6be1e0e5"
+      },
+      {
+        "artifact": {
+          "capability_id": "mission.analysis.rich_gpu",
+          "capability_version": "0.15.1",
+          "code_sha256": "5347bf78d5271b0e8e9f2e1e72eb34e2635b9b5b2ff344d99ffa922ae26ed976",
+          "meta_sha256": "62e48db1bd18ae06b682d08511a1aeedb209c090ef6d542b3a9e628face951bf"
+        },
+        "distinct_runs": 5,
+        "eligible_for_evidence_use": true,
+        "evidence_fingerprints": [
+          "28ea7ef11c97842b0122f59b4240a31b36324ca0e77b09762f71f6bf9ff0077b",
+          "62c49b164a25eaaeebffae1bbeed557d60bfe32945ce9a935e317c62e47c4b84",
+          "94b62f7d86df746c4ca0389f42d3330bff520d9034c24e1e5d60e09cd4ceb230",
+          "df9f10f461ba959679c66577d7b15535a26c48d002f57abbda6dc4a94e9c65c7",
+          "f720b5f42f02717992f353e614056585c3d651051745b1aa4288819d7d2080c5"
+        ],
+        "execution_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 40960,
+          "minimum": 28672,
+          "p50": 32768,
+          "p95": 40960
+        },
+        "execution_process_cpu_time_ns": {
+          "count": 5,
+          "maximum": 46875000,
+          "minimum": 15625000,
+          "p50": 31250000,
+          "p95": 46875000
+        },
+        "execution_retained_rss_delta_bytes": {
+          "count": 5,
+          "maximum": 16384,
+          "minimum": 12288,
+          "p50": 12288,
+          "p95": 16384
+        },
+        "execution_wall_time_ns": {
+          "count": 5,
+          "maximum": 35149600,
+          "minimum": 14756100,
+          "p50": 30885300,
+          "p95": 35149600
+        },
+        "kind": "capability",
+        "materialization_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 548864,
+          "minimum": 282624,
+          "p50": 458752,
+          "p95": 548864
+        },
+        "percentile_method": "nearest_rank_v1",
+        "structure_fingerprint": "8ca29af8b6adba6476070777554e9c637d7dbd0ca627a91efe4688fc67e98dae"
+      }
+    ],
+    "evidence_fingerprint": "f6c3df47df4ca7d67032dc93d40c57001d003cbe27cc55ab47e58075d70038ff",
+    "measurement_profile": {
+      "authority": "observational_non_authoritative",
+      "baseline_semantics": "execute baseline is sampled after exact target artifact materialization and fixture loading; materialization baseline is sampled before target artifact import",
+      "collector": "gestaltwandler.gw020.fresh_process_isolation.v1",
+      "cpu_metric": "time.process_time_ns",
+      "isolation_unit": "one_fresh_python_process_per_distinct_run",
+      "observer_overhead_included": true,
+      "percentile_method": "nearest_rank_v1",
+      "ram_attribution": "incremental_process_envelope_not_exclusive_capability_owned_memory",
+      "ram_metric": "process_rss_or_working_set_sampled_v1",
+      "schema": "gestaltwandler.capability_isolation_measurement_profile.v1",
+      "wall_metric": "time.perf_counter_ns"
+    },
+    "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+    "minimum_distinct_runs": 5,
+    "percentile_method": "nearest_rank_v1",
+    "schema": "gestaltwandler.capability_resource_attribution_profiles.v1",
+    "structure_fingerprint": "56982711033ee1703be33f1206861fa2c3759f1d2702e6bca507c672ff06d4ea",
+    "transition_profiles": [
+      {
+        "distinct_runs": 5,
+        "eligible_for_evidence_use": true,
+        "evidence_fingerprints": [
+          "48377a1f312598c5c16ed1f9716f4930311cb367363d97cc418dc5b1fdf3be23",
+          "60b8c36817eb28d00a5346347e60554bd07277e4f7dfb44c41379b8d585793ca",
+          "743b33da808b74b431733efe745575aaa143c3cd8cb0d26270775bde1553c989",
+          "b49fce119b22f8e4b7983dcff80bcf85e8db3dbad3d96a39eede21c61eafce0c",
+          "f47e007a9604d359cac93b806b0b6d0d8ee0ec950750a6201b67f1069c0886bd"
+        ],
+        "exported_state_bytes": {
+          "count": 5,
+          "maximum": 96,
+          "minimum": 96,
+          "p50": 96,
+          "p95": 96
+        },
+        "exported_type": "edge.mission.analysis_state.v1",
+        "imported_state_bytes": {
+          "count": 5,
+          "maximum": 96,
+          "minimum": 96,
+          "p50": 96,
+          "p95": 96
+        },
+        "imported_type": "edge.mission.analysis_state.v1",
+        "kind": "transition",
+        "percentile_method": "nearest_rank_v1",
+        "source": {
+          "capability_id": "mission.analysis.low_power.full",
+          "capability_version": "0.15.1",
+          "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+          "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+        },
+        "structure_fingerprint": "7a7dc5786f567b1ee86bcd5db60fcdbe3b87af56c9d9b2726339be0d0d9108b2",
+        "target": {
+          "capability_id": "mission.analysis.low_power.degraded",
+          "capability_version": "0.15.1",
+          "code_sha256": "f1a5ef9174951fa6e44760d6c4b9a9649cb0639404bc598f634beabcc27678b2",
+          "meta_sha256": "2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6"
+        },
+        "transformer": null,
+        "transition_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 36864,
+          "minimum": 24576,
+          "p50": 28672,
+          "p95": 36864
+        },
+        "transition_process_cpu_time_ns": {
+          "count": 5,
+          "maximum": 15625000,
+          "minimum": 0,
+          "p50": 0,
+          "p95": 15625000
+        },
+        "transition_retained_rss_delta_bytes": {
+          "count": 5,
+          "maximum": 12288,
+          "minimum": 4096,
+          "p50": 8192,
+          "p95": 12288
+        },
+        "transition_wall_time_ns": {
+          "count": 5,
+          "maximum": 1215700,
+          "minimum": 1126700,
+          "p50": 1207000,
+          "p95": 1215700
+        }
+      },
+      {
+        "distinct_runs": 5,
+        "eligible_for_evidence_use": true,
+        "evidence_fingerprints": [
+          "3fff50cede3c1c10e7ef1ce8b435756e766f7fb4ac35cd2e0c1a8a0a274bad1a",
+          "6d306c9b6dbb825d121b812e357202c4a99d5311ee2273c3afc3665fb0823c11",
+          "73016eacf610c2bd46a89bf40750472501608ca5974e13798e14df2bf8d7d72f",
+          "9283315209ed5fd851966a8abdae9f065be13aff7ec655b50b36606d9b78c5f5",
+          "c0e774a09d6de2862a2cd0f25f6c8fa8a1258f7c885da1c3ceabeccdb56d7477"
+        ],
+        "exported_state_bytes": {
+          "count": 5,
+          "maximum": 99,
+          "minimum": 99,
+          "p50": 99,
+          "p95": 99
+        },
+        "exported_type": "edge.mission.analysis_state.v1",
+        "imported_state_bytes": {
+          "count": 5,
+          "maximum": 99,
+          "minimum": 99,
+          "p50": 99,
+          "p95": 99
+        },
+        "imported_type": "edge.mission.analysis_state.v1",
+        "kind": "transition",
+        "percentile_method": "nearest_rank_v1",
+        "source": {
+          "capability_id": "mission.analysis.low_power.minimal",
+          "capability_version": "0.15.1",
+          "code_sha256": "9fbc346874ffca2c171bb31eae293277fc71ebdb97fdf1fac5aff2926b719ab2",
+          "meta_sha256": "e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1"
+        },
+        "structure_fingerprint": "ab1ae46a1b9d4dffd3954b49860d9401f492a1eb548e07fceaaccbc9987e043e",
+        "target": {
+          "capability_id": "mission.analysis.safe_state",
+          "capability_version": "0.15.1",
+          "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+          "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+        },
+        "transformer": null,
+        "transition_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 32768,
+          "minimum": 24576,
+          "p50": 28672,
+          "p95": 32768
+        },
+        "transition_process_cpu_time_ns": {
+          "count": 5,
+          "maximum": 15625000,
+          "minimum": 0,
+          "p50": 0,
+          "p95": 15625000
+        },
+        "transition_retained_rss_delta_bytes": {
+          "count": 5,
+          "maximum": 12288,
+          "minimum": 4096,
+          "p50": 8192,
+          "p95": 12288
+        },
+        "transition_wall_time_ns": {
+          "count": 5,
+          "maximum": 1187800,
+          "minimum": 893100,
+          "p50": 1157100,
+          "p95": 1187800
+        }
+      },
+      {
+        "distinct_runs": 5,
+        "eligible_for_evidence_use": true,
+        "evidence_fingerprints": [
+          "58319bf2112ad5071f5ab22c791bb1cd681742c27e6cb49a6689ff1db83c1d16",
+          "8d665691a3a37231a62330b29031fcd0bc35827c4d3aa67acf36fde1a7cd0058",
+          "a50dbf0e24b6f91d5e3a8a0fd4393a20ef79510cfac1e9bee95923d0dd9451c0",
+          "eceaf1170c33f79c73e7b73f8016676c8c905157e28f2db0b35423660dcdb730",
+          "f395966eb80b2b8fb03c34382fa545190245d9f98a7c6412709dbd496fad7e4a"
+        ],
+        "exported_state_bytes": {
+          "count": 5,
+          "maximum": 39,
+          "minimum": 39,
+          "p50": 39,
+          "p95": 39
+        },
+        "exported_type": "compression.progress.v1",
+        "imported_state_bytes": {
+          "count": 5,
+          "maximum": 49,
+          "minimum": 49,
+          "p50": 49,
+          "p95": 49
+        },
+        "imported_type": "compression.progress.v2",
+        "kind": "transition",
+        "percentile_method": "nearest_rank_v1",
+        "source": {
+          "capability_id": "compress.fast.stateful",
+          "capability_version": "0.5.1",
+          "code_sha256": "3907ca15b949dd640469f9314f3356ab9b85b2aef6fd5d41ab8ab9536b6a3aaa",
+          "meta_sha256": "e7c2835ef27e5b4fc2c5a0760062f0cba97ff392a7c27cacd6a102a8f74d96c4"
+        },
+        "structure_fingerprint": "b0e03a7839ac0ba58defb836a6005b371622a835f648a5c5fa4b68420dd75a83",
+        "target": {
+          "capability_id": "compress.strong.stateful",
+          "capability_version": "0.5.1",
+          "code_sha256": "ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07",
+          "meta_sha256": "8fa2b9e47bfd7ef3127d5cea2014eced721b88c4cccb96de1dff9935d6aa1b81"
+        },
+        "transformer": {
+          "capability_id": "state.compression_progress.v1_to_v2",
+          "capability_version": "0.5.0",
+          "code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+          "meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73"
+        },
+        "transition_incremental_peak_rss_bytes": {
+          "count": 5,
+          "maximum": 24576,
+          "minimum": 20480,
+          "p50": 20480,
+          "p95": 24576
+        },
+        "transition_process_cpu_time_ns": {
+          "count": 5,
+          "maximum": 0,
+          "minimum": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "transition_retained_rss_delta_bytes": {
+          "count": 5,
+          "maximum": 4096,
+          "minimum": 0,
+          "p50": 0,
+          "p95": 4096
+        },
+        "transition_wall_time_ns": {
+          "count": 5,
+          "maximum": 1221000,
+          "minimum": 1092900,
+          "p50": 1141700,
+          "p95": 1221000
+        }
+      }
+    ]
+  },
+  "runs_requested": 5,
+  "schema": "gestaltwandler.gw020_reference_isolation_evidence.v1",
+  "scope": {
+    "environment_class": "fresh_python_process.capability_isolation.v1",
+    "fixture_sha256": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+    "hardware_identity_sha256": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+    "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+    "mode": "verified_current_hardware_identity",
+    "schema": "gestaltwandler.capability_isolation_scope.v1",
+    "scope_sha256": "99f65ba4013248e9eb7dd1a3df0ffd4ab3c6246212fa67ee730df66364db9bf6",
+    "source_hardware_evidence_fingerprint": "367d6cac02b5d23c41f7add82e0ab9f39c23ad8b4fcb18dd3475251659c629a6",
+    "workload_class": "mission.analysis.reference_payload.v1"
+  },
+  "scope_honesty": {
+    "authority": "evidence only; no hard-budget or qualification authority",
+    "execution": "exact capability callable only; resolver/composer excluded",
+    "gpu": "reference harness does not infer CUDA execution or per-capability VRAM",
+    "incremental_memory": "difference inside a fresh process around a bounded operation; not exclusive ownership or allocator accounting",
+    "materialization": "separate import/materialization envelope measured before fixture execution",
+    "transition": "StateMigrationManager call after source state has been seeded; not OS unload/startup downtime"
+  },
+  "status": "COMPLETE",
+  "structure_fingerprint": "639e398ba2f30fc24f37529036e3fdc461b1a1fb2768a1729ee93307e8f2eaeb",
+  "transition_run_count": 15,
+  "transition_runs": [
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "b49fce119b22f8e4b7983dcff80bcf85e8db3dbad3d96a39eede21c61eafce0c",
+      "exported_state_bytes": 96,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 96,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 552960,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35897344,
+        "rss_before_bytes": 35348480,
+        "rss_delta_bytes": 548864,
+        "sampled_peak_rss_bytes": 35901440,
+        "wall_time_ns": 30402200
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35344384,
+      "run_id": "transition-1-mission_analysis_low_power_full-to-mission_analysis_low_power_degraded",
+      "run_nonce": "e258fceb51c481fb4237c4bbec21719c",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+      "structure_fingerprint": "7a7dc5786f567b1ee86bcd5db60fcdbe3b87af56c9d9b2726339be0d0d9108b2",
+      "target": {
+        "capability_id": "mission.analysis.low_power.degraded",
+        "capability_version": "0.15.1",
+        "code_sha256": "f1a5ef9174951fa6e44760d6c4b9a9649cb0639404bc598f634beabcc27678b2",
+        "meta_sha256": "2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36020224,
+        "rss_before_bytes": 36012032,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 36040704,
+        "wall_time_ns": 1215700
+      },
+      "worker_instance_nonce": "0ea352065c59393719b182f89483278b",
+      "worker_pid": 14860
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "9283315209ed5fd851966a8abdae9f065be13aff7ec655b50b36606d9b78c5f5",
+      "exported_state_bytes": 99,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 99,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 430080,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35926016,
+        "rss_before_bytes": 35500032,
+        "rss_delta_bytes": 425984,
+        "sampled_peak_rss_bytes": 35930112,
+        "wall_time_ns": 36294500
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35495936,
+      "run_id": "transition-1-mission_analysis_low_power_minimal-to-mission_analysis_safe_state",
+      "run_nonce": "46428bc4bbe1c721c27c80962224ce61",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.minimal",
+        "capability_version": "0.15.1",
+        "code_sha256": "9fbc346874ffca2c171bb31eae293277fc71ebdb97fdf1fac5aff2926b719ab2",
+        "meta_sha256": "e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1"
+      },
+      "state_digest": "06e57028f38c8cbb55a610f44c63845808f2b03aba17ffd61aed1aafc08b3ba7",
+      "structure_fingerprint": "ab1ae46a1b9d4dffd3954b49860d9401f492a1eb548e07fceaaccbc9987e043e",
+      "target": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 36032512,
+        "rss_before_bytes": 36024320,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 36052992,
+        "wall_time_ns": 1187800
+      },
+      "worker_instance_nonce": "700b3b2708ea623e58251bc5af02ca3f",
+      "worker_pid": 12340
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "58319bf2112ad5071f5ab22c791bb1cd681742c27e6cb49a6689ff1db83c1d16",
+      "exported_state_bytes": 39,
+      "exported_type": "compression.progress.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 49,
+      "imported_type": "compression.progress.v2",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 634880,
+        "process_cpu_time_ns": 93750000,
+        "rss_after_bytes": 35950592,
+        "rss_before_bytes": 35315712,
+        "rss_delta_bytes": 634880,
+        "sampled_peak_rss_bytes": 35950592,
+        "wall_time_ns": 52508000
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35311616,
+      "run_id": "transition-1-compress_fast_stateful-to-compress_strong_stateful",
+      "run_nonce": "541e017210ea660ed9faa7454ac29ca8",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "compress.fast.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "3907ca15b949dd640469f9314f3356ab9b85b2aef6fd5d41ab8ab9536b6a3aaa",
+        "meta_sha256": "e7c2835ef27e5b4fc2c5a0760062f0cba97ff392a7c27cacd6a102a8f74d96c4"
+      },
+      "state_digest": "375403f0509beabefa60e9a8ab18f886613b7906ca7f15b9d2b587099601e1c3",
+      "structure_fingerprint": "b0e03a7839ac0ba58defb836a6005b371622a835f648a5c5fa4b68420dd75a83",
+      "target": {
+        "capability_id": "compress.strong.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07",
+        "meta_sha256": "8fa2b9e47bfd7ef3127d5cea2014eced721b88c4cccb96de1dff9935d6aa1b81"
+      },
+      "transformer": {
+        "capability_id": "state.compression_progress.v1_to_v2",
+        "capability_version": "0.5.0",
+        "code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+        "meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73"
+      },
+      "transition": {
+        "incremental_peak_rss_bytes": 20480,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36368384,
+        "rss_before_bytes": 36364288,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36384768,
+        "wall_time_ns": 1168800
+      },
+      "worker_instance_nonce": "63e21159b1ef755244d706db716385bf",
+      "worker_pid": 12064
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "f47e007a9604d359cac93b806b0b6d0d8ee0ec950750a6201b67f1069c0886bd",
+      "exported_state_bytes": 96,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 96,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 507904,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35930112,
+        "rss_before_bytes": 35426304,
+        "rss_delta_bytes": 503808,
+        "sampled_peak_rss_bytes": 35934208,
+        "wall_time_ns": 38522400
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35389440,
+      "run_id": "transition-2-mission_analysis_low_power_full-to-mission_analysis_low_power_degraded",
+      "run_nonce": "a944763ef52d71eab71df018d6159090",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+      "structure_fingerprint": "7a7dc5786f567b1ee86bcd5db60fcdbe3b87af56c9d9b2726339be0d0d9108b2",
+      "target": {
+        "capability_id": "mission.analysis.low_power.degraded",
+        "capability_version": "0.15.1",
+        "code_sha256": "f1a5ef9174951fa6e44760d6c4b9a9649cb0639404bc598f634beabcc27678b2",
+        "meta_sha256": "2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36065280,
+        "rss_before_bytes": 36061184,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36085760,
+        "wall_time_ns": 1211700
+      },
+      "worker_instance_nonce": "1b884465d1f8fa73408aafa04a1fad40",
+      "worker_pid": 6692
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "73016eacf610c2bd46a89bf40750472501608ca5974e13798e14df2bf8d7d72f",
+      "exported_state_bytes": 99,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 99,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 569344,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35971072,
+        "rss_before_bytes": 35405824,
+        "rss_delta_bytes": 565248,
+        "sampled_peak_rss_bytes": 35975168,
+        "wall_time_ns": 39151100
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35397632,
+      "run_id": "transition-2-mission_analysis_low_power_minimal-to-mission_analysis_safe_state",
+      "run_nonce": "6e0cb4a899a1966867f60b4850dc6934",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.minimal",
+        "capability_version": "0.15.1",
+        "code_sha256": "9fbc346874ffca2c171bb31eae293277fc71ebdb97fdf1fac5aff2926b719ab2",
+        "meta_sha256": "e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1"
+      },
+      "state_digest": "06e57028f38c8cbb55a610f44c63845808f2b03aba17ffd61aed1aafc08b3ba7",
+      "structure_fingerprint": "ab1ae46a1b9d4dffd3954b49860d9401f492a1eb548e07fceaaccbc9987e043e",
+      "target": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36110336,
+        "rss_before_bytes": 36106240,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36130816,
+        "wall_time_ns": 1107000
+      },
+      "worker_instance_nonce": "8311c6bdd5d5964b783880bf187631ae",
+      "worker_pid": 4064
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "eceaf1170c33f79c73e7b73f8016676c8c905157e28f2db0b35423660dcdb730",
+      "exported_state_bytes": 39,
+      "exported_type": "compression.progress.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 49,
+      "imported_type": "compression.progress.v2",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 626688,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35885056,
+        "rss_before_bytes": 35258368,
+        "rss_delta_bytes": 626688,
+        "sampled_peak_rss_bytes": 35885056,
+        "wall_time_ns": 46373600
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35254272,
+      "run_id": "transition-2-compress_fast_stateful-to-compress_strong_stateful",
+      "run_nonce": "f00b32c13eff06d35680591640d2c491",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "compress.fast.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "3907ca15b949dd640469f9314f3356ab9b85b2aef6fd5d41ab8ab9536b6a3aaa",
+        "meta_sha256": "e7c2835ef27e5b4fc2c5a0760062f0cba97ff392a7c27cacd6a102a8f74d96c4"
+      },
+      "state_digest": "375403f0509beabefa60e9a8ab18f886613b7906ca7f15b9d2b587099601e1c3",
+      "structure_fingerprint": "b0e03a7839ac0ba58defb836a6005b371622a835f648a5c5fa4b68420dd75a83",
+      "target": {
+        "capability_id": "compress.strong.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07",
+        "meta_sha256": "8fa2b9e47bfd7ef3127d5cea2014eced721b88c4cccb96de1dff9935d6aa1b81"
+      },
+      "transformer": {
+        "capability_id": "state.compression_progress.v1_to_v2",
+        "capability_version": "0.5.0",
+        "code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+        "meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73"
+      },
+      "transition": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36315136,
+        "rss_before_bytes": 36311040,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36335616,
+        "wall_time_ns": 1221000
+      },
+      "worker_instance_nonce": "dc14f09cb81b7cd015a0ac1a1bb39b22",
+      "worker_pid": 11116
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "743b33da808b74b431733efe745575aaa143c3cd8cb0d26270775bde1553c989",
+      "exported_state_bytes": 96,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 96,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 520192,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 36159488,
+        "rss_before_bytes": 35639296,
+        "rss_delta_bytes": 520192,
+        "sampled_peak_rss_bytes": 36159488,
+        "wall_time_ns": 40688700
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35635200,
+      "run_id": "transition-3-mission_analysis_low_power_full-to-mission_analysis_low_power_degraded",
+      "run_nonce": "7d3c18f348adf2b77307e750be53c979",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+      "structure_fingerprint": "7a7dc5786f567b1ee86bcd5db60fcdbe3b87af56c9d9b2726339be0d0d9108b2",
+      "target": {
+        "capability_id": "mission.analysis.low_power.degraded",
+        "capability_version": "0.15.1",
+        "code_sha256": "f1a5ef9174951fa6e44760d6c4b9a9649cb0639404bc598f634beabcc27678b2",
+        "meta_sha256": "2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 36864,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36302848,
+        "rss_before_bytes": 36290560,
+        "rss_delta_bytes": 12288,
+        "sampled_peak_rss_bytes": 36327424,
+        "wall_time_ns": 1163300
+      },
+      "worker_instance_nonce": "046a0f11ea8a8c4f4a4ef25ef03904c8",
+      "worker_pid": 16880
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "6d306c9b6dbb825d121b812e357202c4a99d5311ee2273c3afc3665fb0823c11",
+      "exported_state_bytes": 99,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 99,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 540672,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35942400,
+        "rss_before_bytes": 35401728,
+        "rss_delta_bytes": 540672,
+        "sampled_peak_rss_bytes": 35942400,
+        "wall_time_ns": 18319300
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35397632,
+      "run_id": "transition-3-mission_analysis_low_power_minimal-to-mission_analysis_safe_state",
+      "run_nonce": "3626d862e9cb25bde7f404cee7358411",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.minimal",
+        "capability_version": "0.15.1",
+        "code_sha256": "9fbc346874ffca2c171bb31eae293277fc71ebdb97fdf1fac5aff2926b719ab2",
+        "meta_sha256": "e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1"
+      },
+      "state_digest": "06e57028f38c8cbb55a610f44c63845808f2b03aba17ffd61aed1aafc08b3ba7",
+      "structure_fingerprint": "ab1ae46a1b9d4dffd3954b49860d9401f492a1eb548e07fceaaccbc9987e043e",
+      "target": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36089856,
+        "rss_before_bytes": 36077568,
+        "rss_delta_bytes": 12288,
+        "sampled_peak_rss_bytes": 36106240,
+        "wall_time_ns": 893100
+      },
+      "worker_instance_nonce": "b6f17984e1f54ce108c97d7e4cc0f5b9",
+      "worker_pid": 11944
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "8d665691a3a37231a62330b29031fcd0bc35827c4d3aa67acf36fde1a7cd0058",
+      "exported_state_bytes": 39,
+      "exported_type": "compression.progress.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 49,
+      "imported_type": "compression.progress.v2",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 524288,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35778560,
+        "rss_before_bytes": 35258368,
+        "rss_delta_bytes": 520192,
+        "sampled_peak_rss_bytes": 35782656,
+        "wall_time_ns": 45955800
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35254272,
+      "run_id": "transition-3-compress_fast_stateful-to-compress_strong_stateful",
+      "run_nonce": "2a321089386a60b50b54756be266ab0e",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "compress.fast.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "3907ca15b949dd640469f9314f3356ab9b85b2aef6fd5d41ab8ab9536b6a3aaa",
+        "meta_sha256": "e7c2835ef27e5b4fc2c5a0760062f0cba97ff392a7c27cacd6a102a8f74d96c4"
+      },
+      "state_digest": "375403f0509beabefa60e9a8ab18f886613b7906ca7f15b9d2b587099601e1c3",
+      "structure_fingerprint": "b0e03a7839ac0ba58defb836a6005b371622a835f648a5c5fa4b68420dd75a83",
+      "target": {
+        "capability_id": "compress.strong.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07",
+        "meta_sha256": "8fa2b9e47bfd7ef3127d5cea2014eced721b88c4cccb96de1dff9935d6aa1b81"
+      },
+      "transformer": {
+        "capability_id": "state.compression_progress.v1_to_v2",
+        "capability_version": "0.5.0",
+        "code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+        "meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73"
+      },
+      "transition": {
+        "incremental_peak_rss_bytes": 20480,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36192256,
+        "rss_before_bytes": 36192256,
+        "rss_delta_bytes": 0,
+        "sampled_peak_rss_bytes": 36212736,
+        "wall_time_ns": 1092900
+      },
+      "worker_instance_nonce": "d6a8b03b61cb486fee24a953b5767833",
+      "worker_pid": 18532
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "60b8c36817eb28d00a5346347e60554bd07277e4f7dfb44c41379b8d585793ca",
+      "exported_state_bytes": 96,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 96,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 503808,
+        "process_cpu_time_ns": 31250000,
+        "rss_after_bytes": 35741696,
+        "rss_before_bytes": 35241984,
+        "rss_delta_bytes": 499712,
+        "sampled_peak_rss_bytes": 35745792,
+        "wall_time_ns": 35735100
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35237888,
+      "run_id": "transition-4-mission_analysis_low_power_full-to-mission_analysis_low_power_degraded",
+      "run_nonce": "482b9694a78d0734fd4ab5f3ffe76c1e",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+      "structure_fingerprint": "7a7dc5786f567b1ee86bcd5db60fcdbe3b87af56c9d9b2726339be0d0d9108b2",
+      "target": {
+        "capability_id": "mission.analysis.low_power.degraded",
+        "capability_version": "0.15.1",
+        "code_sha256": "f1a5ef9174951fa6e44760d6c4b9a9649cb0639404bc598f634beabcc27678b2",
+        "meta_sha256": "2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 15625000,
+        "rss_after_bytes": 35876864,
+        "rss_before_bytes": 35872768,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 35901440,
+        "wall_time_ns": 1207000
+      },
+      "worker_instance_nonce": "adf4b50c8c18127f1b85f64c36a54dd1",
+      "worker_pid": 16800
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "c0e774a09d6de2862a2cd0f25f6c8fa8a1258f7c885da1c3ceabeccdb56d7477",
+      "exported_state_bytes": 99,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 99,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 516096,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35913728,
+        "rss_before_bytes": 35401728,
+        "rss_delta_bytes": 512000,
+        "sampled_peak_rss_bytes": 35917824,
+        "wall_time_ns": 38386500
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35397632,
+      "run_id": "transition-4-mission_analysis_low_power_minimal-to-mission_analysis_safe_state",
+      "run_nonce": "c90b1ef0f6dbefdf8090c18caddf55c6",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.minimal",
+        "capability_version": "0.15.1",
+        "code_sha256": "9fbc346874ffca2c171bb31eae293277fc71ebdb97fdf1fac5aff2926b719ab2",
+        "meta_sha256": "e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1"
+      },
+      "state_digest": "06e57028f38c8cbb55a610f44c63845808f2b03aba17ffd61aed1aafc08b3ba7",
+      "structure_fingerprint": "ab1ae46a1b9d4dffd3954b49860d9401f492a1eb548e07fceaaccbc9987e043e",
+      "target": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 24576,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36040704,
+        "rss_before_bytes": 36036608,
+        "rss_delta_bytes": 4096,
+        "sampled_peak_rss_bytes": 36061184,
+        "wall_time_ns": 1171500
+      },
+      "worker_instance_nonce": "f56a3c8a6bf2808f1d61f81728f0d93e",
+      "worker_pid": 22800
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "f395966eb80b2b8fb03c34382fa545190245d9f98a7c6412709dbd496fad7e4a",
+      "exported_state_bytes": 39,
+      "exported_type": "compression.progress.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 49,
+      "imported_type": "compression.progress.v2",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 749568,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35831808,
+        "rss_before_bytes": 35090432,
+        "rss_delta_bytes": 741376,
+        "sampled_peak_rss_bytes": 35840000,
+        "wall_time_ns": 46707000
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35082240,
+      "run_id": "transition-4-compress_fast_stateful-to-compress_strong_stateful",
+      "run_nonce": "a7fc0e1ed0341c5a8e364297c705273c",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "compress.fast.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "3907ca15b949dd640469f9314f3356ab9b85b2aef6fd5d41ab8ab9536b6a3aaa",
+        "meta_sha256": "e7c2835ef27e5b4fc2c5a0760062f0cba97ff392a7c27cacd6a102a8f74d96c4"
+      },
+      "state_digest": "375403f0509beabefa60e9a8ab18f886613b7906ca7f15b9d2b587099601e1c3",
+      "structure_fingerprint": "b0e03a7839ac0ba58defb836a6005b371622a835f648a5c5fa4b68420dd75a83",
+      "target": {
+        "capability_id": "compress.strong.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07",
+        "meta_sha256": "8fa2b9e47bfd7ef3127d5cea2014eced721b88c4cccb96de1dff9935d6aa1b81"
+      },
+      "transformer": {
+        "capability_id": "state.compression_progress.v1_to_v2",
+        "capability_version": "0.5.0",
+        "code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+        "meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73"
+      },
+      "transition": {
+        "incremental_peak_rss_bytes": 20480,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36241408,
+        "rss_before_bytes": 36241408,
+        "rss_delta_bytes": 0,
+        "sampled_peak_rss_bytes": 36261888,
+        "wall_time_ns": 1141700
+      },
+      "worker_instance_nonce": "2b09e31db5cde916b1ab2cbb2da9a469",
+      "worker_pid": 6036
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "48377a1f312598c5c16ed1f9716f4930311cb367363d97cc418dc5b1fdf3be23",
+      "exported_state_bytes": 96,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 96,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 606208,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35717120,
+        "rss_before_bytes": 35115008,
+        "rss_delta_bytes": 602112,
+        "sampled_peak_rss_bytes": 35721216,
+        "wall_time_ns": 41609700
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35110912,
+      "run_id": "transition-5-mission_analysis_low_power_full-to-mission_analysis_low_power_degraded",
+      "run_nonce": "e1ad3070fa04f589a4ce0a8f220a0e32",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.full",
+        "capability_version": "0.15.1",
+        "code_sha256": "187cb4c215367a5cb5d7918a96150bb4257248d7fdb25265ae1d2b7d7a49f1d1",
+        "meta_sha256": "13c7d56f2af4a1b2f39c7c938e8693bec23e19185a53164a4f3d731cb66c7e6b"
+      },
+      "state_digest": "738a31a0c25ec37e9c71906d0a84d77a6649a4408db9444eca8fd80d1fd96699",
+      "structure_fingerprint": "7a7dc5786f567b1ee86bcd5db60fcdbe3b87af56c9d9b2726339be0d0d9108b2",
+      "target": {
+        "capability_id": "mission.analysis.low_power.degraded",
+        "capability_version": "0.15.1",
+        "code_sha256": "f1a5ef9174951fa6e44760d6c4b9a9649cb0639404bc598f634beabcc27678b2",
+        "meta_sha256": "2b01a56b8e4221ecb06667e3dc1f10fa6aed61b55cbd931bef213545a9fc63e6"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 28672,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35864576,
+        "rss_before_bytes": 35856384,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 35885056,
+        "wall_time_ns": 1126700
+      },
+      "worker_instance_nonce": "8f064a56366d9d30cf08b04a0ff11c55",
+      "worker_pid": 22960
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "3fff50cede3c1c10e7ef1ce8b435756e766f7fb4ac35cd2e0c1a8a0a274bad1a",
+      "exported_state_bytes": 99,
+      "exported_type": "edge.mission.analysis_state.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 99,
+      "imported_type": "edge.mission.analysis_state.v1",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 499712,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35794944,
+        "rss_before_bytes": 35299328,
+        "rss_delta_bytes": 495616,
+        "sampled_peak_rss_bytes": 35799040,
+        "wall_time_ns": 38320000
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35295232,
+      "run_id": "transition-5-mission_analysis_low_power_minimal-to-mission_analysis_safe_state",
+      "run_nonce": "631ef6df8944c54f7b097e20bd2f4e26",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "mission.analysis.low_power.minimal",
+        "capability_version": "0.15.1",
+        "code_sha256": "9fbc346874ffca2c171bb31eae293277fc71ebdb97fdf1fac5aff2926b719ab2",
+        "meta_sha256": "e289aa1d731b9dd7652f9900b4784e2ec96ef04ccc94b5d53384f9c7aa8155d1"
+      },
+      "state_digest": "06e57028f38c8cbb55a610f44c63845808f2b03aba17ffd61aed1aafc08b3ba7",
+      "structure_fingerprint": "ab1ae46a1b9d4dffd3954b49860d9401f492a1eb548e07fceaaccbc9987e043e",
+      "target": {
+        "capability_id": "mission.analysis.safe_state",
+        "capability_version": "0.15.1",
+        "code_sha256": "202bdd46c1d8b40596ff03abe9725d7f07fa9109444bf43d26c483909eb73e17",
+        "meta_sha256": "ecef45ed9fc459213450e56d9f2bde6e6f7df20347c728871e9dd328b64c4dc5"
+      },
+      "transformer": null,
+      "transition": {
+        "incremental_peak_rss_bytes": 32768,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 35942400,
+        "rss_before_bytes": 35934208,
+        "rss_delta_bytes": 8192,
+        "sampled_peak_rss_bytes": 35966976,
+        "wall_time_ns": 1157100
+      },
+      "worker_instance_nonce": "9043a758751477ec6bc12bc643eb97c4",
+      "worker_pid": 10412
+    },
+    {
+      "authority": "observational_non_authoritative",
+      "evidence_fingerprint": "a50dbf0e24b6f91d5e3a8a0fd4393a20ef79510cfac1e9bee95923d0dd9451c0",
+      "exported_state_bytes": 39,
+      "exported_type": "compression.progress.v1",
+      "fixture_fingerprint": "86a1c97a91c01f420356c970551dd108c1473744adce1ae9fc871e62da6f13b9",
+      "imported_state_bytes": 49,
+      "imported_type": "compression.progress.v2",
+      "kind": "transition",
+      "materialization": {
+        "incremental_peak_rss_bytes": 512000,
+        "process_cpu_time_ns": 46875000,
+        "rss_after_bytes": 35983360,
+        "rss_before_bytes": 35471360,
+        "rss_delta_bytes": 512000,
+        "sampled_peak_rss_bytes": 35983360,
+        "wall_time_ns": 46497100
+      },
+      "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+      "process_baseline_rss_bytes": 35467264,
+      "run_id": "transition-5-compress_fast_stateful-to-compress_strong_stateful",
+      "run_nonce": "7056b6e3dc7662fa90b5e725af9f3ed6",
+      "schema": "gestaltwandler.transition_isolation_run.v1",
+      "source": {
+        "capability_id": "compress.fast.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "3907ca15b949dd640469f9314f3356ab9b85b2aef6fd5d41ab8ab9536b6a3aaa",
+        "meta_sha256": "e7c2835ef27e5b4fc2c5a0760062f0cba97ff392a7c27cacd6a102a8f74d96c4"
+      },
+      "state_digest": "375403f0509beabefa60e9a8ab18f886613b7906ca7f15b9d2b587099601e1c3",
+      "structure_fingerprint": "b0e03a7839ac0ba58defb836a6005b371622a835f648a5c5fa4b68420dd75a83",
+      "target": {
+        "capability_id": "compress.strong.stateful",
+        "capability_version": "0.5.1",
+        "code_sha256": "ca7eb488209f6a5412d896ad3cf4215e35b02498d3aa396b8f4a888ec0b3dc07",
+        "meta_sha256": "8fa2b9e47bfd7ef3127d5cea2014eced721b88c4cccb96de1dff9935d6aa1b81"
+      },
+      "transformer": {
+        "capability_id": "state.compression_progress.v1_to_v2",
+        "capability_version": "0.5.0",
+        "code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+        "meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73"
+      },
+      "transition": {
+        "incremental_peak_rss_bytes": 20480,
+        "process_cpu_time_ns": 0,
+        "rss_after_bytes": 36405248,
+        "rss_before_bytes": 36405248,
+        "rss_delta_bytes": 0,
+        "sampled_peak_rss_bytes": 36425728,
+        "wall_time_ns": 1097900
+      },
+      "worker_instance_nonce": "99d06fe7cb90a1df7236a04a4e2abcb3",
+      "worker_pid": 7936
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+schema: gestaltwandler.gw028_reference_signers.v1
+signers:
+- adapter_id: gw028.connectivity_policy.reference.v1
+  private_key_b64: m2+qi2PQr7s9g5YyngCtH/iy5z9Fey9GS7JTtXq1+vE=
+  reference_test_fixture_only: true
+- adapter_id: gw028.platform_availability.reference.v1
+  private_key_b64: FRbIWpGs8gtlnQOrimuPNiFqIouC4hugd20fZRmr2rM=
+  reference_test_fixture_only: true
+- adapter_id: gw028.resource_budget.reference.v1
+  private_key_b64: JEARudDaBOsJqqS2pF2y2ufrlWXIxXGfNlkxDCihClk=
+  reference_test_fixture_only: true

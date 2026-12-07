@@ -1,0 +1,41 @@
+capability:
+  id: compress.unstable_strong
+  version: 0.3.0
+  kind: transform
+  purpose: Demonstrate a real primary compression capability with declared fallback
+  provides:
+  - compressed_data
+  requires:
+  - raw_data
+  input_ports:
+  - name: data
+    type: data.bytes.raw.v1
+    runtime: bytes
+  output_ports:
+  - name: compressed
+    type: data.bytes.zlib.v1
+    runtime: bytes
+  context_inputs:
+  - name: simulate_primary_failure
+    runtime: boolean
+    required: false
+  - name: simulate_primary_timeout
+    runtime: boolean
+    required: false
+  fallback:
+    capability: compress.fast
+    when:
+    - exception
+    - timeout
+  implementation: gestaltwandler.implementations:compress_unstable_strong
+  resources:
+    cpu_cost: 1.2
+    storage_factor: 0.28
+  invariants:
+  - lossless_compression
+  - fallback_must_receive_original_stage_input
+  code_sha256: db649643c9221d063e4416d560a6f6901bc4705455bbffedda191ff4408a8e3e
+  owner: gestaltwandler-core
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-003
+  current_work: GW-003 Fallback Morph

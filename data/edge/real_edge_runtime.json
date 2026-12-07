@@ -1,0 +1,201 @@
+{
+  "budget_catalog_fingerprint": "0f772fe6cd0a207ac0ae8e092b3f37a90e5cb73cf98f6bd5460601d3aef58e69",
+  "compact_capability_count": 6,
+  "compact_dna_fingerprint": "501d1e696c5ffbd0cf6a4b8e106d4944b30b7f4a265b7a56586c1ec927c01a53",
+  "compact_registry_sha256": "91f8ba0bd56e00fc080974e634692a3211cf4fd5c68649ce8f578e1c6d433c88",
+  "decision_fingerprint": "4d9fa1a9d04490009d68b7aeb3ea28e7ad73b91e12eac3a11425bdbe64eeb54b",
+  "goal_sha256": "baffe09a16e34ca7e71d0338f7170593898e96e3f41d316d43a7be565859342c",
+  "high": {
+    "gestalt": [
+      "edge.payload.source",
+      "edge.analysis.rich_gpu",
+      "edge.result.sink"
+    ],
+    "materialized_after_execution": [
+      "edge.analysis.rich_gpu",
+      "edge.payload.source",
+      "edge.result.sink"
+    ],
+    "materialized_before_execution": [],
+    "profile": {
+      "cpu_budget_units": 8.0,
+      "energy_budget_j": 50.0,
+      "gpu_available": true,
+      "id": "edge.high",
+      "network_available": false,
+      "offline_required": true,
+      "ram_budget_mb": 16384.0,
+      "storage_budget_mb": 4096.0
+    },
+    "receipt": {
+      "accepted": true,
+      "byte_count": 133000,
+      "mode": "rich_gpu",
+      "quality": 0.97,
+      "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+    },
+    "selection": {
+      "evaluations": [
+        {
+          "capability_id": "edge.analysis.balanced_cpu",
+          "cpu_units": 3.0,
+          "energy_j": 8.4,
+          "feasible": true,
+          "quality_estimate": 0.9,
+          "ram_peak_mb": 1200.0,
+          "rejection_reasons": [],
+          "requires_gpu": false,
+          "requires_network": false,
+          "resident_storage_mb": 320.0,
+          "score": 89.305632812
+        },
+        {
+          "capability_id": "edge.analysis.cloud",
+          "cpu_units": 0.5,
+          "energy_j": 1.4,
+          "feasible": false,
+          "quality_estimate": 0.99,
+          "ram_peak_mb": 256.0,
+          "rejection_reasons": [
+            "network_unavailable",
+            "offline_policy_violation"
+          ],
+          "requires_gpu": false,
+          "requires_network": true,
+          "resident_storage_mb": 60.0,
+          "score": null
+        },
+        {
+          "capability_id": "edge.analysis.minimal_cpu",
+          "cpu_units": 1.0,
+          "energy_j": 2.9,
+          "feasible": true,
+          "quality_estimate": 0.82,
+          "ram_peak_mb": 384.0,
+          "rejection_reasons": [],
+          "requires_gpu": false,
+          "requires_network": false,
+          "resident_storage_mb": 80.0,
+          "score": 81.77403125
+        },
+        {
+          "capability_id": "edge.analysis.rich_gpu",
+          "cpu_units": 6.0,
+          "energy_j": 18.4,
+          "feasible": true,
+          "quality_estimate": 0.97,
+          "ram_peak_mb": 4096.0,
+          "rejection_reasons": [],
+          "requires_gpu": true,
+          "requires_network": false,
+          "resident_storage_mb": 920.0,
+          "score": 95.407390625
+        }
+      ],
+      "fingerprint": "25aab7646959f8332ba6179fa0bcc8a50dadfabb4956517391d6be235a37b625",
+      "selected_capability": "edge.analysis.rich_gpu"
+    }
+  },
+  "input_sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859",
+  "low": {
+    "gestalt": [
+      "edge.payload.source",
+      "edge.analysis.minimal_cpu",
+      "edge.result.sink"
+    ],
+    "materialized_after_execution": [
+      "edge.analysis.minimal_cpu",
+      "edge.payload.source",
+      "edge.result.sink"
+    ],
+    "materialized_before_execution": [],
+    "profile": {
+      "cpu_budget_units": 1.5,
+      "energy_budget_j": 4.0,
+      "gpu_available": false,
+      "id": "edge.low",
+      "network_available": false,
+      "offline_required": true,
+      "ram_budget_mb": 2048.0,
+      "storage_budget_mb": 512.0
+    },
+    "receipt": {
+      "accepted": true,
+      "byte_count": 133000,
+      "mode": "minimal_cpu",
+      "quality": 0.82,
+      "sha256": "c2d67271152f20035aaba742aafd5660051db1e119a5872a96decfedc6f17859"
+    },
+    "selection": {
+      "evaluations": [
+        {
+          "capability_id": "edge.analysis.balanced_cpu",
+          "cpu_units": 3.0,
+          "energy_j": 8.4,
+          "feasible": false,
+          "quality_estimate": 0.9,
+          "ram_peak_mb": 1200.0,
+          "rejection_reasons": [
+            "cpu_budget_exceeded",
+            "energy_budget_exceeded"
+          ],
+          "requires_gpu": false,
+          "requires_network": false,
+          "resident_storage_mb": 320.0,
+          "score": null
+        },
+        {
+          "capability_id": "edge.analysis.cloud",
+          "cpu_units": 0.5,
+          "energy_j": 1.4,
+          "feasible": false,
+          "quality_estimate": 0.99,
+          "ram_peak_mb": 256.0,
+          "rejection_reasons": [
+            "network_unavailable",
+            "offline_policy_violation"
+          ],
+          "requires_gpu": false,
+          "requires_network": true,
+          "resident_storage_mb": 60.0,
+          "score": null
+        },
+        {
+          "capability_id": "edge.analysis.minimal_cpu",
+          "cpu_units": 1.0,
+          "energy_j": 2.9,
+          "feasible": true,
+          "quality_estimate": 0.82,
+          "ram_peak_mb": 384.0,
+          "rejection_reasons": [],
+          "requires_gpu": false,
+          "requires_network": false,
+          "resident_storage_mb": 80.0,
+          "score": 80.264583333
+        },
+        {
+          "capability_id": "edge.analysis.rich_gpu",
+          "cpu_units": 6.0,
+          "energy_j": 18.4,
+          "feasible": false,
+          "quality_estimate": 0.97,
+          "ram_peak_mb": 4096.0,
+          "rejection_reasons": [
+            "cpu_budget_exceeded",
+            "energy_budget_exceeded",
+            "gpu_unavailable",
+            "ram_budget_exceeded",
+            "storage_budget_exceeded"
+          ],
+          "requires_gpu": true,
+          "requires_network": false,
+          "resident_storage_mb": 920.0,
+          "score": null
+        }
+      ],
+      "fingerprint": "46d62ba55dc5947ae216f3fe8154b7f8db633400833a94862418d843e3eece03",
+      "selected_capability": "edge.analysis.minimal_cpu"
+    }
+  },
+  "schema": "gestaltwandler.edge_demonstrator.v2"
+}

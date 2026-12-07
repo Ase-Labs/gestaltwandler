@@ -1,0 +1,4 @@
+schema: gestaltwandler.evidence_profile_scope.v2
+workload_class: recovery.reference_mission.v1
+environment_class: local.python.process_observer.v1
+source_mission_id: edge.recovery.reference.v1

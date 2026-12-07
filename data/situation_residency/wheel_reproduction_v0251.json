@@ -1,0 +1,23 @@
+{
+  "canonical_freshness_identical": true,
+  "final_state_identical": true,
+  "fingerprint": "82b84804e300f6928330cc859fe3e2ee4e10a3d09f1ad624583f189e88910ab5",
+  "full_reference_identical": false,
+  "hard_feasible_cohorts_identical": true,
+  "note": "Full reference fingerprints contain run-specific worker PID/nonce data; structural multi-profile mission semantics are the reproducible authority.",
+  "parent_gw024_binding_identical": true,
+  "physical_eviction_sequence_identical": true,
+  "policy_identical": true,
+  "profile_sequence_identical": true,
+  "reload_generation_sequence_identical": true,
+  "schema": "gestaltwandler.gw025_wheel_reproduction.v2",
+  "selection_sequence_identical": true,
+  "source_reference_fingerprint": "7af0808e4bb9d3657fc344569f7cac09a5d639486cb5388474574370c412fe29",
+  "source_structural_fingerprint": "4bc707879456659c61f33e475f6a77d1862512cffc8e25e62b0358dcfc08adcb",
+  "source_tests": "399/399 passed",
+  "structural_identical": true,
+  "version": "0.25.1",
+  "wheel_reference_fingerprint": "75c3737a3b1212e452e34cbdce01196359339cecc580e9805c6c6912c3785242",
+  "wheel_structural_fingerprint": "4bc707879456659c61f33e475f6a77d1862512cffc8e25e62b0358dcfc08adcb",
+  "wheel_tests": "399/399 passed"
+}

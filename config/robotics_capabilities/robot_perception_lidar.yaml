@@ -1,0 +1,23 @@
+capability:
+  id: robot.perception.lidar
+  version: 0.13.0
+  kind: transform
+  purpose: Primary obstacle perception using LiDAR in the GW-013 closed-world robot simulation
+  provides: [robot_perception]
+  requires: [robot_sensor_snapshot]
+  input_ports:
+    - {name: snapshot, type: robot.sensor.snapshot.v1, runtime: mapping}
+  output_ports:
+    - {name: perception, type: robot.perception.v1, runtime: mapping}
+  context_inputs: []
+  fallback:
+    capability: robot.perception.stereo
+    when: [hardware_loss]
+  implementation: gestaltwandler.robotics_implementations:perceive_lidar
+  code_sha256: dabdc87269f6f3a9eaca53fb50e9fa371d896112b013f4133726ab098966a61b
+  resources: {cpu_cost: 0.55, storage_factor: 1.0}
+  owner: robotics-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-013
+  current_work: GW-013 Robotics Demonstrator
+  invariants: [typed_perception_contract, obstacle_awareness_preserved]

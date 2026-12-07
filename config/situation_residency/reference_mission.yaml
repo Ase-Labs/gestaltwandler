@@ -1,0 +1,92 @@
+schema: gestaltwandler.gw025_situation_physical_residency_mission.v1
+mission_id: situation_physical_residency.reference.v1
+cycles:
+- cycle: 1
+  event: nominal_gpu_start
+  observation_class: nominal
+  profile_id: mission.nominal_gpu
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+    mission.analysis.rich_gpu: 1
+- cycle: 2
+  event: gpu_lost
+  observation_class: gpu_lost
+  profile_id: mission.gpu_lost
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 1
+    mission.analysis.low_power.full: 0
+- cycle: 3
+  event: energy_low
+  observation_class: low_energy
+  profile_id: mission.low_energy
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.low_power.full: 2
+- cycle: 4
+  event: nominal_window_analysis_paused
+  observation_class: nominal_pause
+  profile_id: mission.nominal_gpu
+  analysis_required: false
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+    mission.analysis.rich_gpu: 0
+- cycle: 5
+  event: gpu_lost_window_analysis_paused
+  observation_class: gpu_lost_pause
+  profile_id: mission.gpu_lost
+  analysis_required: false
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+- cycle: 6
+  event: low_energy_resume
+  observation_class: low_energy
+  profile_id: mission.low_energy
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.low_power.full: 2
+- cycle: 7
+  event: low_energy_continue
+  observation_class: low_energy
+  profile_id: mission.low_energy
+  analysis_required: true
+  horizon_cycles: 2
+  expected_additional_uses:
+    mission.analysis.low_power.full: 1
+- cycle: 8
+  event: gpu_returns_nominal
+  observation_class: nominal_recovery
+  profile_id: mission.nominal_gpu
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+    mission.analysis.rich_gpu: 1
+- cycle: 9
+  event: gpu_lost_again
+  observation_class: gpu_lost_again
+  profile_id: mission.gpu_lost
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 1
+    mission.analysis.low_power.full: 0
+- cycle: 10
+  event: energy_low_again
+  observation_class: low_energy_again
+  profile_id: mission.low_energy
+  analysis_required: true
+  horizon_cycles: 2
+  expected_additional_uses:
+    mission.analysis.low_power.full: 1

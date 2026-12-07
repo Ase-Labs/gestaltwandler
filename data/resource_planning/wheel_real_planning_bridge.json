@@ -1,0 +1,494 @@
+{
+  "application_context_fingerprint": "be12246a9b5d421b2677c269a513545b874dcf7638d37066744a2ba4229bb034",
+  "application_scope_fingerprint": "b3dbb648e360ea669967e04161fb18fb869de6df2c65443b3a15cdcd6b997826",
+  "authority": "ranking_only",
+  "balanced_and_low_power_materialized": {
+    "decision": {
+      "application_context_fingerprint": "be12246a9b5d421b2677c269a513545b874dcf7638d37066744a2ba4229bb034",
+      "application_scope_fingerprint": "b3dbb648e360ea669967e04161fb18fb869de6df2c65443b3a15cdcd6b997826",
+      "base_resolution_fingerprint": "1f95acf0be1234db60750f483ec8a226e37051d055f22579ae87bfb6dd4af516",
+      "base_selected": "mission.analysis.balanced_cpu",
+      "budget_catalog_fingerprint": "67d72f3acbc1d24225311d824978b57f082a088d5b1c2c412ad073e58286a2eb",
+      "capability_dimensions_enabled": true,
+      "contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+      "current_analysis": null,
+      "evaluations": [
+        {
+          "base": {
+            "capability_id": "mission.analysis.balanced_cpu",
+            "cpu_units": 3.0,
+            "energy_j": 8.4,
+            "feasible": true,
+            "quality_estimate": 0.9,
+            "ram_peak_mb": 2048.0,
+            "rejection_reasons": [],
+            "requires_gpu": false,
+            "requires_network": false,
+            "resident_storage_mb": 420.0,
+            "score": 88.374921875
+          },
+          "calibrated_score": 87.660636161,
+          "capability_signal": {
+            "applied_dimensions": [
+              "observed.materialization.incremental_working_set",
+              "observed.execution.wall_time",
+              "observed.execution.incremental_working_set"
+            ],
+            "capability_id": "mission.analysis.balanced_cpu",
+            "exact_profile_available": true,
+            "materialization_required": false,
+            "normalized": {
+              "observed.execution.incremental_working_set": 0.857142857,
+              "observed.execution.wall_time": 1.0,
+              "observed.materialization.incremental_working_set": 0.0
+            },
+            "penalty": 0.714285714,
+            "raw_p95": {
+              "execution_incremental_peak_rss_bytes": 24576,
+              "execution_wall_time_ns": 2255800,
+              "materialization_incremental_peak_rss_bytes": 528384
+            }
+          },
+          "transition_signal": null
+        },
+        {
+          "base": {
+            "capability_id": "mission.analysis.low_power.full",
+            "cpu_units": 1.0,
+            "energy_j": 3.4,
+            "feasible": true,
+            "quality_estimate": 0.86,
+            "ram_peak_mb": 512.0,
+            "rejection_reasons": [],
+            "requires_gpu": false,
+            "requires_network": false,
+            "resident_storage_mb": 100.0,
+            "score": 85.468671875
+          },
+          "calibrated_score": 84.785233627,
+          "capability_signal": {
+            "applied_dimensions": [
+              "observed.materialization.incremental_working_set",
+              "observed.execution.wall_time",
+              "observed.execution.incremental_working_set"
+            ],
+            "capability_id": "mission.analysis.low_power.full",
+            "exact_profile_available": true,
+            "materialization_required": false,
+            "normalized": {
+              "observed.execution.incremental_working_set": 1.0,
+              "observed.execution.wall_time": 0.866876496,
+              "observed.materialization.incremental_working_set": 0.0
+            },
+            "penalty": 0.683438248,
+            "raw_p95": {
+              "execution_incremental_peak_rss_bytes": 28672,
+              "execution_wall_time_ns": 1955500,
+              "materialization_incremental_peak_rss_bytes": 581632
+            }
+          },
+          "transition_signal": null
+        },
+        {
+          "base": {
+            "capability_id": "mission.analysis.rich_gpu",
+            "cpu_units": 6.0,
+            "energy_j": 18.4,
+            "feasible": false,
+            "quality_estimate": 0.97,
+            "ram_peak_mb": 4096.0,
+            "rejection_reasons": [
+              "cpu_budget_exceeded",
+              "gpu_unavailable"
+            ],
+            "requires_gpu": true,
+            "requires_network": false,
+            "resident_storage_mb": 920.0,
+            "score": null
+          },
+          "calibrated_score": null,
+          "capability_signal": {
+            "applied_dimensions": [],
+            "capability_id": "mission.analysis.rich_gpu",
+            "exact_profile_available": false,
+            "materialization_required": true,
+            "normalized": {},
+            "penalty": 0.0,
+            "raw_p95": {}
+          },
+          "transition_signal": null
+        }
+      ],
+      "fingerprint": "65f9505dcf148d349551e7957493ac188ea6f230a4e170548338de879c7d7e07",
+      "goal_sha256": "27f02fdf0528de1cbe4b009af5e67691c25d6640f0b7bb904f5d57be50bb9841",
+      "materialized_ids": [
+        "mission.analysis.balanced_cpu",
+        "mission.analysis.low_power.full"
+      ],
+      "profile": {
+        "cpu_budget_units": 4.0,
+        "energy_budget_j": 20.0,
+        "gpu_available": false,
+        "id": "mission.gpu_lost",
+        "network_available": true,
+        "offline_required": false,
+        "ram_budget_mb": 8192.0,
+        "storage_budget_mb": 2048.0
+      },
+      "profile_id": "mission.gpu_lost",
+      "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+      "schema": "gestaltwandler.gw021_resource_planning_decision.v2",
+      "selected_capability": "mission.analysis.balanced_cpu",
+      "source_evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+      "transformer_catalog_fingerprint": null,
+      "transition_dimensions_enabled": false
+    },
+    "materialized_ids": [
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full"
+    ]
+  },
+  "boundaries": {
+    "incremental_working_set_is_memory_ownership": false,
+    "may_change_hard_feasibility": false,
+    "may_change_qualification_authority": false,
+    "may_change_safety": false,
+    "observed_transition_values_may_replace_transition_cost_units": false,
+    "observed_values_may_replace_cpu_units": false,
+    "observed_values_may_replace_ram_peak_mb": false,
+    "transition_dimensions_require_complete_exact_pair_coverage": true
+  },
+  "cold": {
+    "application_context_fingerprint": "be12246a9b5d421b2677c269a513545b874dcf7638d37066744a2ba4229bb034",
+    "application_scope_fingerprint": "b3dbb648e360ea669967e04161fb18fb869de6df2c65443b3a15cdcd6b997826",
+    "base_resolution_fingerprint": "1f95acf0be1234db60750f483ec8a226e37051d055f22579ae87bfb6dd4af516",
+    "base_selected": "mission.analysis.balanced_cpu",
+    "budget_catalog_fingerprint": "67d72f3acbc1d24225311d824978b57f082a088d5b1c2c412ad073e58286a2eb",
+    "capability_dimensions_enabled": true,
+    "contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+    "current_analysis": null,
+    "evaluations": [
+      {
+        "base": {
+          "capability_id": "mission.analysis.balanced_cpu",
+          "cpu_units": 3.0,
+          "energy_j": 8.4,
+          "feasible": true,
+          "quality_estimate": 0.9,
+          "ram_peak_mb": 2048.0,
+          "rejection_reasons": [],
+          "requires_gpu": false,
+          "requires_network": false,
+          "resident_storage_mb": 420.0,
+          "score": 88.374921875
+        },
+        "calibrated_score": 84.026833345,
+        "capability_signal": {
+          "applied_dimensions": [
+            "observed.materialization.incremental_working_set",
+            "observed.execution.wall_time",
+            "observed.execution.incremental_working_set"
+          ],
+          "capability_id": "mission.analysis.balanced_cpu",
+          "exact_profile_available": true,
+          "materialization_required": true,
+          "normalized": {
+            "observed.execution.incremental_working_set": 0.857142857,
+            "observed.execution.wall_time": 1.0,
+            "observed.materialization.incremental_working_set": 0.908450704
+          },
+          "penalty": 4.34808853,
+          "raw_p95": {
+            "execution_incremental_peak_rss_bytes": 24576,
+            "execution_wall_time_ns": 2255800,
+            "materialization_incremental_peak_rss_bytes": 528384
+          }
+        },
+        "transition_signal": null
+      },
+      {
+        "base": {
+          "capability_id": "mission.analysis.low_power.full",
+          "cpu_units": 1.0,
+          "energy_j": 3.4,
+          "feasible": true,
+          "quality_estimate": 0.86,
+          "ram_peak_mb": 512.0,
+          "rejection_reasons": [],
+          "requires_gpu": false,
+          "requires_network": false,
+          "resident_storage_mb": 100.0,
+          "score": 85.468671875
+        },
+        "calibrated_score": 80.785233627,
+        "capability_signal": {
+          "applied_dimensions": [
+            "observed.materialization.incremental_working_set",
+            "observed.execution.wall_time",
+            "observed.execution.incremental_working_set"
+          ],
+          "capability_id": "mission.analysis.low_power.full",
+          "exact_profile_available": true,
+          "materialization_required": true,
+          "normalized": {
+            "observed.execution.incremental_working_set": 1.0,
+            "observed.execution.wall_time": 0.866876496,
+            "observed.materialization.incremental_working_set": 1.0
+          },
+          "penalty": 4.683438248,
+          "raw_p95": {
+            "execution_incremental_peak_rss_bytes": 28672,
+            "execution_wall_time_ns": 1955500,
+            "materialization_incremental_peak_rss_bytes": 581632
+          }
+        },
+        "transition_signal": null
+      },
+      {
+        "base": {
+          "capability_id": "mission.analysis.rich_gpu",
+          "cpu_units": 6.0,
+          "energy_j": 18.4,
+          "feasible": false,
+          "quality_estimate": 0.97,
+          "ram_peak_mb": 4096.0,
+          "rejection_reasons": [
+            "cpu_budget_exceeded",
+            "gpu_unavailable"
+          ],
+          "requires_gpu": true,
+          "requires_network": false,
+          "resident_storage_mb": 920.0,
+          "score": null
+        },
+        "calibrated_score": null,
+        "capability_signal": {
+          "applied_dimensions": [],
+          "capability_id": "mission.analysis.rich_gpu",
+          "exact_profile_available": false,
+          "materialization_required": true,
+          "normalized": {},
+          "penalty": 0.0,
+          "raw_p95": {}
+        },
+        "transition_signal": null
+      }
+    ],
+    "fingerprint": "4a61d6e858b6b5750fdd72fe545ff0fd60a785f061d4943aac440ffb9826c192",
+    "goal_sha256": "27f02fdf0528de1cbe4b009af5e67691c25d6640f0b7bb904f5d57be50bb9841",
+    "materialized_ids": [],
+    "profile": {
+      "cpu_budget_units": 4.0,
+      "energy_budget_j": 20.0,
+      "gpu_available": false,
+      "id": "mission.gpu_lost",
+      "network_available": true,
+      "offline_required": false,
+      "ram_budget_mb": 8192.0,
+      "storage_budget_mb": 2048.0
+    },
+    "profile_id": "mission.gpu_lost",
+    "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "schema": "gestaltwandler.gw021_resource_planning_decision.v2",
+    "selected_capability": "mission.analysis.balanced_cpu",
+    "source_evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+    "transformer_catalog_fingerprint": null,
+    "transition_dimensions_enabled": false
+  },
+  "contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+  "hard_feasibility_changed": false,
+  "known_exact_transition_evidence": [
+    {
+      "authority": "ranking_only_when_cohort_coverage_complete",
+      "available": true,
+      "source": "mission.analysis.low_power.full",
+      "structure_fingerprint": "7a7dc5786f567b1ee86bcd5db60fcdbe3b87af56c9d9b2726339be0d0d9108b2",
+      "target": "mission.analysis.low_power.degraded",
+      "transformer": null,
+      "transition_incremental_peak_rss_bytes_p95": 36864,
+      "transition_wall_time_ns_p95": 1215700
+    },
+    {
+      "authority": "ranking_only_when_cohort_coverage_complete",
+      "available": true,
+      "source": "mission.analysis.low_power.minimal",
+      "structure_fingerprint": "ab1ae46a1b9d4dffd3954b49860d9401f492a1eb548e07fceaaccbc9987e043e",
+      "target": "mission.analysis.safe_state",
+      "transformer": null,
+      "transition_incremental_peak_rss_bytes_p95": 32768,
+      "transition_wall_time_ns_p95": 1187800
+    },
+    {
+      "authority": "ranking_only_when_cohort_coverage_complete",
+      "available": true,
+      "source": "compress.fast.stateful",
+      "structure_fingerprint": "b0e03a7839ac0ba58defb836a6005b371622a835f648a5c5fa4b68420dd75a83",
+      "target": "compress.strong.stateful",
+      "transformer": {
+        "capability_id": "state.compression_progress.v1_to_v2",
+        "capability_version": "0.5.0",
+        "code_sha256": "9775e0930dbdf288a997e1a235df646e045b58e9023176ac6af778b82337e24b",
+        "meta_sha256": "b667a50c62786d1c07e8a5b865e449aadb7de0ec1c11b3ffd223fe03f9cede73"
+      },
+      "transition_incremental_peak_rss_bytes_p95": 24576,
+      "transition_wall_time_ns_p95": 1221000
+    }
+  ],
+  "low_power_only_materialized": {
+    "decision": {
+      "application_context_fingerprint": "be12246a9b5d421b2677c269a513545b874dcf7638d37066744a2ba4229bb034",
+      "application_scope_fingerprint": "b3dbb648e360ea669967e04161fb18fb869de6df2c65443b3a15cdcd6b997826",
+      "base_resolution_fingerprint": "1f95acf0be1234db60750f483ec8a226e37051d055f22579ae87bfb6dd4af516",
+      "base_selected": "mission.analysis.balanced_cpu",
+      "budget_catalog_fingerprint": "67d72f3acbc1d24225311d824978b57f082a088d5b1c2c412ad073e58286a2eb",
+      "capability_dimensions_enabled": true,
+      "contract_fingerprint": "ef5fa773e5af7cd1a95192a4855603099789e012586c753e7de82c4d3f5c9e81",
+      "current_analysis": null,
+      "evaluations": [
+        {
+          "base": {
+            "capability_id": "mission.analysis.balanced_cpu",
+            "cpu_units": 3.0,
+            "energy_j": 8.4,
+            "feasible": true,
+            "quality_estimate": 0.9,
+            "ram_peak_mb": 2048.0,
+            "rejection_reasons": [],
+            "requires_gpu": false,
+            "requires_network": false,
+            "resident_storage_mb": 420.0,
+            "score": 88.374921875
+          },
+          "calibrated_score": 84.026833345,
+          "capability_signal": {
+            "applied_dimensions": [
+              "observed.materialization.incremental_working_set",
+              "observed.execution.wall_time",
+              "observed.execution.incremental_working_set"
+            ],
+            "capability_id": "mission.analysis.balanced_cpu",
+            "exact_profile_available": true,
+            "materialization_required": true,
+            "normalized": {
+              "observed.execution.incremental_working_set": 0.857142857,
+              "observed.execution.wall_time": 1.0,
+              "observed.materialization.incremental_working_set": 0.908450704
+            },
+            "penalty": 4.34808853,
+            "raw_p95": {
+              "execution_incremental_peak_rss_bytes": 24576,
+              "execution_wall_time_ns": 2255800,
+              "materialization_incremental_peak_rss_bytes": 528384
+            }
+          },
+          "transition_signal": null
+        },
+        {
+          "base": {
+            "capability_id": "mission.analysis.low_power.full",
+            "cpu_units": 1.0,
+            "energy_j": 3.4,
+            "feasible": true,
+            "quality_estimate": 0.86,
+            "ram_peak_mb": 512.0,
+            "rejection_reasons": [],
+            "requires_gpu": false,
+            "requires_network": false,
+            "resident_storage_mb": 100.0,
+            "score": 85.468671875
+          },
+          "calibrated_score": 84.785233627,
+          "capability_signal": {
+            "applied_dimensions": [
+              "observed.materialization.incremental_working_set",
+              "observed.execution.wall_time",
+              "observed.execution.incremental_working_set"
+            ],
+            "capability_id": "mission.analysis.low_power.full",
+            "exact_profile_available": true,
+            "materialization_required": false,
+            "normalized": {
+              "observed.execution.incremental_working_set": 1.0,
+              "observed.execution.wall_time": 0.866876496,
+              "observed.materialization.incremental_working_set": 0.0
+            },
+            "penalty": 0.683438248,
+            "raw_p95": {
+              "execution_incremental_peak_rss_bytes": 28672,
+              "execution_wall_time_ns": 1955500,
+              "materialization_incremental_peak_rss_bytes": 581632
+            }
+          },
+          "transition_signal": null
+        },
+        {
+          "base": {
+            "capability_id": "mission.analysis.rich_gpu",
+            "cpu_units": 6.0,
+            "energy_j": 18.4,
+            "feasible": false,
+            "quality_estimate": 0.97,
+            "ram_peak_mb": 4096.0,
+            "rejection_reasons": [
+              "cpu_budget_exceeded",
+              "gpu_unavailable"
+            ],
+            "requires_gpu": true,
+            "requires_network": false,
+            "resident_storage_mb": 920.0,
+            "score": null
+          },
+          "calibrated_score": null,
+          "capability_signal": {
+            "applied_dimensions": [],
+            "capability_id": "mission.analysis.rich_gpu",
+            "exact_profile_available": false,
+            "materialization_required": true,
+            "normalized": {},
+            "penalty": 0.0,
+            "raw_p95": {}
+          },
+          "transition_signal": null
+        }
+      ],
+      "fingerprint": "a917bfd4dd7e5af80b9413f6a5f38d102d7048683cfeba0e5da59e728340746f",
+      "goal_sha256": "27f02fdf0528de1cbe4b009af5e67691c25d6640f0b7bb904f5d57be50bb9841",
+      "materialized_ids": [
+        "mission.analysis.low_power.full"
+      ],
+      "profile": {
+        "cpu_budget_units": 4.0,
+        "energy_budget_j": 20.0,
+        "gpu_available": false,
+        "id": "mission.gpu_lost",
+        "network_available": true,
+        "offline_required": false,
+        "ram_budget_mb": 8192.0,
+        "storage_budget_mb": 2048.0
+      },
+      "profile_id": "mission.gpu_lost",
+      "registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+      "schema": "gestaltwandler.gw021_resource_planning_decision.v2",
+      "selected_capability": "mission.analysis.low_power.full",
+      "source_evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+      "transformer_catalog_fingerprint": null,
+      "transition_dimensions_enabled": false
+    },
+    "materialized_ids": [
+      "mission.analysis.low_power.full"
+    ]
+  },
+  "profile": {
+    "cpu_budget_units": 4.0,
+    "energy_budget_j": 20.0,
+    "gpu_available": false,
+    "id": "mission.gpu_lost",
+    "network_available": true,
+    "offline_required": false,
+    "ram_budget_mb": 8192.0,
+    "storage_budget_mb": 2048.0
+  },
+  "reference_fingerprint": "371c2e9a0d486ee33fa8a3273701ad1450c8a727574484cb38881766f68e98d3",
+  "schema": "gestaltwandler.gw021_resource_planning_reference.v2",
+  "source_evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa"
+}

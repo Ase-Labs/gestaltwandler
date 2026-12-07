@@ -1,0 +1,90 @@
+{
+  "authority": "observational_non_authoritative",
+  "capability_profiles": [
+    {
+      "capability_id": "mission.analysis.balanced_cpu",
+      "distinct_runs": 5,
+      "execution_incremental_peak_rss_p95_bytes": 24576,
+      "execution_process_cpu_time_p95_ns": 15625000,
+      "execution_wall_time_p95_ns": 2255800,
+      "materialization_incremental_peak_rss_p95_bytes": 528384
+    },
+    {
+      "capability_id": "mission.analysis.safe_state",
+      "distinct_runs": 5,
+      "execution_incremental_peak_rss_p95_bytes": 32768,
+      "execution_process_cpu_time_p95_ns": 15625000,
+      "execution_wall_time_p95_ns": 1920900,
+      "materialization_incremental_peak_rss_p95_bytes": 622592
+    },
+    {
+      "capability_id": "mission.analysis.low_power.full",
+      "distinct_runs": 5,
+      "execution_incremental_peak_rss_p95_bytes": 28672,
+      "execution_process_cpu_time_p95_ns": 31250000,
+      "execution_wall_time_p95_ns": 1955500,
+      "materialization_incremental_peak_rss_p95_bytes": 581632
+    },
+    {
+      "capability_id": "mission.analysis.rich_gpu",
+      "distinct_runs": 5,
+      "execution_incremental_peak_rss_p95_bytes": 40960,
+      "execution_process_cpu_time_p95_ns": 46875000,
+      "execution_wall_time_p95_ns": 35149600,
+      "materialization_incremental_peak_rss_p95_bytes": 548864
+    }
+  ],
+  "capability_run_count": 20,
+  "evidence_fingerprint": "b2cee3c21909d0cf34b3ebfa72e380590cd17d63946d9457a4caf1cb9e0ef6aa",
+  "fingerprint": "3310cc2d296a2ba37ef43b9fe1987e5dae3b58163d9fcfab99e6498ac0bf74fb",
+  "hardware_identity_sha256": "3af60baabe8c3237bef351a29ec5e127dddae9f354372fb3f01ab2ccd08b5a88",
+  "measurement_profile_fingerprint": "a10be11111ffb5b3d99cbae6942a38b571f81ffe8621484c7d9255ec40929c23",
+  "minimum_distinct_runs": 5,
+  "parent": "GW-019 Chef-Planer v0.19.2",
+  "raw_evidence_sha256": "60c565d43542dc7316729c1963849b28bfaebf727d6b832eef83d5ac089b636a",
+  "return_zip_sha256": "0e9685659c2794fdfaa9cca9a9a154d5f4a8def3075efa47b6a4decb3a5b3cf1",
+  "schema": "gestaltwandler.gw020_hardware_freeze.v1",
+  "scope_sha256": "99f65ba4013248e9eb7dd1a3df0ffd4ab3c6246212fa67ee730df66364db9bf6",
+  "source_hardware_evidence_fingerprint": "367d6cac02b5d23c41f7add82e0ab9f39c23ad8b4fcb18dd3475251659c629a6",
+  "structure_fingerprint": "639e398ba2f30fc24f37529036e3fdc461b1a1fb2768a1729ee93307e8f2eaeb",
+  "transition_profiles": [
+    {
+      "distinct_runs": 5,
+      "exported_state_bytes_p95": 96,
+      "imported_state_bytes_p95": 96,
+      "source_capability_id": "mission.analysis.low_power.full",
+      "target_capability_id": "mission.analysis.low_power.degraded",
+      "transformer_capability_id": null,
+      "transition_incremental_peak_rss_p95_bytes": 36864,
+      "transition_process_cpu_time_p95_ns": 15625000,
+      "transition_wall_time_p95_ns": 1215700
+    },
+    {
+      "distinct_runs": 5,
+      "exported_state_bytes_p95": 99,
+      "imported_state_bytes_p95": 99,
+      "source_capability_id": "mission.analysis.low_power.minimal",
+      "target_capability_id": "mission.analysis.safe_state",
+      "transformer_capability_id": null,
+      "transition_incremental_peak_rss_p95_bytes": 32768,
+      "transition_process_cpu_time_p95_ns": 15625000,
+      "transition_wall_time_p95_ns": 1187800
+    },
+    {
+      "distinct_runs": 5,
+      "exported_state_bytes_p95": 39,
+      "imported_state_bytes_p95": 49,
+      "source_capability_id": "compress.fast.stateful",
+      "target_capability_id": "compress.strong.stateful",
+      "transformer_capability_id": "state.compression_progress.v1_to_v2",
+      "transition_incremental_peak_rss_p95_bytes": 24576,
+      "transition_process_cpu_time_p95_ns": 0,
+      "transition_wall_time_p95_ns": 1221000
+    }
+  ],
+  "transition_run_count": 15,
+  "unique_worker_instances": 35,
+  "validation_sha256": "a1be7cc96d4ab961c2ff4c56db3c7d9ef026c2a4f321024f05fd99c581d870e6",
+  "validation_valid": true,
+  "version": "0.20.2"
+}

@@ -1,0 +1,99 @@
+{
+  "abrupt_collapse_degradation": {
+    "cycle": 2,
+    "resource": "cpu",
+    "source_capability": "mission.analysis.rich_gpu",
+    "source_level": "full",
+    "target_capability": "mission.analysis.low_power.degraded",
+    "target_level": "degraded",
+    "trigger": "resource_limit"
+  },
+  "abrupt_collapse_sequence": [
+    "mission.analysis.rich_gpu",
+    "mission.analysis.low_power.degraded"
+  ],
+  "abrupt_collapse_state_sequence": [
+    1,
+    2
+  ],
+  "compact_dna_fingerprint": "d563279dd9255b4aad26d7f7b97d3d7acd19c6702890e4fa055f662948d099a5",
+  "compact_only_decision_fingerprint": "875d860e60c35940479e8a417ba94a3b9f7d16f36fff7cb1768b3c29ccc3e258",
+  "compact_registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+  "cycle_count": 9,
+  "decision_fingerprint": "875d860e60c35940479e8a417ba94a3b9f7d16f36fff7cb1768b3c29ccc3e258",
+  "degradation_is_situation_derived": true,
+  "degradation_resources": [
+    "cpu",
+    "cpu",
+    "cpu",
+    "cpu"
+  ],
+  "gwdna_sha256": "4a978a5c04cafd34c147142d7d2650f7f7c2513b1da10ae685dd94c998d1991e",
+  "metadata_only_resolution_all_cycles": true,
+  "mission_reference_contains_degradation_request": false,
+  "precompiled_artifact_runs_without_capability_yaml": true,
+  "schema": "gestaltwandler.gw015_freeze_evidence.v1",
+  "selection_sequence": [
+    "mission.analysis.rich_gpu",
+    "mission.analysis.balanced_cpu",
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.full",
+    "mission.analysis.low_power.degraded",
+    "mission.analysis.low_power.fallback",
+    "mission.analysis.low_power.minimal",
+    "mission.analysis.safe_state"
+  ],
+  "source_wheel_reproduction": {
+    "compact_dna_fingerprint_identical": true,
+    "decision_identical": true,
+    "gwdna_bytes_identical": true,
+    "gwdna_sha256": "4a978a5c04cafd34c147142d7d2650f7f7c2513b1da10ae685dd94c998d1991e",
+    "receipts_identical": true,
+    "registry_identity_identical": true,
+    "schema": "gestaltwandler.gw015_wheel_reproduction.v2",
+    "selected_budget_envelopes_identical": true,
+    "selection_sequence_identical": true,
+    "source_compact_dna_fingerprint": "d563279dd9255b4aad26d7f7b97d3d7acd19c6702890e4fa055f662948d099a5",
+    "source_decision_fingerprint": "875d860e60c35940479e8a417ba94a3b9f7d16f36fff7cb1768b3c29ccc3e258",
+    "source_registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "source_selection_sequence": [
+      "mission.analysis.rich_gpu",
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.safe_state"
+    ],
+    "state_sequence_identical": true,
+    "wheel_compact_dna_fingerprint": "d563279dd9255b4aad26d7f7b97d3d7acd19c6702890e4fa055f662948d099a5",
+    "wheel_decision_fingerprint": "875d860e60c35940479e8a417ba94a3b9f7d16f36fff7cb1768b3c29ccc3e258",
+    "wheel_registry_sha256": "9aac45734f969f65c8331402df82c7cd85b623af526f375351c70b238b92ed09",
+    "wheel_selection_sequence": [
+      "mission.analysis.rich_gpu",
+      "mission.analysis.balanced_cpu",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.full",
+      "mission.analysis.low_power.degraded",
+      "mission.analysis.low_power.fallback",
+      "mission.analysis.low_power.minimal",
+      "mission.analysis.safe_state"
+    ]
+  },
+  "state_sequence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "version": "0.15.1"
+}

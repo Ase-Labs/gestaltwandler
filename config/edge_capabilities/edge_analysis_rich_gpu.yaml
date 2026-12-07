@@ -1,0 +1,19 @@
+capability:
+  id: edge.analysis.rich_gpu
+  version: 0.14.1
+  kind: transform
+  purpose: Rich edge analysis candidate for resource-rich GPU-eligible deployments
+  provides: [edge_analysis]
+  requires: [edge_payload]
+  input_ports:
+    - {name: payload, type: edge.payload.bytes.v1, runtime: bytes}
+  output_ports:
+    - {name: analysis, type: edge.analysis.result.v1, runtime: mapping}
+  implementation: gestaltwandler.edge_implementations:edge_analysis_rich_gpu
+  code_sha256: eb3e8b956c883a43646f9fda2aad8433fa58330c33cd3a643179a3345afc9623
+  resources: {cpu_cost: 0.85, storage_factor: 0.20}
+  owner: edge-demonstrator
+  status: experimental
+  architecture_reference: MASTER_PROJECT.md#GW-014
+  current_work: GW-014 Edge Demonstrator
+  invariants: [typed_edge_analysis, payload_identity_preserved]

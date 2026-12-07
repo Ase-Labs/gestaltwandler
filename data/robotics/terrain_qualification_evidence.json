@@ -1,0 +1,20 @@
+{
+  "callable_sha256": "590f980adb68357b6026c49864b83817a6b1bd44d1b33719d410af24450a3ae5",
+  "candidate_capability_id": "genesis.terrain_classification.5b19b2b1722e",
+  "correct": 10,
+  "cpu_only_constraint_verified": true,
+  "execution_profile": "pure_python_closed_world_v1",
+  "fingerprint": "fe45aca66de3e1c4d9dd4eab14460fa81f46493dbeb9c35aca953e2c36f65039",
+  "manifest_sha256": "14dc96fd29d046428db71eb725a60da54e24d5b0226946507c41ab59d2731619",
+  "measured_quality": 1.0,
+  "offline_constraint_verified": true,
+  "output_contract_passed": true,
+  "process_isolation": true,
+  "qualification_policy_sha256": "ae6a4ad30151ca10ccf446485ae5e63c9e417e24990f263c032264063690a1c7",
+  "qualification_suite_sha256": "350641605d7bb536dc55ba01c0e6173842265c830d167067938c74b91fb5fd44",
+  "required_quality": 0.8,
+  "samples": 10,
+  "schema": "gestaltwandler.genesis_qualification.v2",
+  "source_sha256": "c5130311d44f53efa40965c67a1f88ae1b93c65190f996ff74c2a5b4d9a8ddd5",
+  "specification_fingerprint": "083a03c228474137d588ccbc671f371f8ef2ba57d99eb6e2e04e38804bc52733"
+}

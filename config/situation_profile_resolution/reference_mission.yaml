@@ -1,0 +1,172 @@
+schema: gestaltwandler.gw026_situation_profile_resolution_mission.v1
+mission_id: situation_profile_resolution.reference.v1
+cycles:
+- cycle: 1
+  event: nominal_gpu_start
+  observation_class: nominal
+  situation_snapshot:
+    ram_available_mb: 16384
+    storage_available_mb: 4096
+    cpu_available_units: 8.0
+    energy_available_j: 50.0
+    gpu_available: true
+    network_available: true
+    offline_required: false
+    hardware_health: nominal
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+    mission.analysis.rich_gpu: 1
+- cycle: 2
+  event: gpu_lost
+  observation_class: gpu_lost
+  situation_snapshot:
+    ram_available_mb: 8192
+    storage_available_mb: 2048
+    cpu_available_units: 4.0
+    energy_available_j: 20.0
+    gpu_available: false
+    network_available: true
+    offline_required: false
+    hardware_health: gpu_unavailable
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 1
+    mission.analysis.low_power.full: 0
+- cycle: 3
+  event: energy_low
+  observation_class: low_energy
+  situation_snapshot:
+    ram_available_mb: 2048
+    storage_available_mb: 512
+    cpu_available_units: 1.5
+    energy_available_j: 4.0
+    gpu_available: false
+    network_available: true
+    offline_required: false
+    hardware_health: resource_constrained
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.low_power.full: 2
+- cycle: 4
+  event: nominal_window_analysis_paused
+  observation_class: nominal_pause
+  situation_snapshot:
+    ram_available_mb: 16384
+    storage_available_mb: 4096
+    cpu_available_units: 8.0
+    energy_available_j: 50.0
+    gpu_available: true
+    network_available: true
+    offline_required: false
+    hardware_health: nominal
+  analysis_required: false
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+    mission.analysis.rich_gpu: 0
+- cycle: 5
+  event: gpu_lost_window_analysis_paused
+  observation_class: gpu_lost_pause
+  situation_snapshot:
+    ram_available_mb: 8192
+    storage_available_mb: 2048
+    cpu_available_units: 4.0
+    energy_available_j: 20.0
+    gpu_available: false
+    network_available: true
+    offline_required: false
+    hardware_health: gpu_unavailable
+  analysis_required: false
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+- cycle: 6
+  event: low_energy_resume
+  observation_class: low_energy
+  situation_snapshot:
+    ram_available_mb: 2048
+    storage_available_mb: 512
+    cpu_available_units: 1.5
+    energy_available_j: 4.0
+    gpu_available: false
+    network_available: true
+    offline_required: false
+    hardware_health: resource_constrained
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.low_power.full: 2
+- cycle: 7
+  event: low_energy_continue
+  observation_class: low_energy
+  situation_snapshot:
+    ram_available_mb: 2048
+    storage_available_mb: 512
+    cpu_available_units: 1.5
+    energy_available_j: 4.0
+    gpu_available: false
+    network_available: true
+    offline_required: false
+    hardware_health: resource_constrained
+  analysis_required: true
+  horizon_cycles: 2
+  expected_additional_uses:
+    mission.analysis.low_power.full: 1
+- cycle: 8
+  event: gpu_returns_nominal
+  observation_class: nominal_recovery
+  situation_snapshot:
+    ram_available_mb: 16384
+    storage_available_mb: 4096
+    cpu_available_units: 8.0
+    energy_available_j: 50.0
+    gpu_available: true
+    network_available: true
+    offline_required: false
+    hardware_health: nominal
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 0
+    mission.analysis.low_power.full: 0
+    mission.analysis.rich_gpu: 1
+- cycle: 9
+  event: gpu_lost_again
+  observation_class: gpu_lost_again
+  situation_snapshot:
+    ram_available_mb: 8192
+    storage_available_mb: 2048
+    cpu_available_units: 4.0
+    energy_available_j: 20.0
+    gpu_available: false
+    network_available: true
+    offline_required: false
+    hardware_health: gpu_unavailable
+  analysis_required: true
+  horizon_cycles: 3
+  expected_additional_uses:
+    mission.analysis.balanced_cpu: 1
+    mission.analysis.low_power.full: 0
+- cycle: 10
+  event: energy_low_again
+  observation_class: low_energy_again
+  situation_snapshot:
+    ram_available_mb: 2048
+    storage_available_mb: 512
+    cpu_available_units: 1.5
+    energy_available_j: 4.0
+    gpu_available: false
+    network_available: true
+    offline_required: false
+    hardware_health: resource_constrained
+  analysis_required: true
+  horizon_cycles: 2
+  expected_additional_uses:
+    mission.analysis.low_power.full: 1
